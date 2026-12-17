@@ -1,67 +1,343 @@
-/* Coffee & Snack Donations: base form styles. Step 2 adds the customizable design options. */
+/* Coffee & Snack Donations: donation form. */
 .csdw-form {
 	--csdw-accent: #6f4e37;
 	--csdw-accent-text: #fff;
-	--csdw-radius: 8px;
-	max-width: 480px;
+	--csdw-text: inherit;
+	--csdw-bg: transparent;
+	--csdw-radius: 10px;
+	--csdw-pad-y: 0.65em;
+	--csdw-pad-x: 1.15em;
+	--csdw-font: 1rem;
+	box-sizing: border-box;
+	max-width: 520px;
+	margin: 0 0 1.5em;
+	padding: 1.5em;
+	border-radius: 16px;
+	background: var(--csdw-bg);
+	color: var(--csdw-text);
 }
 
-.csdw-form__amounts {
+.csdw-form *,
+.csdw-form *::before,
+.csdw-form *::after {
+	box-sizing: border-box;
+}
+
+/* Shapes */
+.csdw-form--square { --csdw-radius: 0; }
+.csdw-form--rounded { --csdw-radius: 10px; }
+.csdw-form--pill { --csdw-radius: 999px; }
+
+/* Sizes */
+.csdw-form--small { --csdw-pad-y: 0.45em; --csdw-pad-x: 0.9em; --csdw-font: 0.9rem; }
+.csdw-form--medium { --csdw-pad-y: 0.65em; --csdw-pad-x: 1.15em; --csdw-font: 1rem; }
+.csdw-form--large { --csdw-pad-y: 0.85em; --csdw-pad-x: 1.5em; --csdw-font: 1.15rem; }
+
+.csdw-form__header {
 	display: flex;
-	flex-wrap: wrap;
-	gap: 8px;
+	align-items: center;
+	gap: 0.5em;
+	margin: 0 0 0.4em;
+}
+
+.csdw-form__icon {
+	font-size: 1.8em;
+	line-height: 1;
+}
+
+.csdw-form__title {
+	margin: 0;
+	font-size: 1.35em;
+	line-height: 1.25;
+	color: inherit;
+}
+
+.csdw-form__description {
+	margin: 0 0 1em;
+	opacity: 0.85;
+}
+
+.csdw-form fieldset {
 	border: 0;
 	margin: 0 0 1em;
 	padding: 0;
+	min-width: 0;
 }
 
-.csdw-amount {
+/* Frequency toggle */
+.csdw-form__periods {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	padding: 4px !important;
+	border-radius: var(--csdw-radius);
+	background: color-mix(in srgb, var(--csdw-accent) 10%, transparent);
+}
+
+.csdw-period {
 	position: relative;
 	cursor: pointer;
 }
 
+.csdw-period input,
 .csdw-amount input {
 	position: absolute;
-	opacity: 0;
 	inset: 0;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	opacity: 0;
+	cursor: pointer;
 }
 
-.csdw-amount__label {
+.csdw-period span {
 	display: inline-block;
-	padding: 0.6em 1.1em;
-	border: 2px solid var(--csdw-accent);
+	padding: 0.35em 1em;
 	border-radius: var(--csdw-radius);
-	color: var(--csdw-accent);
+	font-size: calc(var(--csdw-font) * 0.9);
 	font-weight: 600;
+	color: var(--csdw-accent);
+	transition: background-color 0.15s, color 0.15s;
 }
 
-.csdw-amount input:checked + .csdw-amount__label {
+.csdw-period input:checked + span {
 	background: var(--csdw-accent);
 	color: var(--csdw-accent-text);
 }
 
-.csdw-amount input:focus-visible + .csdw-amount__label {
-	outline: 2px solid currentColor;
+/* Amount buttons */
+.csdw-form__amounts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.csdw-amount {
+	position: relative;
+	flex: 1 1 auto;
+}
+
+.csdw-amount__label {
+	display: block;
+	padding: var(--csdw-pad-y) var(--csdw-pad-x);
+	border: 2px solid var(--csdw-accent);
+	border-radius: var(--csdw-radius);
+	font-size: var(--csdw-font);
+	font-weight: 700;
+	line-height: 1.2;
+	text-align: center;
+	white-space: nowrap;
+	color: var(--csdw-accent);
+	background: transparent;
+	transition: background-color 0.15s, color 0.15s, transform 0.1s;
+}
+
+.csdw-amount:hover .csdw-amount__label {
+	transform: translateY(-1px);
+}
+
+/* Filled: selected amount is solid, others outlined. */
+.csdw-form--filled .csdw-amount input:checked + .csdw-amount__label,
+.csdw-form--outline .csdw-amount input:checked + .csdw-amount__label {
+	background: var(--csdw-accent);
+	color: var(--csdw-accent-text);
+}
+
+/* Soft: tinted buttons with no border. */
+.csdw-form--soft .csdw-amount__label {
+	border-color: transparent;
+	background: color-mix(in srgb, var(--csdw-accent) 12%, transparent);
+}
+
+.csdw-form--soft .csdw-amount input:checked + .csdw-amount__label {
+	background: var(--csdw-accent);
+	color: var(--csdw-accent-text);
+}
+
+.csdw-amount input:focus-visible + .csdw-amount__label,
+.csdw-period input:focus-visible + span {
+	outline: 2px solid var(--csdw-accent);
 	outline-offset: 2px;
 }
 
-.csdw-form__custom,
+/* Custom amount */
+.csdw-form__custom {
+	display: none;
+	margin: 0 0 1em;
+}
+
+.csdw-form.is-custom .csdw-form__custom,
+.csdw-form:has(.csdw-amount--custom input:checked) .csdw-form__custom {
+	display: block;
+}
+
+.csdw-form__custom-field {
+	display: flex;
+	align-items: stretch;
+	border: 2px solid var(--csdw-accent);
+	border-radius: var(--csdw-radius);
+	overflow: hidden;
+	background: #fff;
+}
+
+.csdw-form__currency {
+	display: flex;
+	align-items: center;
+	padding: 0 0.8em;
+	font-weight: 700;
+	color: var(--csdw-accent-text);
+	background: var(--csdw-accent);
+}
+
+.csdw-form__custom-field input[type="number"] {
+	flex: 1;
+	min-width: 0;
+	margin: 0;
+	padding: var(--csdw-pad-y) 0.8em;
+	border: 0;
+	border-radius: 0;
+	font-size: var(--csdw-font);
+	background: transparent;
+	box-shadow: none;
+	color: #1e1e1e;
+}
+
+.csdw-form__custom-field input[type="number"]:focus {
+	outline: none;
+}
+
+.csdw-form__custom-field:focus-within {
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--csdw-accent) 30%, transparent);
+}
+
+/* Message */
 .csdw-form__message {
 	display: flex;
 	flex-direction: column;
 	gap: 4px;
+	margin: 0 0 1em;
 }
 
-.csdw-form__custom {
-	display: none;
+.csdw-form__message label {
+	font-size: 0.9em;
+	font-weight: 600;
 }
 
-.csdw-form:has(.csdw-amount--custom input:checked) .csdw-form__custom {
-	display: flex;
+.csdw-form__message textarea {
+	width: 100%;
+	padding: 0.6em 0.8em;
+	border: 1px solid color-mix(in srgb, var(--csdw-accent) 35%, #ccc);
+	border-radius: min(var(--csdw-radius), 12px);
+	font: inherit;
+	background: #fff;
+	color: #1e1e1e;
+	resize: vertical;
 }
 
-.csdw-form__submit {
+.csdw-form__message textarea:focus {
+	outline: none;
+	border-color: var(--csdw-accent);
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--csdw-accent) 25%, transparent);
+}
+
+/* Donate button */
+.csdw-form .csdw-form__submit {
+	display: block;
+	width: 100%;
+	padding: calc(var(--csdw-pad-y) * 1.2) var(--csdw-pad-x);
+	border: 2px solid var(--csdw-accent);
+	border-radius: var(--csdw-radius);
+	font-size: calc(var(--csdw-font) * 1.05);
+	font-weight: 700;
+	line-height: 1.2;
+	cursor: pointer;
 	background: var(--csdw-accent);
 	color: var(--csdw-accent-text);
-	border-radius: var(--csdw-radius);
+	transition: filter 0.15s, transform 0.1s;
+}
+
+.csdw-form--outline .csdw-form__submit {
+	background: transparent;
+	color: var(--csdw-accent);
+}
+
+.csdw-form .csdw-form__submit:hover {
+	filter: brightness(1.08);
+	transform: translateY(-1px);
+}
+
+.csdw-form .csdw-form__submit:disabled {
+	opacity: 0.6;
+	cursor: wait;
+}
+
+/* Thank-you page and My Account */
+.csdw-thankyou {
+	margin: 0 0 2em;
+	padding: 1.5em;
+	border-radius: 16px;
+	background: #fbf7f3;
+	text-align: center;
+}
+
+.csdw-thankyou__icon {
+	font-size: 2.5em;
+	line-height: 1;
+}
+
+.csdw-thankyou__title {
+	margin: 0.3em 0;
+}
+
+.csdw-thankyou__amount {
+	font-size: 1.6em;
+	font-weight: 700;
+	margin: 0.2em 0 0.5em;
+}
+
+.csdw-quote {
+	margin: 1em auto 0;
+	max-width: 520px;
+	padding: 0.8em 1em;
+	border-left: 4px solid #6f4e37;
+	background: #fff;
+	text-align: left;
+	font-style: italic;
+}
+
+.csdw-account-summary {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 0 0 1.5em;
+}
+
+.csdw-account-summary__item {
+	flex: 1 1 160px;
+	padding: 1em;
+	border-radius: 12px;
+	background: #fbf7f3;
+}
+
+.csdw-account-summary__value {
+	display: block;
+	font-size: 1.5em;
+	font-weight: 700;
+}
+
+.csdw-account-message {
+	display: block;
+	font-size: 0.9em;
+	opacity: 0.8;
+	font-style: italic;
+}
+
+.csdw-form__error {
+	margin: 0 0 1em;
+	padding: 0.6em 0.9em;
+	border-left: 4px solid #d63638;
+	border-radius: 4px;
+	background: #fcf0f1;
+	color: #8a2424;
+	font-size: 0.95em;
 }

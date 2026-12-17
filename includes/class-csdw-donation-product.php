@@ -72,6 +72,65 @@ class CSDW_Donation_Product {
 	}
 
 	/**
+	 * Create (or repair) the hidden subscription product for a billing period.
+	 *
+	 * @param string $period "month" or "year".
+	 * @return int Product ID, 0 if WooCommerce Subscriptions is not active.
+	 */
+	public static function ensure_subscription_product( $period ) {
+		if ( ! csdw_subscriptions_active() || ! in_array( $period, array( 'month', 'year' ), true ) ) {
+			return 0;
+		}
+
+		$ids     = csdw_get_subscription_product_ids();
+		$id      = isset( $ids[ $period ] ) ? (int) $ids[ $period ] : 0;
+		$product = $id ? wc_get_product( $id ) : false;
+
+		if ( $product && $product->is_type( 'subscription' ) ) {
+			if ( 'publish' !== $product->get_status() ) {
+				if ( 'trash' === $product->get_status() ) {
+					wp_untrash_post( $id );
+					$product = wc_get_product( $id );
+				}
+				$product->set_status( 'publish' );
+				$product->save();
+			}
+			return $id;
+		}
+
+		$labels = array(
+			'month' => __( 'Monthly donation', 'coffee-snack-donations' ),
+			'year'  => __( 'Yearly donation', 'coffee-snack-donations' ),
+		);
+
+		$product = new WC_Product_Subscription();
+		$product->set_name( $labels[ $period ] );
+		$product->set_status( 'publish' );
+		$product->set_catalog_visibility( 'hidden' );
+		$product->set_virtual( true );
+		$product->set_sold_individually( true );
+		$product->set_regular_price( '0' );
+		$product->set_tax_status( 'none' );
+		$product->set_reviews_allowed( false );
+		$product->update_meta_data( '_csdw_donation_product', 'yes' );
+		$product->update_meta_data( '_subscription_price', '0' );
+		$product->update_meta_data( '_subscription_period', $period );
+		$product->update_meta_data( '_subscription_period_interval', '1' );
+		$product->update_meta_data( '_subscription_length', '0' );
+		$product->update_meta_data( '_subscription_sign_up_fee', '0' );
+		$product->update_meta_data( '_subscription_trial_length', '0' );
+		$product->update_meta_data( '_subscription_trial_period', $period );
+		$product->update_meta_data( '_subscription_limit', 'no' );
+		$product->update_meta_data( '_subscription_one_time_shipping', 'no' );
+		$id = $product->save();
+
+		$ids[ $period ] = $id;
+		update_option( 'csdw_subscription_product_ids', $ids, false );
+
+		return $id;
+	}
+
+	/**
 	 * Recreate the product on admin page loads if it went missing.
 	 */
 	public static function maybe_repair() {
@@ -82,6 +141,9 @@ class CSDW_Donation_Product {
 		$product = $id ? wc_get_product( $id ) : false;
 		if ( ! $product || 'publish' !== $product->get_status() ) {
 			self::ensure_product();
+		}
+		foreach ( array_keys( csdw_get_recurring_periods() ) as $period ) {
+			self::ensure_subscription_product( $period );
 		}
 	}
 
@@ -103,8 +165,8 @@ class CSDW_Donation_Product {
 	 * @return int[]
 	 */
 	public static function remove_from_ids( $ids ) {
-		$donation_id = csdw_get_donation_product_id();
-		return array_values( array_filter( (array) $ids, static fn( $id ) => (int) $id !== $donation_id ) );
+		$donation_ids = csdw_get_all_donation_product_ids();
+		return array_values( array_filter( (array) $ids, static fn( $id ) => ! in_array( (int) $id, $donation_ids, true ) ) );
 	}
 
 	/**

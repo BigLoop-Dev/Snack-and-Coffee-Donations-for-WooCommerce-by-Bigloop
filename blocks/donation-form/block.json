@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "coffee-snack-donations/donation-form",
+	"version": "0.1.0",
+	"title": "Donation form",
+	"category": "widgets",
+	"icon": "coffee",
+	"description": "Let visitors buy you a coffee or a snack with preset or custom amounts.",
+	"keywords": [ "donation", "donate", "coffee", "tip", "support" ],
+	"textdomain": "coffee-snack-donations",
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full", "left", "center", "right" ],
+		"spacing": { "margin": true }
+	},
+	"attributes": {
+		"title": { "type": "string", "default": "" },
+		"description": { "type": "string", "default": "" },
+		"amounts": { "type": "string", "default": "" },
+		"defaultAmount": { "type": "string", "default": "" },
+		"customLabel": { "type": "string", "default": "" },
+		"buttonLabel": { "type": "string", "default": "" },
+		"messageLabel": { "type": "string", "default": "" },
+		"showMessage": { "type": "string", "default": "" },
+		"showRecurring": { "type": "string", "default": "" },
+		"icon": { "type": "string", "default": "" },
+		"accentColor": { "type": "string", "default": "" },
+		"accentTextColor": { "type": "string", "default": "" },
+		"textColor": { "type": "string", "default": "" },
+		"backgroundColor": { "type": "string", "default": "" },
+		"buttonStyle": { "type": "string", "default": "" },
+		"buttonShape": { "type": "string", "default": "" },
+		"buttonSize": { "type": "string", "default": "" }
+	},
+	"editorScript": "file:./index.js",
+	"style": "csdw-form",
+	"viewScript": "csdw-form"
+}

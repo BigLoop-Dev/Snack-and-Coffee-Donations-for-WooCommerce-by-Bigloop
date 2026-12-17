@@ -49,7 +49,7 @@ class CSDW_Settings {
 				'type'  => 'title',
 				'desc'  => sprintf(
 					/* translators: %s: shortcode. */
-					__( 'Add the donation form anywhere with the %s shortcode.', 'coffee-snack-donations' ),
+					__( 'Add the donation form with the "Donation form" block, the Elementor widget or the %s shortcode.', 'coffee-snack-donations' ),
 					'<code>[coffee_snack_donation]</code>'
 				),
 				'id'    => 'csdw_amounts_section',
@@ -157,6 +157,188 @@ class CSDW_Settings {
 			),
 		);
 
+		$choices = CSDW_Form::choices();
+
+		$settings = array_merge(
+			$settings,
+			array(
+				array(
+					'title' => __( 'Form design', 'coffee-snack-donations' ),
+					'type'  => 'title',
+					'desc'  => __( 'Defaults for every donation form. Each block, Elementor widget or shortcode can override them.', 'coffee-snack-donations' ),
+					'id'    => 'csdw_design_section',
+				),
+				array(
+					'title'   => __( 'Title', 'coffee-snack-donations' ),
+					'id'      => 'csdw_form_title',
+					'type'    => 'text',
+					'default' => $d['csdw_form_title'],
+				),
+				array(
+					'title'   => __( 'Description', 'coffee-snack-donations' ),
+					'id'      => 'csdw_form_description',
+					'type'    => 'textarea',
+					'default' => $d['csdw_form_description'],
+				),
+				array(
+					'title'   => __( 'Icon', 'coffee-snack-donations' ),
+					'id'      => 'csdw_icon',
+					'type'    => 'select',
+					'default' => $d['csdw_icon'],
+					'options' => $choices['icon'],
+				),
+				array(
+					'title'   => __( 'Message field label', 'coffee-snack-donations' ),
+					'id'      => 'csdw_message_label',
+					'type'    => 'text',
+					'default' => $d['csdw_message_label'],
+				),
+				array(
+					'title'   => __( 'Accent color', 'coffee-snack-donations' ),
+					'desc'    => __( 'Buttons, borders and the selected amount.', 'coffee-snack-donations' ),
+					'id'      => 'csdw_accent_color',
+					'type'    => 'color',
+					'default' => $d['csdw_accent_color'],
+					'css'     => 'width:6em;',
+				),
+				array(
+					'title'   => __( 'Button text color', 'coffee-snack-donations' ),
+					'id'      => 'csdw_accent_text_color',
+					'type'    => 'color',
+					'default' => $d['csdw_accent_text_color'],
+					'css'     => 'width:6em;',
+				),
+				array(
+					'title'   => __( 'Text color', 'coffee-snack-donations' ),
+					'desc'    => __( 'Leave empty to use your theme\'s text color.', 'coffee-snack-donations' ),
+					'id'      => 'csdw_text_color',
+					'type'    => 'color',
+					'default' => $d['csdw_text_color'],
+					'css'     => 'width:6em;',
+				),
+				array(
+					'title'   => __( 'Background color', 'coffee-snack-donations' ),
+					'desc'    => __( 'Leave empty for no background.', 'coffee-snack-donations' ),
+					'id'      => 'csdw_background_color',
+					'type'    => 'color',
+					'default' => $d['csdw_background_color'],
+					'css'     => 'width:6em;',
+				),
+				array(
+					'title'   => __( 'Button style', 'coffee-snack-donations' ),
+					'id'      => 'csdw_button_style',
+					'type'    => 'select',
+					'default' => $d['csdw_button_style'],
+					'options' => $choices['button_style'],
+				),
+				array(
+					'title'   => __( 'Button shape', 'coffee-snack-donations' ),
+					'id'      => 'csdw_button_shape',
+					'type'    => 'select',
+					'default' => $d['csdw_button_shape'],
+					'options' => $choices['button_shape'],
+				),
+				array(
+					'title'   => __( 'Button size', 'coffee-snack-donations' ),
+					'id'      => 'csdw_button_size',
+					'type'    => 'select',
+					'default' => $d['csdw_button_size'],
+					'options' => $choices['button_size'],
+				),
+				array(
+					'type' => 'sectionend',
+					'id'   => 'csdw_design_section',
+				),
+
+				array(
+					'title' => __( 'Recurring donations', 'coffee-snack-donations' ),
+					'type'  => 'title',
+					'desc'  => csdw_subscriptions_active()
+						? __( 'Recurring donations are processed by WooCommerce Subscriptions.', 'coffee-snack-donations' )
+						: __( 'Install and activate WooCommerce Subscriptions to accept recurring donations. Until then the frequency options stay hidden.', 'coffee-snack-donations' ),
+					'id'    => 'csdw_recurring_section',
+				),
+				array(
+					'title'   => __( 'Recurring donations', 'coffee-snack-donations' ),
+					'desc'    => __( 'Let donors give monthly or yearly', 'coffee-snack-donations' ),
+					'id'      => 'csdw_recurring_enabled',
+					'type'    => 'checkbox',
+					'default' => $d['csdw_recurring_enabled'],
+				),
+				array(
+					'title'   => __( 'Frequencies offered', 'coffee-snack-donations' ),
+					'id'      => 'csdw_recurring_periods',
+					'type'    => 'multiselect',
+					'class'   => 'wc-enhanced-select',
+					'default' => $d['csdw_recurring_periods'],
+					'options' => array(
+						'month' => __( 'Monthly', 'coffee-snack-donations' ),
+						'year'  => __( 'Yearly', 'coffee-snack-donations' ),
+					),
+				),
+				array(
+					'title'   => __( '"One-time" label', 'coffee-snack-donations' ),
+					'id'      => 'csdw_onetime_label',
+					'type'    => 'text',
+					'default' => $d['csdw_onetime_label'],
+				),
+				array(
+					'title'   => __( '"Monthly" label', 'coffee-snack-donations' ),
+					'id'      => 'csdw_monthly_label',
+					'type'    => 'text',
+					'default' => $d['csdw_monthly_label'],
+				),
+				array(
+					'title'   => __( '"Yearly" label', 'coffee-snack-donations' ),
+					'id'      => 'csdw_yearly_label',
+					'type'    => 'text',
+					'default' => $d['csdw_yearly_label'],
+				),
+				array(
+					'type' => 'sectionend',
+					'id'   => 'csdw_recurring_section',
+				),
+
+				array(
+					'title' => __( 'After the donation', 'coffee-snack-donations' ),
+					'type'  => 'title',
+					'id'    => 'csdw_after_section',
+				),
+				array(
+					'title'   => __( 'Thank-you message', 'coffee-snack-donations' ),
+					'desc'    => __( 'Shown on the order received page and in the donation email.', 'coffee-snack-donations' ),
+					'id'      => 'csdw_thankyou_message',
+					'type'    => 'textarea',
+					'default' => $d['csdw_thankyou_message'],
+					'css'     => 'min-height:80px;',
+				),
+				array(
+					'title'   => __( 'My Account tab', 'coffee-snack-donations' ),
+					'desc'    => __( 'Show a Donations tab in My Account', 'coffee-snack-donations' ),
+					'id'      => 'csdw_myaccount_enabled',
+					'type'    => 'checkbox',
+					'default' => $d['csdw_myaccount_enabled'],
+				),
+				array(
+					'title'   => __( 'Tab name', 'coffee-snack-donations' ),
+					'id'      => 'csdw_myaccount_label',
+					'type'    => 'text',
+					'default' => $d['csdw_myaccount_label'],
+				),
+				array(
+					'title'   => __( 'Orders tab', 'coffee-snack-donations' ),
+					'desc'    => __( 'Hide donations from the regular Orders tab', 'coffee-snack-donations' ),
+					'id'      => 'csdw_hide_from_orders',
+					'type'    => 'checkbox',
+					'default' => $d['csdw_hide_from_orders'],
+				),
+				array(
+					'type' => 'sectionend',
+					'id'   => 'csdw_after_section',
+				),
+			)
+		);
+
 		if ( $product_id ) {
 			$settings[] = array(
 				'title' => __( 'Donation product', 'coffee-snack-donations' ),
@@ -194,6 +376,9 @@ class CSDW_Settings {
 	 */
 	public static function save() {
 		woocommerce_update_options( self::get_settings() );
+
+		// The My Account endpoint may have been switched on or off.
+		update_option( 'csdw_flush_rewrite_rules', 'yes' );
 
 		$product = wc_get_product( csdw_get_donation_product_id() );
 		$title   = (string) csdw_get_option( 'csdw_donation_title' );

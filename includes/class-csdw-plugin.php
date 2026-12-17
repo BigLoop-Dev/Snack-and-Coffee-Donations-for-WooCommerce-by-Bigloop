@@ -40,15 +40,33 @@ final class CSDW_Plugin {
 			return;
 		}
 
+		// Components read translated settings, so they start on init (translations are ready by then).
+		add_action( 'init', array( $this, 'load' ), 0 );
+	}
+
+	/**
+	 * Load and start the plugin's components.
+	 */
+	public function load() {
 		require_once CSDW_PATH . 'includes/class-csdw-donation-product.php';
 		require_once CSDW_PATH . 'includes/class-csdw-cart.php';
 		require_once CSDW_PATH . 'includes/class-csdw-order.php';
 		require_once CSDW_PATH . 'includes/class-csdw-form.php';
+		require_once CSDW_PATH . 'includes/class-csdw-account.php';
+		require_once CSDW_PATH . 'includes/class-csdw-thankyou.php';
+		require_once CSDW_PATH . 'includes/class-csdw-emails.php';
+		require_once CSDW_PATH . 'includes/integrations/class-csdw-block.php';
+		require_once CSDW_PATH . 'includes/integrations/class-csdw-elementor.php';
 
 		CSDW_Donation_Product::init();
 		CSDW_Cart::init();
 		CSDW_Order::init();
 		CSDW_Form::init();
+		CSDW_Account::init();
+		CSDW_Thankyou::init();
+		CSDW_Emails::init();
+		CSDW_Block::init();
+		CSDW_Elementor::init();
 
 		if ( is_admin() ) {
 			require_once CSDW_PATH . 'includes/admin/class-csdw-settings.php';
@@ -66,6 +84,7 @@ final class CSDW_Plugin {
 		}
 		require_once CSDW_PATH . 'includes/class-csdw-donation-product.php';
 		CSDW_Donation_Product::ensure_product();
+		update_option( 'csdw_flush_rewrite_rules', 'yes' );
 	}
 
 	/**

@@ -1,0 +1,53 @@
+<?php
+/**
+ * Donation card on the thank-you page.
+ *
+ * Override by copying to yourtheme/coffee-snack-donations/thankyou.php.
+ *
+ * @package CoffeeSnackDonations
+ *
+ * @var WC_Order $order
+ * @var string   $name
+ * @var string   $message
+ * @var string   $thankyou
+ * @var string   $period
+ * @var string   $icon
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+$csdw_suffix = csdw_period_suffix( $period );
+?>
+<section class="csdw-thankyou">
+	<?php if ( '' !== $icon ) : ?>
+		<div class="csdw-thankyou__icon" aria-hidden="true"><?php echo esc_html( $icon ); ?></div>
+	<?php endif; ?>
+
+	<h2 class="csdw-thankyou__title">
+		<?php
+		if ( '' !== $name ) {
+			/* translators: %s: donor first name. */
+			echo esc_html( sprintf( __( 'Thank you, %s!', 'coffee-snack-donations' ), $name ) );
+		} else {
+			esc_html_e( 'Thank you!', 'coffee-snack-donations' );
+		}
+		?>
+	</h2>
+
+	<p class="csdw-thankyou__amount">
+		<?php echo wp_kses_post( wc_price( $order->get_total(), array( 'currency' => $order->get_currency() ) ) ); ?>
+		<?php if ( '' !== $csdw_suffix ) : ?>
+			<small><?php echo esc_html( $csdw_suffix ); ?></small>
+		<?php endif; ?>
+	</p>
+
+	<?php if ( '' !== $thankyou ) : ?>
+		<div class="csdw-thankyou__text"><?php echo wp_kses_post( wpautop( $thankyou ) ); ?></div>
+	<?php endif; ?>
+
+	<?php if ( '' !== $message ) : ?>
+		<blockquote class="csdw-quote">
+			<?php echo wp_kses_post( wpautop( esc_html( $message ) ) ); ?>
+		</blockquote>
+	<?php endif; ?>
+</section>

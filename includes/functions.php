@@ -25,6 +25,26 @@ function csdw_default_options() {
 		'csdw_button_label'       => __( 'Donate', 'coffee-snack-donations' ),
 		'csdw_after_add'          => 'checkout',
 		'csdw_donation_title'     => __( 'Donation', 'coffee-snack-donations' ),
+		'csdw_form_title'         => __( 'Support my work', 'coffee-snack-donations' ),
+		'csdw_form_description'   => __( 'If you enjoy my work, a small donation keeps it going. Thank you!', 'coffee-snack-donations' ),
+		'csdw_message_label'      => __( 'Leave a message (optional)', 'coffee-snack-donations' ),
+		'csdw_icon'               => 'coffee',
+		'csdw_accent_color'       => '#6f4e37',
+		'csdw_accent_text_color'  => '#ffffff',
+		'csdw_text_color'         => '',
+		'csdw_background_color'   => '#fbf7f3',
+		'csdw_button_style'       => 'filled',
+		'csdw_button_shape'       => 'rounded',
+		'csdw_button_size'        => 'medium',
+		'csdw_recurring_enabled'  => 'yes',
+		'csdw_recurring_periods'  => array( 'month' ),
+		'csdw_onetime_label'      => __( 'One-time', 'coffee-snack-donations' ),
+		'csdw_monthly_label'      => __( 'Monthly', 'coffee-snack-donations' ),
+		'csdw_yearly_label'       => __( 'Yearly', 'coffee-snack-donations' ),
+		'csdw_thankyou_message'   => __( 'Thank you so much for your support! Your donation really makes a difference.', 'coffee-snack-donations' ),
+		'csdw_myaccount_enabled'  => 'yes',
+		'csdw_myaccount_label'    => __( 'Donations', 'coffee-snack-donations' ),
+		'csdw_hide_from_orders'   => 'yes',
 	);
 }
 
@@ -86,10 +106,11 @@ function csdw_parse_amount( $value ) {
 /**
  * Validate a donation amount against the configured limits.
  *
- * @param float $amount Amount.
+ * @param float   $amount  Amount.
+ * @param float[] $presets Preset amounts shown on the form; defaults to the global presets.
  * @return true|WP_Error
  */
-function csdw_validate_amount( $amount ) {
+function csdw_validate_amount( $amount, $presets = null ) {
 	$min = (float) csdw_get_option( 'csdw_min_amount' );
 	$max = csdw_get_option( 'csdw_max_amount' );
 
@@ -107,7 +128,8 @@ function csdw_validate_amount( $amount ) {
 		return new WP_Error( 'csdw_too_high', sprintf( __( 'The maximum donation is %s.', 'coffee-snack-donations' ), wp_strip_all_tags( wc_price( (float) $max ) ) ) );
 	}
 
-	$is_preset = in_array( $amount, csdw_get_preset_amounts(), false ); // phpcs:ignore WordPress.PHP.StrictInArray.FoundNonStrictFalse -- float comparison.
+	$presets   = is_array( $presets ) ? $presets : csdw_get_preset_amounts();
+	$is_preset = in_array( $amount, $presets, false ); // phpcs:ignore WordPress.PHP.StrictInArray.FoundNonStrictFalse -- float comparison.
 	if ( ! $is_preset && 'yes' !== csdw_get_option( 'csdw_allow_custom' ) ) {
 		return new WP_Error( 'csdw_custom_disabled', __( 'Please choose one of the listed amounts.', 'coffee-snack-donations' ) );
 	}
@@ -116,7 +138,7 @@ function csdw_validate_amount( $amount ) {
 }
 
 /**
- * ID of the hidden donation product.
+ * ID of the hidden one-time donation product.
  *
  * @return int
  */
@@ -125,7 +147,27 @@ function csdw_get_donation_product_id() {
 }
 
 /**
- * Whether a product is the donation product.
+ * IDs of the hidden subscription products, keyed by billing period.
+ *
+ * @return array<string,int>
+ */
+function csdw_get_subscription_product_ids() {
+	$ids = get_option( 'csdw_subscription_product_ids', array() );
+	return is_array( $ids ) ? array_map( 'absint', $ids ) : array();
+}
+
+/**
+ * Every hidden product the plugin uses.
+ *
+ * @return int[]
+ */
+function csdw_get_all_donation_product_ids() {
+	$ids = array_merge( array( csdw_get_donation_product_id() ), array_values( csdw_get_subscription_product_ids() ) );
+	return array_values( array_filter( array_map( 'absint', $ids ) ) );
+}
+
+/**
+ * Whether a product is one of the donation products.
  *
  * @param WC_Product|int $product Product or ID.
  * @return bool
@@ -135,7 +177,102 @@ function csdw_is_donation_product( $product ) {
 	if ( $product instanceof WC_Product && $product->get_parent_id() ) {
 		$id = $product->get_parent_id();
 	}
-	return $id > 0 && csdw_get_donation_product_id() === $id;
+	return $id > 0 && in_array( $id, csdw_get_all_donation_product_ids(), true );
+}
+
+/**
+ * Whether WooCommerce Subscriptions is active and usable.
+ *
+ * @return bool
+ */
+function csdw_subscriptions_active() {
+	return class_exists( 'WC_Subscriptions' ) && class_exists( 'WC_Product_Subscription' ) && function_exists( 'wcs_get_subscriptions' );
+}
+
+/**
+ * Recurring periods offered on the form, e.g. array( 'month' => 'Monthly' ).
+ *
+ * Empty when recurring donations are off or WooCommerce Subscriptions is not active.
+ *
+ * @return array<string,string>
+ */
+function csdw_get_recurring_periods() {
+	if ( ! csdw_subscriptions_active() || 'yes' !== csdw_get_option( 'csdw_recurring_enabled' ) ) {
+		return array();
+	}
+
+	$labels  = array(
+		'month' => (string) csdw_get_option( 'csdw_monthly_label' ),
+		'year'  => (string) csdw_get_option( 'csdw_yearly_label' ),
+	);
+	$enabled = (array) csdw_get_option( 'csdw_recurring_periods' );
+	$periods = array();
+
+	foreach ( $labels as $period => $label ) {
+		if ( in_array( $period, $enabled, true ) ) {
+			$periods[ $period ] = $label;
+		}
+	}
+
+	/**
+	 * Filter the recurring periods offered on the donation form.
+	 *
+	 * @param array<string,string> $periods Period => label.
+	 */
+	return apply_filters( 'csdw_recurring_periods', $periods );
+}
+
+/**
+ * Human label for a billing period, e.g. "month" -> "per month".
+ *
+ * @param string $period Period.
+ * @return string
+ */
+function csdw_period_suffix( $period ) {
+	switch ( $period ) {
+		case 'month':
+			return __( 'per month', 'coffee-snack-donations' );
+		case 'year':
+			return __( 'per year', 'coffee-snack-donations' );
+		default:
+			return '';
+	}
+}
+
+/**
+ * Whether WooCommerce stores orders in its own tables (HPOS).
+ *
+ * @return bool
+ */
+function csdw_hpos_enabled() {
+	return class_exists( \Automattic\WooCommerce\Utilities\OrderUtil::class )
+		&& \Automattic\WooCommerce\Utilities\OrderUtil::custom_orders_table_usage_is_enabled();
+}
+
+/**
+ * Add a donation filter to wc_get_orders() arguments for either storage engine.
+ *
+ * @param array $args    wc_get_orders() arguments.
+ * @param bool  $only_donations True to return only donations, false to exclude them.
+ * @return array
+ */
+function csdw_filter_order_query_args( $args, $only_donations = true ) {
+	if ( csdw_hpos_enabled() ) {
+		$args['meta_query']   = isset( $args['meta_query'] ) ? (array) $args['meta_query'] : array(); // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_query
+		$args['meta_query'][] = $only_donations
+			? array(
+				'key'   => '_csdw_is_donation',
+				'value' => 'yes',
+			)
+			: array(
+				'key'     => '_csdw_is_donation',
+				'compare' => 'NOT EXISTS',
+			);
+	} else {
+		// Translated to a meta query in CSDW_Order::cpt_query_vars().
+		$args['csdw_donation'] = $only_donations ? 'only' : 'exclude';
+	}
+	return $args;
 }
 
 /**

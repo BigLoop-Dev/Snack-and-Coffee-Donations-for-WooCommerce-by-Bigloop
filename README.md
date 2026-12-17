@@ -9,9 +9,9 @@ Donors pick a preset amount or enter their own, can leave a message, and pay thr
 | Step | Scope | State |
 | --- | --- | --- |
 | 1 | Plugin foundation, settings, donation checkout, order flagging | Done |
-| 2 | Customizable form: Gutenberg block, shortcode, Elementor widget | Next |
-| 3 | Recurring donations, My Account "Donations" tab, thank-you page, donation email | Planned |
-| 4 | Testing and WordPress.org release | Planned |
+| 2 | Customizable form: Gutenberg block, shortcode, Elementor widget | Done |
+| 3 | Recurring donations, My Account "Donations" tab, thank-you page, donation email | Done |
+| 4 | Testing and WordPress.org release | Tested in a sandbox; WooCommerce Subscriptions flow still needs a live test |
 
 ## Requirements
 
@@ -24,7 +24,9 @@ Donors pick a preset amount or enter their own, can leave a message, and pay thr
 
 1. Activate WooCommerce and this plugin.
 2. Configure amounts in **WooCommerce › Settings › Donations**.
-3. Add `[coffee_snack_donation]` to any page.
+3. Add the **Donation form** block, the Elementor widget, or `[coffee_snack_donation]` to any page.
+
+See `readme.txt` for every shortcode attribute.
 
 ## Development
 
