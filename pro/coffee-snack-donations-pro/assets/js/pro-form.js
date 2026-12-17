@@ -63,6 +63,8 @@
 		}
 	}
 
+	document.addEventListener( 'csdw:previewupdated', boot );
+
 	if ( 'loading' === document.readyState ) {
 		document.addEventListener( 'DOMContentLoaded', boot );
 	} else {

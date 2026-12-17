@@ -1,0 +1,613 @@
+/* Coffee & Snack Donations: settings screen. */
+.csdw-settings-screen {
+	--csdw-a: #8b5a3c;
+	--csdw-a-dark: #6f4630;
+	--csdw-a-soft: #f6eee8;
+	--csdw-ink: #1d2327;
+	--csdw-muted: #646970;
+	--csdw-line: #e9e6e2;
+	--csdw-radius: 14px;
+}
+
+/* Hide the raw layout for a moment while the cards are built. */
+.csdw-settings-screen:not(.csdw-ready) .csdw-admin__main {
+	visibility: hidden;
+}
+
+.csdw-admin {
+	max-width: 1320px;
+	margin: 20px 0 0;
+	color: var(--csdw-ink);
+}
+
+/* Header */
+.csdw-admin__hero {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	padding: 20px 24px;
+	border-radius: var(--csdw-radius);
+	background: linear-gradient(135deg, #3b2418 0%, #6f4630 55%, #a0694a 100%);
+	color: #fff;
+	box-shadow: 0 8px 24px rgba(59, 36, 24, 0.18);
+}
+
+.csdw-admin__logo {
+	display: grid;
+	place-items: center;
+	flex: 0 0 auto;
+	width: 52px;
+	height: 52px;
+	border-radius: 14px;
+	background: rgba(255, 255, 255, 0.14);
+	font-size: 28px;
+	line-height: 1;
+}
+
+.csdw-admin__hero-text {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.csdw-admin .csdw-admin__title {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	color: #fff;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.csdw-admin__badge {
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: linear-gradient(135deg, #ffd166, #f4a259);
+	color: #3b2418;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.csdw-admin .csdw-admin__subtitle {
+	margin: 4px 0 0;
+	color: rgba(255, 255, 255, 0.82);
+	font-size: 13px;
+}
+
+.csdw-admin__subtitle code {
+	padding: 1px 6px;
+	border-radius: 6px;
+	background: rgba(255, 255, 255, 0.16);
+	color: #fff;
+	font-size: 12px;
+}
+
+.csdw-admin__version {
+	flex: 0 0 auto;
+	padding: 4px 10px;
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.14);
+	font-size: 12px;
+}
+
+/* Section switcher */
+.csdw-admin__nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 16px 0;
+}
+
+.csdw-nav__item {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 8px 14px;
+	border: 1px solid var(--csdw-line);
+	border-radius: 999px;
+	background: #fff;
+	color: var(--csdw-ink);
+	font-size: 13px;
+	font-weight: 500;
+	cursor: pointer;
+	transition: background 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s;
+}
+
+.csdw-nav__item:hover {
+	border-color: var(--csdw-a);
+}
+
+.csdw-nav__item:focus-visible {
+	outline: 2px solid var(--csdw-a);
+	outline-offset: 2px;
+}
+
+.csdw-nav__item.is-active {
+	border-color: var(--csdw-a);
+	background: var(--csdw-a);
+	color: #fff;
+	box-shadow: 0 4px 12px rgba(139, 90, 60, 0.25);
+}
+
+/* Layout */
+.csdw-admin__layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 380px;
+	gap: 24px;
+	align-items: start;
+}
+
+@media (max-width: 1180px) {
+	.csdw-admin__layout {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.csdw-admin__preview {
+		position: static !important;
+	}
+}
+
+/* Cards */
+.csdw-card {
+	margin: 0 0 20px;
+	padding: 4px 24px 8px;
+	border: 1px solid var(--csdw-line);
+	border-radius: var(--csdw-radius);
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.csdw-ready .csdw-card:not(.is-active) {
+	display: none;
+}
+
+.csdw-card__head {
+	padding: 18px 0 14px;
+	border-bottom: 1px solid var(--csdw-line);
+}
+
+.csdw-card--info .csdw-card__head {
+	border-bottom: 0;
+}
+
+.csdw-admin .csdw-card h2 {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 0;
+	font-size: 16px;
+	font-weight: 600;
+}
+
+.csdw-card__icon {
+	display: grid;
+	place-items: center;
+	width: 32px;
+	height: 32px;
+	border-radius: 10px;
+	background: var(--csdw-a-soft);
+	font-size: 16px;
+}
+
+.csdw-card__desc,
+.csdw-card__desc p {
+	margin: 6px 0 0;
+	color: var(--csdw-muted);
+	font-size: 13px;
+}
+
+.csdw-card__desc {
+	padding-left: 42px;
+}
+
+/* Rows: label left, control right. */
+.csdw-card .form-table,
+.csdw-card .form-table > tbody {
+	display: block;
+	width: 100%;
+	margin: 0;
+}
+
+.csdw-card .form-table > tbody > tr {
+	display: grid;
+	grid-template-columns: 220px minmax(0, 1fr);
+	gap: 8px 24px;
+	padding: 16px 0;
+	border-top: 1px solid #f3f1ee;
+}
+
+.csdw-card .form-table > tbody > tr:first-child {
+	border-top: 0;
+}
+
+.csdw-card .form-table > tbody > tr > th,
+.csdw-card .form-table > tbody > tr > td {
+	display: block;
+	width: auto;
+	margin: 0;
+	padding: 0 !important;
+}
+
+.csdw-card .form-table th {
+	padding-top: 9px !important;
+	color: var(--csdw-ink);
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.csdw-card .form-table th .woocommerce-help-tip {
+	margin-left: 4px;
+	color: #a7aaad;
+}
+
+.csdw-row--off {
+	display: none !important;
+}
+
+@media (max-width: 782px) {
+	.csdw-card .form-table > tbody > tr {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.csdw-card .form-table th {
+		padding-top: 0 !important;
+	}
+}
+
+/* Controls */
+.csdw-admin input[type="text"],
+.csdw-admin input[type="number"],
+.csdw-admin input[type="email"],
+.csdw-admin input[type="url"],
+.csdw-admin select,
+.csdw-admin textarea {
+	width: 100%;
+	max-width: 440px;
+	min-height: 38px;
+	padding: 6px 12px;
+	border: 1px solid #d9d4ce;
+	border-radius: 10px;
+	background-color: #fff;
+	box-shadow: none;
+	font-size: 14px;
+	transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.csdw-admin select {
+	padding-right: 32px;
+}
+
+.csdw-admin textarea {
+	min-height: 84px;
+}
+
+.csdw-admin input[type="number"] {
+	max-width: 160px;
+}
+
+.csdw-admin input:focus,
+.csdw-admin select:focus,
+.csdw-admin textarea:focus {
+	border-color: var(--csdw-a);
+	outline: 0;
+	box-shadow: 0 0 0 3px rgba(139, 90, 60, 0.18);
+}
+
+.csdw-admin .description,
+.csdw-admin p.description {
+	margin-top: 6px;
+	color: var(--csdw-muted);
+	font-size: 12.5px;
+}
+
+/* Color fields */
+.csdw-admin input.colorpick {
+	max-width: 130px;
+	font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+	vertical-align: middle;
+}
+
+.csdw-admin .colorpickpreview {
+	width: 38px;
+	height: 38px;
+	margin: 0 8px 0 0;
+	border: 1px solid rgba(0, 0, 0, 0.12);
+	border-radius: 10px;
+	box-shadow: inset 0 0 0 3px #fff;
+	vertical-align: middle;
+}
+
+/* Toggle switches for checkboxes */
+.csdw-admin input[type="checkbox"] {
+	position: relative;
+	width: 40px;
+	height: 22px;
+	margin: 0 10px 0 0;
+	border: 0;
+	border-radius: 999px;
+	background: #cfc9c3;
+	box-shadow: none;
+	vertical-align: middle;
+	cursor: pointer;
+	transition: background 0.2s;
+	appearance: none;
+	-webkit-appearance: none;
+}
+
+.csdw-admin input[type="checkbox"]::before {
+	content: "" !important;
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 16px !important;
+	height: 16px !important;
+	margin: 0 !important;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+	transition: transform 0.2s;
+}
+
+.csdw-admin input[type="checkbox"]:checked {
+	background: var(--csdw-a);
+}
+
+.csdw-admin input[type="checkbox"]:checked::before {
+	transform: translateX(18px);
+}
+
+.csdw-admin input[type="checkbox"]:focus-visible {
+	box-shadow: 0 0 0 3px rgba(139, 90, 60, 0.3);
+}
+
+.csdw-card td fieldset {
+	margin: 0;
+	padding: 0;
+}
+
+.csdw-admin fieldset label {
+	display: inline-flex;
+	align-items: center;
+	margin: 0 !important;
+	padding-top: 6px;
+	font-size: 14px;
+	line-height: 1.4;
+}
+
+/* Multi-select (frequencies) */
+.csdw-admin select[multiple] {
+	min-height: 70px;
+	padding: 6px;
+}
+
+/* Pro tiers table */
+.csdw-admin .csdwp-tiers-table {
+	max-width: none !important;
+	overflow: hidden;
+	border: 1px solid var(--csdw-line);
+	border-radius: 12px;
+	border-collapse: separate;
+	box-shadow: none;
+}
+
+.csdw-admin .csdwp-tiers-table th {
+	padding: 10px 12px !important;
+	background: #faf8f6;
+	color: var(--csdw-muted);
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.03em;
+}
+
+.csdw-admin .csdwp-tiers-table td {
+	padding: 10px 12px;
+	border-top: 1px solid #f3f1ee;
+	vertical-align: middle;
+}
+
+.csdw-admin .csdwp-tiers-table.striped > tbody > :nth-child(odd) {
+	background: #fff;
+}
+
+.csdw-admin .csdwp-tiers-table select {
+	max-width: 230px;
+}
+
+.csdw-admin .csdwp-tiers-table input[type="number"] {
+	max-width: 110px;
+}
+
+.csdw-admin .csdwp-image-picker {
+	margin: 8px 0 0 !important;
+}
+
+.csdw-admin .csdwp-image-preview {
+	border-radius: 8px;
+	background: #faf8f6;
+}
+
+.csdw-admin .csdwp-remove-tier {
+	display: grid;
+	place-items: center;
+	width: 28px;
+	height: 28px;
+	border-radius: 8px;
+	color: #b32d2e;
+	font-size: 18px;
+	text-decoration: none;
+}
+
+.csdw-admin .csdwp-remove-tier:hover {
+	background: #fcf0f1;
+}
+
+/* Buttons */
+.csdw-admin .button:not(.button-link) {
+	min-height: 34px;
+	padding: 0 14px;
+	border-color: var(--csdw-a);
+	border-radius: 9px;
+	color: var(--csdw-a);
+	line-height: 32px;
+}
+
+.csdw-admin .button:not(.button-link):hover {
+	background: var(--csdw-a-soft);
+	color: var(--csdw-a-dark);
+}
+
+/* Sticky save bar (moved into the main column by admin.js) */
+.csdw-settings-screen #mainform p.submit {
+	position: sticky;
+	bottom: 0;
+	z-index: 20;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0;
+	padding: 14px 24px;
+	border: 1px solid var(--csdw-line);
+	border-radius: var(--csdw-radius);
+	background: rgba(255, 255, 255, 0.94);
+	box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.06);
+	backdrop-filter: blur(6px);
+}
+
+.csdw-settings-screen #mainform .woocommerce-save-button {
+	min-height: 40px;
+	padding: 0 22px;
+	border: 0;
+	border-radius: 10px;
+	background: var(--csdw-a);
+	color: #fff;
+	font-weight: 600;
+	box-shadow: 0 4px 12px rgba(139, 90, 60, 0.3);
+}
+
+.csdw-settings-screen #mainform .woocommerce-save-button:hover:not(:disabled) {
+	background: var(--csdw-a-dark);
+}
+
+.csdw-settings-screen #mainform .woocommerce-save-button:disabled {
+	opacity: 0.55;
+	box-shadow: none;
+}
+
+/* Live preview */
+.csdw-admin__preview {
+	position: sticky;
+	top: 46px;
+}
+
+.csdw-admin__preview-card {
+	overflow: hidden;
+	border: 1px solid var(--csdw-line);
+	border-radius: var(--csdw-radius);
+	background: #fff;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+.csdw-admin__preview-head {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 10px 14px;
+	border-bottom: 1px solid var(--csdw-line);
+	background: #faf8f6;
+}
+
+.csdw-admin__dot {
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	background: #e3ddd7;
+}
+
+.csdw-admin__dot:first-child { background: #ff6b6b; }
+.csdw-admin__dot:nth-child(2) { background: #ffd166; }
+.csdw-admin__dot:nth-child(3) { background: #06d6a0; }
+
+.csdw-admin__preview-label {
+	margin-left: auto;
+	color: var(--csdw-muted);
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.csdw-admin__preview-body {
+	padding: 20px;
+	transition: opacity 0.2s;
+}
+
+.csdw-admin__preview-body.is-loading {
+	opacity: 0.6;
+}
+
+.csdw-admin__preview-body .csdw-form {
+	margin: 0;
+	font-size: 14px;
+}
+
+/* Undo admin styles leaking into the preview form. */
+.csdw-admin__preview-body input[type="radio"] {
+	position: absolute;
+	opacity: 0;
+}
+
+.csdw-admin__preview-body input[type="text"],
+.csdw-admin__preview-body input[type="number"],
+.csdw-admin__preview-body textarea {
+	max-width: none;
+}
+
+.csdw-admin__preview-body .csdw-form h3 {
+	margin: 0;
+}
+
+.csdw-admin .csdw-admin__preview-note {
+	margin: 10px 4px 0;
+	color: var(--csdw-muted);
+	font-size: 12px;
+	text-align: center;
+}
+
+/* Wide tables (Pro amount ranges) take the full card width. */
+.csdw-card .form-table > tbody > tr:has(.csdwp-tiers-table) {
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.csdw-card .form-table > tbody > tr:has(.csdwp-tiers-table) > th {
+	padding-top: 0 !important;
+}
+
+.csdw-admin .csdwp-tiers-table td:nth-child(3) {
+	width: 100%;
+}
+
+.csdw-admin .csdwp-tiers-table input[type="text"] {
+	max-width: none;
+}
+
+/* Enhanced selects (frequencies) */
+.csdw-admin .select2-container--default .select2-selection--multiple,
+.csdw-admin .select2-container--default .select2-selection--single {
+	min-height: 38px;
+	border-color: #d9d4ce;
+	border-radius: 10px;
+}
+
+.csdw-admin .select2-container {
+	max-width: 440px;
+}
+
+.csdw-admin .select2-selection__choice {
+	border: 0 !important;
+	border-radius: 999px !important;
+	background: var(--csdw-a-soft) !important;
+	color: var(--csdw-a-dark);
+}

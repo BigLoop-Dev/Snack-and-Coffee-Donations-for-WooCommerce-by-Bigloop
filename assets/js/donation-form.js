@@ -113,6 +113,9 @@
 		boot();
 	}
 
+	// The settings screen's live preview re-renders the form.
+	document.addEventListener( 'csdw:previewupdated', boot );
+
 	// Elementor renders widgets dynamically in the editor preview.
 	window.addEventListener( 'elementor/frontend/init', function () {
 		if ( window.elementorFrontend && window.elementorFrontend.hooks ) {

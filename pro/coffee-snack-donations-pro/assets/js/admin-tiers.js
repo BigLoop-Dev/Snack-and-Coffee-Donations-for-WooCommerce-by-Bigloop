@@ -62,6 +62,7 @@
 			img.src = thumb;
 			img.style.display = '';
 			picker.querySelector( '.csdwp-clear-image' ).style.display = '';
+			document.dispatchEvent( new CustomEvent( 'csdwp:imagechange' ) );
 		} );
 		frame.open();
 	}

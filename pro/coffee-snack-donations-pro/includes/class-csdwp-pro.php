@@ -218,7 +218,7 @@ class CSDWP_Pro {
 			array(
 				'title' => __( 'Illustrations (Pro)', 'coffee-snack-donations-pro' ),
 				'type'  => 'title',
-				'desc'  => __( 'Set "Icon" above to "Changes with the amount" to show a different animated illustration for each amount range. Donations above your highest range show the top illustration. Pick "Your own image" to upload a GIF, PNG or JPG instead.', 'coffee-snack-donations-pro' ),
+				'desc'  => __( 'Set "Icon" in Form design to "Changes with the amount" to show a different animated illustration for each amount range. Donations above your highest range show the top illustration. Pick "Your own image" to upload a GIF, PNG or JPG instead.', 'coffee-snack-donations-pro' ),
 				'id'    => 'csdwp_section',
 			),
 			array(

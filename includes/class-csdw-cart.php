@@ -34,7 +34,8 @@ class CSDW_Cart {
 	 * Process a submitted donation form.
 	 */
 	public static function handle_form_submit() {
-		if ( ! isset( $_POST['csdw_donate_nonce'] ) ) {
+		// Donations come from the front end; the settings screen's preview must never add to a cart.
+		if ( is_admin() || ! isset( $_POST['csdw_donate_nonce'] ) ) {
 			return;
 		}
 

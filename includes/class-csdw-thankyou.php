@@ -197,7 +197,7 @@ class CSDW_Thankyou {
 	 */
 	private static function can_view( $order ) {
 		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- the order key is the access check.
-		$key = isset( $_GET['key'] ) ? wc_clean( wp_unslash( $_GET['key'] ) ) : '';
+		$key = isset( $_GET['key'] ) ? sanitize_text_field( wp_unslash( $_GET['key'] ) ) : '';
 		if ( '' === $key || ! hash_equals( $order->get_order_key(), $key ) ) {
 			return false;
 		}

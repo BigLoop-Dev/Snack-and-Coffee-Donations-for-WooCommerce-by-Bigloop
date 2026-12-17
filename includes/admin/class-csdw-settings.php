@@ -21,6 +21,87 @@ class CSDW_Settings {
 		add_filter( 'woocommerce_settings_tabs_array', array( __CLASS__, 'add_tab' ), 50 );
 		add_action( 'woocommerce_settings_tabs_' . self::TAB, array( __CLASS__, 'output' ) );
 		add_action( 'woocommerce_update_options_' . self::TAB, array( __CLASS__, 'save' ) );
+		add_action( 'admin_enqueue_scripts', array( __CLASS__, 'assets' ) );
+		add_filter( 'admin_body_class', array( __CLASS__, 'body_class' ) );
+		add_action( 'wp_ajax_csdw_preview', array( __CLASS__, 'ajax_preview' ) );
+	}
+
+	/**
+	 * Whether the current screen is our settings tab.
+	 *
+	 * @return bool
+	 */
+	public static function is_screen() {
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- screen check only.
+		return isset( $_GET['page'], $_GET['tab'] ) && 'wc-settings' === $_GET['page'] && self::TAB === $_GET['tab'];
+	}
+
+	/**
+	 * Admin styles and scripts for the settings tab.
+	 */
+	public static function assets() {
+		if ( ! self::is_screen() ) {
+			return;
+		}
+		wp_enqueue_style( 'csdw-admin', CSDW_URL . 'assets/css/admin.css', array(), CSDW_VERSION );
+		wp_enqueue_style( 'csdw-form' );
+		wp_enqueue_script( 'csdw-admin', CSDW_URL . 'assets/js/admin.js', array(), CSDW_VERSION, true );
+		wp_localize_script(
+			'csdw-admin',
+			'csdwAdmin',
+			array(
+				'ajaxUrl' => admin_url( 'admin-ajax.php' ),
+				'nonce'   => wp_create_nonce( 'csdw_preview' ),
+			)
+		);
+	}
+
+	/**
+	 * Mark the body so the modern layout only applies to our tab.
+	 *
+	 * @param string $classes Classes.
+	 * @return string
+	 */
+	public static function body_class( $classes ) {
+		return self::is_screen() ? $classes . ' csdw-settings-screen' : $classes;
+	}
+
+	/**
+	 * Render the preview with the unsaved values from the settings form.
+	 */
+	public static function ajax_preview() {
+		check_ajax_referer( 'csdw_preview', 'nonce' );
+		if ( ! current_user_can( 'manage_woocommerce' ) ) {
+			wp_send_json_error( null, 403 );
+		}
+
+		// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- sanitized below with map_deep().
+		$values = isset( $_POST['values'] ) && is_array( $_POST['values'] ) ? wp_unslash( $_POST['values'] ) : array();
+		foreach ( $values as $name => $value ) {
+			$name = sanitize_key( $name );
+			if ( 0 !== strpos( $name, 'csdw' ) ) {
+				continue;
+			}
+			$value = map_deep( $value, 'sanitize_textarea_field' );
+			add_filter( 'pre_option_' . $name, static fn() => $value );
+		}
+
+		wp_send_json_success( array( 'html' => self::preview_html() ) );
+	}
+
+	/**
+	 * The donation form as a non-submitting preview.
+	 *
+	 * @return string
+	 */
+	private static function preview_html() {
+		$html = CSDW_Form::render( array( 'class' => 'csdw-form--preview' ) );
+		// The settings page is already a form, and forms can't be nested: show it as a div that can't submit.
+		$html = preg_replace( '#<form\b([^>]*)>#', '<div$1>', $html, 1 );
+		$html = str_replace( '</form>', '</div>', $html );
+		$html = str_replace( 'type="submit"', 'type="button"', $html );
+		// Detach the preview's fields from the settings form so they're never saved or submitted.
+		return preg_replace( '#<(input|textarea|select|button)\b#', '<$1 form="csdw-preview-only"', $html );
 	}
 
 	/**
@@ -47,11 +128,7 @@ class CSDW_Settings {
 			array(
 				'title' => __( 'Donation amounts', 'coffee-snack-donations' ),
 				'type'  => 'title',
-				'desc'  => sprintf(
-					/* translators: %s: shortcode. */
-					__( 'Add the donation form with the "Donation form" block, the Elementor widget or the %s shortcode.', 'coffee-snack-donations' ),
-					'<code>[coffee_snack_donation]</code>'
-				),
+				'desc'  => __( 'The amounts donors can pick from, and the limits for amounts they type in.', 'coffee-snack-donations' ),
 				'id'    => 'csdw_amounts_section',
 			),
 			array(
@@ -111,6 +188,7 @@ class CSDW_Settings {
 			array(
 				'title' => __( 'Form and checkout', 'coffee-snack-donations' ),
 				'type'  => 'title',
+				'desc'  => __( 'What donors see on the form, and where they go after clicking Donate.', 'coffee-snack-donations' ),
 				'id'    => 'csdw_form_section',
 			),
 			array(
@@ -302,6 +380,7 @@ class CSDW_Settings {
 				array(
 					'title' => __( 'After the donation', 'coffee-snack-donations' ),
 					'type'  => 'title',
+					'desc'  => __( 'The thank-you page, the celebration and where donors find their donations later.', 'coffee-snack-donations' ),
 					'id'    => 'csdw_after_section',
 				),
 				array(
@@ -375,7 +454,50 @@ class CSDW_Settings {
 	 * Output the tab.
 	 */
 	public static function output() {
-		woocommerce_admin_fields( self::get_settings() );
+		$is_pro = class_exists( 'CSDWP_Pro' );
+		?>
+		<div class="csdw-admin">
+			<div class="csdw-admin__hero">
+				<span class="csdw-admin__logo" aria-hidden="true">☕</span>
+				<div class="csdw-admin__hero-text">
+					<h1 class="csdw-admin__title">
+						<?php esc_html_e( 'Coffee & Snack Donations', 'coffee-snack-donations' ); ?>
+						<?php if ( $is_pro ) : ?>
+							<span class="csdw-admin__badge"><?php esc_html_e( 'Pro', 'coffee-snack-donations' ); ?></span>
+						<?php endif; ?>
+					</h1>
+					<p class="csdw-admin__subtitle">
+						<?php
+						printf(
+							/* translators: %s: shortcode. */
+							esc_html__( 'Add the form with the "Donation form" block, the Elementor widget or the %s shortcode.', 'coffee-snack-donations' ),
+							'<code>[coffee_snack_donation]</code>'
+						);
+						?>
+					</p>
+				</div>
+				<span class="csdw-admin__version">v<?php echo esc_html( CSDW_VERSION ); ?></span>
+			</div>
+			<div class="csdw-admin__nav" role="navigation" aria-label="<?php esc_attr_e( 'Donation settings sections', 'coffee-snack-donations' ); ?>"></div>
+			<div class="csdw-admin__layout">
+				<div class="csdw-admin__main">
+					<?php woocommerce_admin_fields( self::get_settings() ); ?>
+				</div>
+				<aside class="csdw-admin__preview" aria-label="<?php esc_attr_e( 'Live preview', 'coffee-snack-donations' ); ?>">
+					<div class="csdw-admin__preview-card">
+						<div class="csdw-admin__preview-head">
+							<span class="csdw-admin__dot"></span><span class="csdw-admin__dot"></span><span class="csdw-admin__dot"></span>
+							<span class="csdw-admin__preview-label"><?php esc_html_e( 'Live preview', 'coffee-snack-donations' ); ?></span>
+						</div>
+						<div class="csdw-admin__preview-body">
+							<?php echo self::preview_html(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in the form template. ?>
+						</div>
+					</div>
+					<p class="csdw-admin__preview-note"><?php esc_html_e( 'Updates as you edit. Changes apply to your site after you save.', 'coffee-snack-donations' ); ?></p>
+				</aside>
+			</div>
+		</div>
+		<?php
 	}
 
 	/**
