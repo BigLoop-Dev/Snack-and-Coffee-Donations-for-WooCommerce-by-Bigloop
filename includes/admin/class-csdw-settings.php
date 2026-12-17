@@ -24,6 +24,7 @@ class CSDW_Settings {
 		add_action( 'admin_enqueue_scripts', array( __CLASS__, 'assets' ) );
 		add_filter( 'admin_body_class', array( __CLASS__, 'body_class' ) );
 		add_action( 'wp_ajax_csdw_preview', array( __CLASS__, 'ajax_preview' ) );
+		add_action( 'woocommerce_admin_field_csdw_pro_locked', array( __CLASS__, 'render_locked_field' ) );
 	}
 
 	/**
@@ -50,10 +51,98 @@ class CSDW_Settings {
 			'csdw-admin',
 			'csdwAdmin',
 			array(
-				'ajaxUrl' => admin_url( 'admin-ajax.php' ),
-				'nonce'   => wp_create_nonce( 'csdw_preview' ),
+				'ajaxUrl'  => admin_url( 'admin-ajax.php' ),
+				'nonce'    => wp_create_nonce( 'csdw_preview' ),
+				'isPro'    => class_exists( 'CSDWP_Pro' ),
+				'proUrl'   => CSDW_PRO_URL,
+				'proIcons' => array(
+					__( 'Changes with the amount', 'coffee-snack-donations' ),
+					__( 'Steaming coffee', 'coffee-snack-donations' ),
+					__( 'Bagel being bitten', 'coffee-snack-donations' ),
+					__( 'Donut', 'coffee-snack-donations' ),
+					__( 'Burger', 'coffee-snack-donations' ),
+					__( 'Pizza', 'coffee-snack-donations' ),
+					__( 'Red sports car', 'coffee-snack-donations' ),
+					__( 'Your own image or GIF', 'coffee-snack-donations' ),
+				),
+				'proLabel' => __( 'Pro', 'coffee-snack-donations' ),
 			)
 		);
+	}
+
+	/**
+	 * The crown badge for Pro-only options.
+	 *
+	 * @return string
+	 */
+	public static function pro_badge() {
+		return '<a class="csdw-pro-badge" href="' . esc_url( CSDW_PRO_URL ) . '" target="_blank" rel="noopener noreferrer" title="' . esc_attr__( 'Available in Pro', 'coffee-snack-donations' ) . '">👑 ' . esc_html__( 'Pro', 'coffee-snack-donations' ) . '</a>';
+	}
+
+	/**
+	 * Pro options shown locked in the free version. They have no name, so nothing is saved.
+	 *
+	 * @param array $field Field config.
+	 */
+	public static function render_locked_field( $field ) {
+		$art = array(
+			'coffee' => '☕ ' . __( 'Steaming coffee', 'coffee-snack-donations' ),
+			'bagel'  => '🥯 ' . __( 'Bagel being bitten', 'coffee-snack-donations' ),
+			'burger' => '🍔 ' . __( 'Burger', 'coffee-snack-donations' ),
+			'pizza'  => '🍕 ' . __( 'Pizza', 'coffee-snack-donations' ),
+			'car'    => '🏎️ ' . __( 'Red sports car', 'coffee-snack-donations' ),
+		);
+		?>
+		<tr valign="top" class="csdw-locked">
+			<th scope="row" class="titledesc"><?php echo esc_html( $field['title'] ); ?> <?php echo self::pro_badge(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in pro_badge(). ?></th>
+			<td class="forminp" aria-disabled="true">
+				<?php if ( 'tiers' === $field['mock'] ) : ?>
+					<div class="csdw-locked__wrap">
+						<table class="widefat csdwp-tiers-table csdw-locked__table">
+							<thead>
+								<tr>
+									<th><?php esc_html_e( 'Up to', 'coffee-snack-donations' ); ?></th>
+									<th><?php esc_html_e( 'Illustration', 'coffee-snack-donations' ); ?></th>
+									<th><?php esc_html_e( 'Caption', 'coffee-snack-donations' ); ?></th>
+								</tr>
+							</thead>
+							<tbody>
+								<?php
+								$rows = array(
+									array( 10, 'coffee', __( 'That\'s a coffee!', 'coffee-snack-donations' ) ),
+									array( 15, 'bagel', __( 'That\'s a bagel!', 'coffee-snack-donations' ) ),
+									array( 25, 'burger', __( 'That\'s a burger!', 'coffee-snack-donations' ) ),
+									array( 50, 'pizza', __( 'That\'s a whole pizza!', 'coffee-snack-donations' ) ),
+								);
+								foreach ( $rows as $row ) :
+									?>
+									<tr>
+										<td><input type="number" value="<?php echo esc_attr( $row[0] ); ?>" disabled /></td>
+										<td><select disabled><option><?php echo esc_html( $art[ $row[1] ] ); ?></option></select></td>
+										<td><input type="text" value="<?php echo esc_attr( $row[2] ); ?>" disabled /></td>
+									</tr>
+								<?php endforeach; ?>
+							</tbody>
+						</table>
+						<p class="csdw-locked__actions">
+							<button type="button" class="button" disabled><?php esc_html_e( 'Add range', 'coffee-snack-donations' ); ?></button>
+							<button type="button" class="button" disabled>🖼️ <?php esc_html_e( 'Upload GIF or image', 'coffee-snack-donations' ); ?></button>
+						</p>
+						<div class="csdw-locked__overlay">
+							<span class="csdw-locked__crown" aria-hidden="true">👑</span>
+							<strong><?php esc_html_e( 'Make every amount a little celebration', 'coffee-snack-donations' ); ?></strong>
+							<span><?php esc_html_e( 'Steaming coffee, a bitten bagel, a donut, burger, pizza and a red sports car, animated and picked by the amount. Or upload your own GIFs.', 'coffee-snack-donations' ); ?></span>
+							<a class="csdw-locked__cta" href="<?php echo esc_url( CSDW_PRO_URL ); ?>" target="_blank" rel="noopener noreferrer">👑 <?php esc_html_e( 'Unlock with Pro', 'coffee-snack-donations' ); ?></a>
+						</div>
+					</div>
+				<?php elseif ( 'top' === $field['mock'] ) : ?>
+					<select disabled><option><?php echo esc_html( $art['car'] ); ?></option></select>
+				<?php else : ?>
+					<input type="text" value="<?php esc_attr_e( 'Whoa, that\'s a sports car!', 'coffee-snack-donations' ); ?>" disabled />
+				<?php endif; ?>
+			</td>
+		</tr>
+		<?php
 	}
 
 	/**
@@ -445,15 +534,28 @@ class CSDW_Settings {
 		if ( ! class_exists( 'CSDWP_Pro' ) ) {
 			$teaser = array(
 				array(
-					'title' => __( 'Pro illustrations', 'coffee-snack-donations' ),
+					'title' => __( 'Illustrations', 'coffee-snack-donations' ),
 					'type'  => 'title',
-					'desc'  => sprintf(
-						'%1$s <a href="%2$s" target="_blank" rel="noopener noreferrer">%3$s</a>',
-						esc_html__( 'Swap the emoji for animated illustrations: steaming coffee, a bagel being bitten, a donut, burger, pizza and a red sports car, chosen by the amount donated. You can also upload your own GIFs or images for each amount range.', 'coffee-snack-donations' ),
-						esc_url( CSDW_PRO_URL ),
-						esc_html__( 'See Pro →', 'coffee-snack-donations' )
-					),
+					'desc'  => __( 'Animated illustrations that change with the amount donated, or your own GIFs and images. Available in Pro.', 'coffee-snack-donations' ),
 					'id'    => 'csdwp_section',
+				),
+				array(
+					'title' => __( 'Amount ranges', 'coffee-snack-donations' ),
+					'id'    => 'csdw_locked_tiers',
+					'type'  => 'csdw_pro_locked',
+					'mock'  => 'tiers',
+				),
+				array(
+					'title' => __( 'Above the highest range', 'coffee-snack-donations' ),
+					'id'    => 'csdw_locked_top',
+					'type'  => 'csdw_pro_locked',
+					'mock'  => 'top',
+				),
+				array(
+					'title' => __( 'Caption above the highest range', 'coffee-snack-donations' ),
+					'id'    => 'csdw_locked_caption',
+					'type'  => 'csdw_pro_locked',
+					'mock'  => 'caption',
 				),
 				array(
 					'type' => 'sectionend',
