@@ -23,7 +23,8 @@ define( 'CSDW_VERSION', '0.1.0' );
 define( 'CSDW_FILE', __FILE__ );
 define( 'CSDW_PATH', plugin_dir_path( __FILE__ ) );
 define( 'CSDW_URL', plugin_dir_url( __FILE__ ) );
-define( 'CSDW_SUPPORT_URL', '' ); // Bigloop's own "Buy me a coffee" page, shown on the Plugins screen.
+define( 'CSDW_SUPPORT_URL', 'https://bigloop.dev/buy-us-coffee' );
+define( 'CSDW_PRO_URL', 'https://bigloop.dev/donations-pro' );
 
 require_once CSDW_PATH . 'includes/functions.php';
 require_once CSDW_PATH . 'includes/class-csdw-plugin.php';

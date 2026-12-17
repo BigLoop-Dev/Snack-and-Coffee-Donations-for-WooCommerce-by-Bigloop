@@ -101,16 +101,20 @@ final class CSDW_Plugin {
 	}
 
 	/**
-	 * Add a "Buy me a coffee" link under the plugin description.
+	 * Add "Get Pro" and "Buy me a coffee" links under the plugin description.
 	 *
 	 * @param string[] $links Links.
 	 * @param string   $file  Plugin file.
 	 * @return string[]
 	 */
 	public function row_meta( $links, $file ) {
-		if ( plugin_basename( CSDW_FILE ) === $file && '' !== CSDW_SUPPORT_URL ) {
-			$links[] = '<a href="' . esc_url( CSDW_SUPPORT_URL ) . '" target="_blank" rel="noopener noreferrer">☕ ' . esc_html__( 'Buy me a coffee', 'coffee-snack-donations' ) . '</a>';
+		if ( plugin_basename( CSDW_FILE ) !== $file ) {
+			return $links;
 		}
+		if ( ! class_exists( 'CSDWP_Pro' ) ) {
+			$links[] = '<a href="' . esc_url( CSDW_PRO_URL ) . '" target="_blank" rel="noopener noreferrer"><strong>✨ ' . esc_html__( 'Get Pro', 'coffee-snack-donations' ) . '</strong></a>';
+		}
+		$links[] = '<a href="' . esc_url( CSDW_SUPPORT_URL ) . '" target="_blank" rel="noopener noreferrer">☕ ' . esc_html__( 'Buy me a coffee', 'coffee-snack-donations' ) . '</a>';
 		return $links;
 	}
 

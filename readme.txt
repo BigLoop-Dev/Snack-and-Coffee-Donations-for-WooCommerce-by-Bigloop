@@ -1,5 +1,6 @@
 === Coffee & Snack Donations for WooCommerce ===
 Contributors: bigloop
+Donate link: https://bigloop.dev/buy-us-coffee
 Tags: donation, donations, woocommerce, tip jar, recurring donations
 Requires at least: 6.4
 Tested up to: 7.2

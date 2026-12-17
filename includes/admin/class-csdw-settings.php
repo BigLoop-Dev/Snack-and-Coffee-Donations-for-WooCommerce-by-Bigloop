@@ -442,6 +442,34 @@ class CSDW_Settings {
 			);
 		}
 
+		if ( ! class_exists( 'CSDWP_Pro' ) ) {
+			$teaser = array(
+				array(
+					'title' => __( 'Pro illustrations', 'coffee-snack-donations' ),
+					'type'  => 'title',
+					'desc'  => sprintf(
+						'%1$s <a href="%2$s" target="_blank" rel="noopener noreferrer">%3$s</a>',
+						esc_html__( 'Swap the emoji for animated illustrations: steaming coffee, a bagel being bitten, a donut, burger, pizza and a red sports car, chosen by the amount donated. You can also upload your own GIFs or images for each amount range.', 'coffee-snack-donations' ),
+						esc_url( CSDW_PRO_URL ),
+						esc_html__( 'See Pro →', 'coffee-snack-donations' )
+					),
+					'id'    => 'csdwp_section',
+				),
+				array(
+					'type' => 'sectionend',
+					'id'   => 'csdwp_section',
+				),
+			);
+			$out    = array();
+			foreach ( $settings as $field ) {
+				$out[] = $field;
+				if ( isset( $field['type'], $field['id'] ) && 'sectionend' === $field['type'] && 'csdw_design_section' === $field['id'] ) {
+					$out = array_merge( $out, $teaser );
+				}
+			}
+			$settings = $out;
+		}
+
 		/**
 		 * Filter the donation settings.
 		 *
@@ -476,7 +504,13 @@ class CSDW_Settings {
 						?>
 					</p>
 				</div>
-				<span class="csdw-admin__version">v<?php echo esc_html( CSDW_VERSION ); ?></span>
+				<div class="csdw-admin__actions">
+					<?php if ( ! $is_pro ) : ?>
+						<a class="csdw-admin__pill csdw-admin__pill--pro" href="<?php echo esc_url( CSDW_PRO_URL ); ?>" target="_blank" rel="noopener noreferrer">✨ <?php esc_html_e( 'Get Pro', 'coffee-snack-donations' ); ?></a>
+					<?php endif; ?>
+					<a class="csdw-admin__pill" href="<?php echo esc_url( CSDW_SUPPORT_URL ); ?>" target="_blank" rel="noopener noreferrer">☕ <?php esc_html_e( 'Buy me a coffee', 'coffee-snack-donations' ); ?></a>
+					<span class="csdw-admin__version">v<?php echo esc_html( CSDW_VERSION ); ?></span>
+				</div>
 			</div>
 			<div class="csdw-admin__nav" role="navigation" aria-label="<?php esc_attr_e( 'Donation settings sections', 'coffee-snack-donations' ); ?>"></div>
 			<div class="csdw-admin__layout">
