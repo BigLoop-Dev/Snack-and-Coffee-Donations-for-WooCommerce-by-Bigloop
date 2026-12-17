@@ -24,6 +24,23 @@ class CSDW_Emails {
 		}
 
 		add_filter( 'woocommerce_email_subject_new_order', array( __CLASS__, 'admin_subject' ), 20, 2 );
+		add_filter( 'woocommerce_email_styles', array( __CLASS__, 'receipt_styles' ), 20, 2 );
+	}
+
+	/**
+	 * The receipt has its own centered design, so drop WooCommerce's colored heading bar.
+	 *
+	 * @param string        $css   Email CSS.
+	 * @param WC_Email|null $email Email being sent.
+	 * @return string
+	 */
+	public static function receipt_styles( $css, $email = null ) {
+		if ( $email instanceof WC_Email && 'csdw_donation_receipt' === $email->id ) {
+			$css .= '#template_header{display:none !important;mso-hide:all;max-height:0;overflow:hidden;background:transparent !important;border:0 !important;}'
+				. '#template_header h1,#header_wrapper{display:none !important;mso-hide:all;font-size:0 !important;line-height:0 !important;padding:0 !important;margin:0 !important;}'
+				. '#body_content table td{padding-top:0;}';
+		}
+		return $css;
 	}
 
 	/**
