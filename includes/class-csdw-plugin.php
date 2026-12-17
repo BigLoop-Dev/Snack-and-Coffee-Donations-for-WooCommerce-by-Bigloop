@@ -1,0 +1,89 @@
+<?php
+/**
+ * Main plugin bootstrap.
+ *
+ * @package CoffeeSnackDonations
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+/**
+ * Loads the plugin's components once WooCommerce is available.
+ */
+final class CSDW_Plugin {
+
+	/**
+	 * Singleton instance.
+	 *
+	 * @var CSDW_Plugin|null
+	 */
+	private static $instance = null;
+
+	/**
+	 * Get the instance.
+	 *
+	 * @return CSDW_Plugin
+	 */
+	public static function instance() {
+		if ( null === self::$instance ) {
+			self::$instance = new self();
+		}
+		return self::$instance;
+	}
+
+	/**
+	 * Constructor.
+	 */
+	private function __construct() {
+		if ( ! class_exists( 'WooCommerce' ) ) {
+			add_action( 'admin_notices', array( $this, 'missing_woocommerce_notice' ) );
+			return;
+		}
+
+		require_once CSDW_PATH . 'includes/class-csdw-donation-product.php';
+		require_once CSDW_PATH . 'includes/class-csdw-cart.php';
+		require_once CSDW_PATH . 'includes/class-csdw-order.php';
+		require_once CSDW_PATH . 'includes/class-csdw-form.php';
+
+		CSDW_Donation_Product::init();
+		CSDW_Cart::init();
+		CSDW_Order::init();
+		CSDW_Form::init();
+
+		if ( is_admin() ) {
+			require_once CSDW_PATH . 'includes/admin/class-csdw-settings.php';
+			CSDW_Settings::init();
+			add_filter( 'plugin_action_links_' . plugin_basename( CSDW_FILE ), array( $this, 'action_links' ) );
+		}
+	}
+
+	/**
+	 * Activation: create the hidden donation product.
+	 */
+	public static function activate() {
+		if ( ! class_exists( 'WooCommerce' ) ) {
+			return;
+		}
+		require_once CSDW_PATH . 'includes/class-csdw-donation-product.php';
+		CSDW_Donation_Product::ensure_product();
+	}
+
+	/**
+	 * Add a Settings link on the Plugins screen.
+	 *
+	 * @param string[] $links Links.
+	 * @return string[]
+	 */
+	public function action_links( $links ) {
+		$url = admin_url( 'admin.php?page=wc-settings&tab=csdw_donations' );
+		array_unshift( $links, '<a href="' . esc_url( $url ) . '">' . esc_html__( 'Settings', 'coffee-snack-donations' ) . '</a>' );
+		return $links;
+	}
+
+	/**
+	 * Notice shown when WooCommerce is not active.
+	 */
+	public function missing_woocommerce_notice() {
+		echo '<div class="notice notice-error"><p>' . esc_html__( 'Coffee & Snack Donations for WooCommerce needs WooCommerce to be installed and active.', 'coffee-snack-donations' ) . '</p></div>';
+	}
+}

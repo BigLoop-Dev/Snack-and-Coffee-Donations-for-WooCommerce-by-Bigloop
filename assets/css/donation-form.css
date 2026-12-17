@@ -1,0 +1,67 @@
+/* Coffee & Snack Donations: base form styles. Step 2 adds the customizable design options. */
+.csdw-form {
+	--csdw-accent: #6f4e37;
+	--csdw-accent-text: #fff;
+	--csdw-radius: 8px;
+	max-width: 480px;
+}
+
+.csdw-form__amounts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	border: 0;
+	margin: 0 0 1em;
+	padding: 0;
+}
+
+.csdw-amount {
+	position: relative;
+	cursor: pointer;
+}
+
+.csdw-amount input {
+	position: absolute;
+	opacity: 0;
+	inset: 0;
+}
+
+.csdw-amount__label {
+	display: inline-block;
+	padding: 0.6em 1.1em;
+	border: 2px solid var(--csdw-accent);
+	border-radius: var(--csdw-radius);
+	color: var(--csdw-accent);
+	font-weight: 600;
+}
+
+.csdw-amount input:checked + .csdw-amount__label {
+	background: var(--csdw-accent);
+	color: var(--csdw-accent-text);
+}
+
+.csdw-amount input:focus-visible + .csdw-amount__label {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+
+.csdw-form__custom,
+.csdw-form__message {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.csdw-form__custom {
+	display: none;
+}
+
+.csdw-form:has(.csdw-amount--custom input:checked) .csdw-form__custom {
+	display: flex;
+}
+
+.csdw-form__submit {
+	background: var(--csdw-accent);
+	color: var(--csdw-accent-text);
+	border-radius: var(--csdw-radius);
+}
