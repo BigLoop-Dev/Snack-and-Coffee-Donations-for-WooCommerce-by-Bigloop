@@ -77,6 +77,26 @@ class CSDWP_Illustrations {
 	}
 
 	/**
+	 * Markup for an uploaded image (GIF, PNG, JPG, WebP or SVG from the media library).
+	 *
+	 * @param int $attachment_id Attachment ID.
+	 * @return string
+	 */
+	public static function image( $attachment_id ) {
+		$url = wp_get_attachment_image_url( $attachment_id, 'medium' );
+		if ( ! $url ) {
+			return '';
+		}
+		// Animated GIFs lose their animation when resized, so always use the original.
+		if ( 'image/gif' === get_post_mime_type( $attachment_id ) ) {
+			$url = wp_get_attachment_url( $attachment_id );
+		}
+		return '<span class="csdwp-art csdwp-art--image" data-key="image">'
+			. '<img src="' . esc_url( $url ) . '" alt="" loading="lazy" decoding="async" />'
+			. '</span>';
+	}
+
+	/**
 	 * SVG markup for an illustration.
 	 *
 	 * @param string $key Illustration key.
@@ -102,7 +122,7 @@ class CSDWP_Illustrations {
 				$svg = self::pizza();
 				break;
 			case 'car':
-				$svg = self::car();
+				$svg = self::car( $uid );
 				break;
 			default:
 				$svg = '';
@@ -260,28 +280,42 @@ class CSDWP_Illustrations {
 	/**
 	 * Red sports car speeding along.
 	 *
+	 * @param string $uid Unique id prefix for the paint gradient.
 	 * @return string
 	 */
-	private static function car() {
-		$wheel = '<circle r="11" fill="#222"/><circle r="6" fill="#ccc"/>'
-			. '<g class="csdwp-spokes" stroke="#888" stroke-width="2"><line x1="-6" y1="0" x2="6" y2="0"/><line x1="0" y1="-6" x2="0" y2="6"/></g>';
+	private static function car( $uid ) {
+		$grad  = $uid . '-paint';
+		$wheel = '<circle r="11" fill="#151515"/><circle r="8.6" fill="#e6e6e6"/><circle r="7.2" fill="#c81d1d"/>'
+			. '<g stroke="#7a0f12" stroke-width="2" stroke-linecap="round">'
+			. '<line x1="0" y1="-6.4" x2="0" y2="6.4"/><line x1="-5.5" y1="-3.2" x2="5.5" y2="3.2"/><line x1="-5.5" y1="3.2" x2="5.5" y2="-3.2"/>'
+			. '</g><circle r="2.2" fill="#ff7a45"/>';
 
 		return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">'
-			. '<g class="csdwp-speed" stroke="#c7c7c7" stroke-width="3" stroke-linecap="round">'
-			. '<line class="csdwp-speed__1" x1="2" y1="58" x2="18" y2="58"/>'
-			. '<line class="csdwp-speed__2" x1="6" y1="70" x2="24" y2="70"/>'
-			. '<line class="csdwp-speed__3" x1="0" y1="82" x2="14" y2="82"/>'
+			. '<defs><linearGradient id="' . esc_attr( $grad ) . '" x1="0" y1="0" x2="0" y2="1">'
+			. '<stop offset="0" stop-color="#f23b3b"/><stop offset="0.6" stop-color="#e02424"/><stop offset="1" stop-color="#a3141a"/>'
+			. '</linearGradient></defs>'
+			. '<g class="csdwp-speed" stroke="#cfcfcf" stroke-width="2.5" stroke-linecap="round">'
+			. '<line class="csdwp-speed__1" x1="0" y1="66" x2="10" y2="66"/>'
+			. '<line class="csdwp-speed__2" x1="1" y1="76" x2="13" y2="76"/>'
+			. '<line class="csdwp-speed__3" x1="0" y1="86" x2="8" y2="86"/>'
 			. '</g>'
-			. '<ellipse cx="66" cy="100" rx="46" ry="4" fill="#000" opacity="0.1"/>'
+			. '<ellipse cx="63" cy="100" rx="54" ry="3" fill="#000" opacity="0.18"/>'
 			. '<g class="csdwp-car">'
-			. '<path d="M22 84c0-8 4-12 12-14l14-4c6-8 14-14 26-14 10 0 18 6 24 14l6 2c6 2 8 6 8 12v6H22z" fill="#e63946"/>'
-			. '<path d="M52 66c5-7 11-10 20-10 7 0 13 4 17 10z" fill="#bde0fe"/>'
-			. '<path d="M70 56v10" stroke="#e63946" stroke-width="3"/>'
-			. '<path d="M24 80h84" stroke="#b5202c" stroke-width="2"/>'
-			. '<rect x="100" y="74" width="8" height="4" rx="2" fill="#ffd166"/>'
-			. '<rect x="22" y="74" width="6" height="4" rx="2" fill="#ffadad"/>'
-			. '<g transform="translate(42 90)"><g class="csdwp-wheel">' . $wheel . '</g></g>'
-			. '<g transform="translate(92 90)"><g class="csdwp-wheel">' . $wheel . '</g></g>'
+			. '<g class="csdwp-car__body" transform="translate(122 0) scale(-1 1)">'
+			. '<path d="M4 86C4 81 9 79 18 77L38 72C48 65 60 61 74 61C86 61 97 64 105 69L114 68L117 63L119 64L117 74C118 82 117 89 112 92L11 94C6 93 4 90 4 86Z" fill="url(#' . esc_attr( $grad ) . ')" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>'
+			. '<path d="M44 71C53 66 63 63 74 63C85 63 94 66 100 69L50 72Z" fill="#2b2326" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/>'
+			. '<path d="M51 70C58 66 65 64.5 73 64.5L69 67C63 67 58 68.5 54 70.5Z" fill="#76676b"/>'
+			. '<path d="M76 63L77 71" stroke="#111" stroke-width="1.4"/>'
+			. '<path d="M10 83C36 77 72 73 112 72" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>'
+			. '<path d="M62 78L76 76.5L74 84L63 85Z" fill="#1a1a1a"/>'
+			. '<path d="M6 82L18 79L16 83L7 85Z" fill="#f4f4f4" stroke="#111" stroke-width="0.9"/>'
+			. '<path d="M45 68l6-1.5 1 3.5-5 1z" fill="#c81d1d" stroke="#111" stroke-width="1.1" stroke-linejoin="round"/>'
+			. '<path d="M44 93L80 92.5" stroke="#111" stroke-width="2.4" stroke-linecap="round"/>'
+			. '<path d="M17 89A14 14 0 0 1 45 89" fill="#1a1a1a"/>'
+			. '<path d="M81 89A14 14 0 0 1 109 89" fill="#1a1a1a"/>'
+			. '</g>'
+			. '<g transform="translate(91 89)"><g class="csdwp-wheel">' . $wheel . '</g></g>'
+			. '<g transform="translate(27 89)"><g class="csdwp-wheel">' . $wheel . '</g></g>'
 			. '</g>'
 			. '</svg>';
 	}

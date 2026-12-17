@@ -19,6 +19,14 @@
 	transform-origin: center;
 }
 
+/* Uploaded images (GIF, PNG, JPG...). */
+.csdwp-art--image img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
 /* Size inside the plugin's form header and thank-you card. */
 .csdw-form__icon .csdwp-art,
 .csdw-form__icon .csdwp-tiers {
@@ -239,6 +247,11 @@
 
 @keyframes csdwp-spin {
 	to { transform: rotate(360deg); }
+}
+
+.csdwp-car__body {
+	transform-box: view-box !important;
+	transform-origin: 0 0 !important;
 }
 
 .csdwp-car {

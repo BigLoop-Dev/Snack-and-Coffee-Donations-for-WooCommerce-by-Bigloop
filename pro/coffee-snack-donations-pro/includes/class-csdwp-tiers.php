@@ -56,18 +56,19 @@ class CSDWP_Tiers {
 	public static function tiers() {
 		$saved = get_option( 'csdwp_tiers', null );
 		$tiers = is_array( $saved ) ? $saved : self::defaults()['tiers'];
-		$valid = CSDWP_Illustrations::options();
 		$clean = array();
 
 		foreach ( $tiers as $tier ) {
 			$up_to = isset( $tier['up_to'] ) ? (float) $tier['up_to'] : 0;
 			$art   = isset( $tier['art'] ) ? (string) $tier['art'] : '';
-			if ( $up_to <= 0 || ! isset( $valid[ $art ] ) ) {
+			$image = isset( $tier['image'] ) ? absint( $tier['image'] ) : 0;
+			if ( $up_to <= 0 || ! self::is_valid_art( $art, $image ) ) {
 				continue;
 			}
 			$clean[] = array(
 				'up_to'   => $up_to,
 				'art'     => $art,
+				'image'   => $image,
 				'caption' => isset( $tier['caption'] ) ? (string) $tier['caption'] : '',
 			);
 		}
@@ -85,11 +86,53 @@ class CSDWP_Tiers {
 	public static function top() {
 		$defaults = self::defaults()['top'];
 		$art      = (string) get_option( 'csdwp_top_art', $defaults['art'] );
-		$valid    = CSDWP_Illustrations::options();
+		$image    = absint( get_option( 'csdwp_top_image', 0 ) );
+		$valid    = self::is_valid_art( $art, $image );
 		return array(
-			'art'     => isset( $valid[ $art ] ) ? $art : $defaults['art'],
+			'art'     => $valid ? $art : $defaults['art'],
+			'image'   => $valid ? $image : 0,
 			'caption' => (string) get_option( 'csdwp_top_caption', $defaults['caption'] ),
 		);
+	}
+
+	/**
+	 * Whether an illustration choice can be shown.
+	 *
+	 * @param string $art   Illustration key, or "image" for an uploaded image.
+	 * @param int    $image Attachment ID when $art is "image".
+	 * @return bool
+	 */
+	public static function is_valid_art( $art, $image ) {
+		if ( 'image' === $art ) {
+			return $image > 0 && wp_attachment_is_image( $image );
+		}
+		return isset( CSDWP_Illustrations::options()[ $art ] );
+	}
+
+	/**
+	 * Markup for one tier's illustration: an animated drawing or the uploaded image.
+	 *
+	 * @param array  $tier   Tier.
+	 * @param string $key    Key the form script uses to switch tiers.
+	 * @param bool   $active Whether it's visible initially.
+	 * @return string
+	 */
+	public static function art_html( $tier, $key = '', $active = false ) {
+		if ( 'image' === $tier['art'] ) {
+			$html = CSDWP_Illustrations::image( (int) $tier['image'] );
+		} else {
+			$html = CSDWP_Illustrations::svg( $tier['art'] );
+		}
+		if ( '' === $html ) {
+			return '';
+		}
+		if ( '' !== $key ) {
+			$html = preg_replace( '/data-key="[^"]*"/', 'data-key="' . esc_attr( $key ) . '"', $html, 1 );
+		}
+		if ( $active ) {
+			$html = preg_replace( '/class="csdwp-art /', 'class="csdwp-art is-active ', $html, 1 );
+		}
+		return $html;
 	}
 
 	/**
@@ -99,12 +142,15 @@ class CSDWP_Tiers {
 	 * @return array{art:string,caption:string}
 	 */
 	public static function for_amount( $amount ) {
-		foreach ( self::tiers() as $tier ) {
+		foreach ( self::tiers() as $i => $tier ) {
 			if ( $amount <= $tier['up_to'] ) {
+				$tier['key'] = 't' . $i;
 				return $tier;
 			}
 		}
-		return self::top();
+		$top        = self::top();
+		$top['key'] = 'top';
+		return $top;
 	}
 
 	/**
@@ -117,27 +163,25 @@ class CSDWP_Tiers {
 		$tiers   = self::tiers();
 		$top     = self::top();
 		$current = self::for_amount( $initial_amount );
-		$keys    = array_unique( array_merge( wp_list_pluck( $tiers, 'art' ), array( $top['art'] ) ) );
 
 		$arts = '';
-		foreach ( $keys as $key ) {
-			$svg = CSDWP_Illustrations::svg( $key );
-			if ( $key === $current['art'] ) {
-				$svg = preg_replace( '/class="csdwp-art /', 'class="csdwp-art is-active ', $svg, 1 );
-			}
-			$arts .= $svg;
+		$list = array();
+		foreach ( $tiers as $i => $tier ) {
+			$arts  .= self::art_html( $tier, 't' . $i, 't' . $i === $current['key'] );
+			$list[] = array(
+				'upTo'    => $tier['up_to'],
+				'key'     => 't' . $i,
+				'caption' => $tier['caption'],
+			);
 		}
+		$arts .= self::art_html( $top, 'top', 'top' === $current['key'] );
 
 		$data = array(
-			'tiers' => array_map(
-				static fn( $t ) => array(
-					'upTo'    => $t['up_to'],
-					'art'     => $t['art'],
-					'caption' => $t['caption'],
-				),
-				$tiers
+			'tiers' => $list,
+			'top'   => array(
+				'key'     => 'top',
+				'caption' => $top['caption'],
 			),
-			'top'   => $top,
 		);
 
 		return '<span class="csdwp-tiers" data-tiers="' . esc_attr( wp_json_encode( $data ) ) . '">'

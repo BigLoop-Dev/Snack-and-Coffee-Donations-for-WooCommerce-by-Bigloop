@@ -25,7 +25,7 @@
 		var tier = pick( data, amount );
 		var arts = holder.querySelectorAll( '.csdwp-art' );
 		for ( var i = 0; i < arts.length; i++ ) {
-			arts[ i ].classList.toggle( 'is-active', arts[ i ].getAttribute( 'data-key' ) === tier.art );
+			arts[ i ].classList.toggle( 'is-active', arts[ i ].getAttribute( 'data-key' ) === tier.key );
 		}
 
 		var caption = holder.querySelector( '.csdwp-caption' );
