@@ -27,6 +27,14 @@ class CSDW_Thankyou {
 		add_filter( 'woocommerce_thankyou_order_received_title', array( __CLASS__, 'received_title' ), 10, 2 );
 		add_filter( 'woocommerce_endpoint_order-received_title', array( __CLASS__, 'page_title' ) );
 		add_filter( 'render_block_core/heading', array( __CLASS__, 'rename_details_heading' ) );
+
+		// The card already shows the amount and message, so the product table is redundant.
+		add_filter( 'render_block_woocommerce/order-confirmation-totals-wrapper', array( __CLASS__, 'hide_items_block' ) );
+		add_action( 'woocommerce_before_thankyou', array( __CLASS__, 'hide_items_classic' ), 1 );
+
+		// "Donation × 1" reads oddly anywhere it appears.
+		add_filter( 'woocommerce_order_item_quantity_html', array( __CLASS__, 'hide_order_item_quantity' ), 20, 2 );
+		add_filter( 'woocommerce_checkout_cart_item_quantity', array( __CLASS__, 'hide_cart_item_quantity' ), 20, 2 );
 		// Top of the page: before the "Order received" heading in block themes,
 		// and at the start of the thank-you content in classic themes.
 		add_filter( 'render_block_woocommerce/order-confirmation-status', array( __CLASS__, 'prepend_to_status_block' ) );
@@ -60,6 +68,71 @@ class CSDW_Thankyou {
 			return __( 'Donation received', 'coffee-snack-donations' );
 		}
 		return $title;
+	}
+
+	/**
+	 * Whether an order holds nothing but a donation.
+	 *
+	 * @param WC_Order|null $order Order.
+	 * @return bool
+	 */
+	private static function is_donation_only( $order ) {
+		if ( ! $order instanceof WC_Order || ! csdw_is_donation_order( $order ) ) {
+			return false;
+		}
+		foreach ( $order->get_items() as $item ) {
+			if ( 'yes' !== $item->get_meta( '_csdw_donation' ) ) {
+				return false;
+			}
+		}
+		return true;
+	}
+
+	/**
+	 * Drop the order items table from the block order confirmation page.
+	 *
+	 * @param string $block_content Rendered block.
+	 * @return string
+	 */
+	public static function hide_items_block( $block_content ) {
+		if ( ! is_order_received_page() ) {
+			return $block_content;
+		}
+		$order = wc_get_order( absint( get_query_var( 'order-received' ) ) );
+		return self::is_donation_only( $order ) ? '' : $block_content;
+	}
+
+	/**
+	 * Drop the order details table from the classic thank-you page.
+	 *
+	 * @param int $order_id Order ID.
+	 */
+	public static function hide_items_classic( $order_id ) {
+		if ( self::is_donation_only( wc_get_order( $order_id ) ) ) {
+			remove_action( 'woocommerce_thankyou', 'woocommerce_order_details_table', 10 );
+		}
+	}
+
+	/**
+	 * Hide "× 1" for donation items on order screens.
+	 *
+	 * @param string        $html Quantity HTML.
+	 * @param WC_Order_Item $item Item.
+	 * @return string
+	 */
+	public static function hide_order_item_quantity( $html, $item = null ) {
+		return ( $item instanceof WC_Order_Item && 'yes' === $item->get_meta( '_csdw_donation' ) ) ? '' : $html;
+	}
+
+	/**
+	 * Hide "× 1" for donations in the classic checkout review.
+	 *
+	 * @param string $html Quantity HTML.
+	 * @param array  $cart_item Cart item.
+	 * @return string
+	 */
+	public static function hide_cart_item_quantity( $html, $cart_item = array() ) {
+		return isset( $cart_item['csdw_donation'] ) ? '' : $html;
 	}
 
 	/**
