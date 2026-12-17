@@ -48,6 +48,17 @@
 			var amount = isCustom ? parseFloat( customInput && customInput.value ) : parseFloat( choice );
 
 			form.classList.toggle( 'is-custom', isCustom );
+
+			// Let add-ons react to the chosen amount (e.g. swap the illustration).
+			var detail = { amount: amount > 0 ? amount : 0, period: period };
+			var event;
+			try {
+				event = new CustomEvent( 'csdw:amountchange', { bubbles: true, detail: detail } );
+			} catch ( e ) {
+				event = document.createEvent( 'CustomEvent' );
+				event.initCustomEvent( 'csdw:amountchange', true, false, detail );
+			}
+			form.dispatchEvent( event );
 			if ( customInput ) {
 				customInput.required = isCustom;
 			}

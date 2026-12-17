@@ -9,7 +9,7 @@
  * @var string               $form_id
  * @var string               $classes
  * @var string               $style
- * @var string               $icon
+ * @var string               $icon HTML.
  * @var string               $title
  * @var string               $description
  * @var float[]              $amounts
@@ -43,7 +43,7 @@ $csdw_config   = array(
 	<?php if ( '' !== $icon || '' !== $title ) : ?>
 		<div class="csdw-form__header">
 			<?php if ( '' !== $icon ) : ?>
-				<span class="csdw-form__icon" aria-hidden="true"><?php echo esc_html( $icon ); ?></span>
+				<span class="csdw-form__icon" aria-hidden="true"><?php echo wp_kses( $icon, csdw_allowed_illustration_html() ); ?></span>
 			<?php endif; ?>
 			<?php if ( '' !== $title ) : ?>
 				<h3 class="csdw-form__title"><?php echo esc_html( $title ); ?></h3>

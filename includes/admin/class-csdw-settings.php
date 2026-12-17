@@ -313,6 +313,13 @@ class CSDW_Settings {
 					'css'     => 'min-height:80px;',
 				),
 				array(
+					'title'   => __( 'Confetti', 'coffee-snack-donations' ),
+					'desc'    => __( 'Celebrate with a confetti burst on the thank-you page', 'coffee-snack-donations' ),
+					'id'      => 'csdw_confetti',
+					'type'    => 'checkbox',
+					'default' => $d['csdw_confetti'],
+				),
+				array(
 					'title'   => __( 'My Account tab', 'coffee-snack-donations' ),
 					'desc'    => __( 'Show a Donations tab in My Account', 'coffee-snack-donations' ),
 					'id'      => 'csdw_myaccount_enabled',

@@ -1,0 +1,282 @@
+/* Coffee & Snack Donations Pro: animated illustrations. */
+.csdwp-art {
+	display: inline-block;
+	width: 1em;
+	height: 1em;
+	line-height: 0;
+	vertical-align: middle;
+}
+
+.csdwp-art svg {
+	display: block;
+	width: 100%;
+	height: 100%;
+	overflow: visible;
+}
+
+.csdwp-art svg * {
+	transform-box: fill-box;
+	transform-origin: center;
+}
+
+/* Size inside the plugin's form header and thank-you card. */
+.csdw-form__icon .csdwp-art,
+.csdw-form__icon .csdwp-tiers {
+	font-size: 64px;
+}
+
+.csdw-thankyou__icon .csdwp-art {
+	font-size: 120px;
+}
+
+/* Tiered illustrations: only the active one is visible. */
+.csdwp-tiers {
+	position: relative;
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	width: auto;
+	line-height: 1;
+}
+
+.csdwp-tiers__art {
+	position: relative;
+	width: 1em;
+	height: 1em;
+}
+
+.csdwp-tiers__art .csdwp-art {
+	position: absolute;
+	inset: 0;
+	opacity: 0;
+	transform: scale(0.6) translateY(10%);
+	transition: opacity 0.25s ease, transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.csdwp-tiers__art .csdwp-art.is-active {
+	opacity: 1;
+	transform: none;
+}
+
+.csdwp-caption {
+	margin-top: 4px;
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.3;
+	opacity: 0.8;
+	text-align: center;
+}
+
+.csdw-form__header:has(.csdwp-tiers) {
+	flex-direction: column;
+	text-align: center;
+}
+
+.csdw-thankyou .csdwp-caption {
+	font-size: 16px;
+}
+
+/* Coffee: steam rises and fades. */
+.csdwp-steam path {
+	stroke-dasharray: 60;
+	animation: csdwp-steam 3s ease-in-out infinite;
+	opacity: 0;
+}
+
+.csdwp-steam__2 { animation-delay: 0.6s !important; }
+.csdwp-steam__3 { animation-delay: 1.2s !important; }
+
+@keyframes csdwp-steam {
+	0% { opacity: 0; stroke-dashoffset: 60; transform: translateY(8px); }
+	30% { opacity: 0.9; }
+	100% { opacity: 0; stroke-dashoffset: 0; transform: translateY(-10px); }
+}
+
+.csdwp-crema {
+	animation: csdwp-swirl 4s ease-in-out infinite;
+}
+
+@keyframes csdwp-swirl {
+	50% { transform: translateX(8px) scaleX(0.8); }
+}
+
+/* Bagel: three bites, then a fresh bagel. */
+.csdwp-bite {
+	transform: scale(0);
+	animation: csdwp-bite 4.5s infinite;
+}
+
+.csdwp-bite--2 { animation-name: csdwp-bite-2; }
+.csdwp-bite--3 { animation-name: csdwp-bite-3; }
+
+@keyframes csdwp-bite {
+	0%, 14% { transform: scale(0); }
+	20%, 90% { transform: scale(1); }
+	100% { transform: scale(0); }
+}
+
+@keyframes csdwp-bite-2 {
+	0%, 36% { transform: scale(0); }
+	42%, 90% { transform: scale(1); }
+	100% { transform: scale(0); }
+}
+
+@keyframes csdwp-bite-3 {
+	0%, 58% { transform: scale(0); }
+	64%, 90% { transform: scale(1); }
+	100% { transform: scale(0); }
+}
+
+.csdwp-crumb {
+	opacity: 0;
+	animation: csdwp-crumb 4.5s infinite;
+}
+
+.csdwp-crumb--2 { animation-name: csdwp-crumb-2; }
+.csdwp-crumb--3 { animation-name: csdwp-crumb-3; }
+
+@keyframes csdwp-crumb {
+	0%, 18% { opacity: 0; transform: translate(0, 0); }
+	20% { opacity: 1; }
+	34% { opacity: 0; transform: translate(6px, 18px); }
+	100% { opacity: 0; }
+}
+
+@keyframes csdwp-crumb-2 {
+	0%, 40% { opacity: 0; transform: translate(0, 0); }
+	42% { opacity: 1; }
+	56% { opacity: 0; transform: translate(6px, 16px); }
+	100% { opacity: 0; }
+}
+
+@keyframes csdwp-crumb-3 {
+	0%, 62% { opacity: 0; transform: translate(0, 0); }
+	64% { opacity: 1; }
+	78% { opacity: 0; transform: translate(4px, 12px); }
+	100% { opacity: 0; }
+}
+
+/* Donut: gentle bob and twinkling sprinkles. */
+.csdwp-bob {
+	animation: csdwp-bob 2.4s ease-in-out infinite;
+}
+
+.csdwp-donut .csdwp-shadow,
+.csdwp-art--donut .csdwp-shadow {
+	animation: csdwp-shadow 2.4s ease-in-out infinite;
+}
+
+@keyframes csdwp-bob {
+	50% { transform: translateY(-8px) rotate(-6deg); }
+}
+
+@keyframes csdwp-shadow {
+	50% { transform: scaleX(0.8); opacity: 0.05; }
+}
+
+.csdwp-sprinkle {
+	animation: csdwp-twinkle 1.6s ease-in-out infinite;
+}
+
+.csdwp-sprinkle:nth-child(2n) { animation-delay: 0.4s; }
+.csdwp-sprinkle:nth-child(3n) { animation-delay: 0.8s; }
+
+@keyframes csdwp-twinkle {
+	50% { transform: rotate(25deg) scale(1.2); }
+}
+
+/* Burger: layers drop in, hold, repeat. */
+.csdwp-layer {
+	animation: csdwp-drop 3.2s cubic-bezier(0.34, 1.56, 0.64, 1) infinite;
+}
+
+.csdwp-layer--2 { animation-delay: 0.1s; }
+.csdwp-layer--3 { animation-delay: 0.2s; }
+.csdwp-layer--4 { animation-delay: 0.3s; }
+.csdwp-layer--5 { animation-delay: 0.4s; }
+
+@keyframes csdwp-drop {
+	0% { opacity: 0; transform: translateY(-30px); }
+	15%, 85% { opacity: 1; transform: none; }
+	100% { opacity: 0; transform: translateY(-6px); }
+}
+
+/* Pizza: the slice lifts and the cheese stretches. */
+.csdwp-slice {
+	animation: csdwp-lift 2.8s ease-in-out infinite;
+}
+
+@keyframes csdwp-lift {
+	0%, 15% { transform: translateY(0); }
+	50%, 65% { transform: translateY(-14px) rotate(-4deg); }
+	100% { transform: translateY(0); }
+}
+
+.csdwp-string {
+	transform-origin: top !important;
+	animation: csdwp-stretch 2.8s ease-in-out infinite;
+}
+
+.csdwp-string--2 { animation-delay: 0.08s; }
+.csdwp-string--3 { animation-delay: 0.16s; }
+
+@keyframes csdwp-stretch {
+	0%, 15% { transform: translateY(0) scaleY(0.2); }
+	50%, 65% { transform: translateY(-14px) scaleY(1.3); }
+	100% { transform: translateY(0) scaleY(0.2); }
+}
+
+/* Sports car: wheels spin, body bounces, wind rushes past. */
+.csdwp-wheel {
+	animation: csdwp-spin 0.5s linear infinite;
+	transform-origin: 0 0 !important;
+	transform-box: view-box !important;
+}
+
+.csdwp-wheel * {
+	transform-box: view-box !important;
+}
+
+@keyframes csdwp-spin {
+	to { transform: rotate(360deg); }
+}
+
+.csdwp-car {
+	animation: csdwp-rumble 0.4s ease-in-out infinite;
+}
+
+@keyframes csdwp-rumble {
+	50% { transform: translateY(-1.5px); }
+}
+
+.csdwp-speed line {
+	animation: csdwp-wind 0.8s linear infinite;
+}
+
+.csdwp-speed__2 { animation-delay: 0.25s !important; }
+.csdwp-speed__3 { animation-delay: 0.5s !important; }
+
+@keyframes csdwp-wind {
+	0% { opacity: 0; transform: translateX(20px); }
+	30% { opacity: 1; }
+	100% { opacity: 0; transform: translateX(-20px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.csdwp-art *,
+	.csdwp-tiers__art .csdwp-art {
+		animation: none !important;
+		transition: none !important;
+	}
+
+	.csdwp-steam path,
+	.csdwp-crumb {
+		opacity: 0.6;
+	}
+
+	.csdwp-layer,
+	.csdwp-bite {
+		opacity: 1;
+		transform: none;
+	}
+}

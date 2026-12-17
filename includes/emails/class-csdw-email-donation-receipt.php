@@ -115,7 +115,13 @@ class CSDW_Email_Donation_Receipt extends WC_Email {
 			'message'            => $order ? (string) $order->get_meta( '_csdw_donor_message' ) : '',
 			'period'             => $order ? (string) $order->get_meta( '_csdw_period' ) : '',
 			'is_renewal'         => $order && function_exists( 'wcs_order_contains_renewal' ) && wcs_order_contains_renewal( $order ),
-			'icon'               => CSDW_Thankyou::icon(),
+			/**
+			 * Filter the emoji shown at the top of the donation receipt email.
+			 *
+			 * @param string        $icon  Emoji.
+			 * @param WC_Order|null $order Order.
+			 */
+			'icon'               => (string) apply_filters( 'csdw_email_icon', CSDW_Thankyou::icon(), $order ),
 			'account_url'        => wc_get_account_endpoint_url( CSDW_Account::ENDPOINT ),
 			'sent_to_admin'      => false,
 			'plain_text'         => $plain_text,

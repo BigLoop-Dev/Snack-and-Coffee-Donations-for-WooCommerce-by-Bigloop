@@ -72,6 +72,7 @@ final class CSDW_Plugin {
 			require_once CSDW_PATH . 'includes/admin/class-csdw-settings.php';
 			CSDW_Settings::init();
 			add_filter( 'plugin_action_links_' . plugin_basename( CSDW_FILE ), array( $this, 'action_links' ) );
+			add_filter( 'plugin_row_meta', array( $this, 'row_meta' ), 10, 2 );
 		}
 	}
 
@@ -96,6 +97,20 @@ final class CSDW_Plugin {
 	public function action_links( $links ) {
 		$url = admin_url( 'admin.php?page=wc-settings&tab=csdw_donations' );
 		array_unshift( $links, '<a href="' . esc_url( $url ) . '">' . esc_html__( 'Settings', 'coffee-snack-donations' ) . '</a>' );
+		return $links;
+	}
+
+	/**
+	 * Add a "Buy me a coffee" link under the plugin description.
+	 *
+	 * @param string[] $links Links.
+	 * @param string   $file  Plugin file.
+	 * @return string[]
+	 */
+	public function row_meta( $links, $file ) {
+		if ( plugin_basename( CSDW_FILE ) === $file && '' !== CSDW_SUPPORT_URL ) {
+			$links[] = '<a href="' . esc_url( CSDW_SUPPORT_URL ) . '" target="_blank" rel="noopener noreferrer">☕ ' . esc_html__( 'Buy me a coffee', 'coffee-snack-donations' ) . '</a>';
+		}
 		return $links;
 	}
 

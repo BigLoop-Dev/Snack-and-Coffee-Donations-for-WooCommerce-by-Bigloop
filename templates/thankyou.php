@@ -12,6 +12,7 @@
  * @var string   $thankyou
  * @var string   $period
  * @var string   $icon
+ * @var string   $icon_html
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -19,8 +20,8 @@ defined( 'ABSPATH' ) || exit;
 $csdw_suffix = csdw_period_suffix( $period );
 ?>
 <section class="csdw-thankyou">
-	<?php if ( '' !== $icon ) : ?>
-		<div class="csdw-thankyou__icon" aria-hidden="true"><?php echo esc_html( $icon ); ?></div>
+	<?php if ( '' !== $icon_html ) : ?>
+		<div class="csdw-thankyou__icon" aria-hidden="true"><?php echo wp_kses( $icon_html, csdw_allowed_illustration_html() ); ?></div>
 	<?php endif; ?>
 
 	<h2 class="csdw-thankyou__title">

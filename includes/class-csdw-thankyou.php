@@ -219,17 +219,63 @@ class CSDW_Thankyou {
 
 		wp_enqueue_style( 'csdw-form' );
 
+		if ( 'yes' === csdw_get_option( 'csdw_confetti' ) && ! $order->has_status( array( 'cancelled', 'refunded' ) ) ) {
+			self::enqueue_confetti( $order );
+		}
+
+		$icon      = self::icon();
+		$icon_html = '' !== $icon ? '<span class="csdw-emoji">' . esc_html( $icon ) . '</span>' : '';
+
+		/**
+		 * Filter the illustration shown at the top of the thank-you card.
+		 *
+		 * @param string   $icon_html HTML (an emoji by default).
+		 * @param WC_Order $order     Donation order.
+		 */
+		$icon_html = (string) apply_filters( 'csdw_thankyou_icon_html', $icon_html, $order );
+
 		csdw_get_template(
 			'thankyou.php',
 			array(
-				'order'    => $order,
-				'name'     => $order->get_billing_first_name(),
-				'message'  => (string) $order->get_meta( '_csdw_donor_message' ),
-				'thankyou' => (string) csdw_get_option( 'csdw_thankyou_message' ),
-				'period'   => (string) $order->get_meta( '_csdw_period' ),
-				'icon'     => self::icon(),
+				'order'     => $order,
+				'name'      => $order->get_billing_first_name(),
+				'message'   => (string) $order->get_meta( '_csdw_donor_message' ),
+				'thankyou'  => (string) csdw_get_option( 'csdw_thankyou_message' ),
+				'period'    => (string) $order->get_meta( '_csdw_period' ),
+				'icon'      => $icon,
+				'icon_html' => $icon_html,
 			)
 		);
+	}
+
+	/**
+	 * Load the confetti script (once per order, per browser session).
+	 *
+	 * @param WC_Order $order Order.
+	 */
+	private static function enqueue_confetti( $order ) {
+		wp_enqueue_script( 'csdw-confetti', CSDW_URL . 'assets/js/confetti.js', array(), CSDW_VERSION, true );
+
+		$accent = CSDW_Form::sanitize_color( (string) csdw_get_option( 'csdw_accent_color' ) );
+
+		/**
+		 * Filter the confetti settings.
+		 *
+		 * @param array    $settings colors (array), count (int), duration (ms).
+		 * @param WC_Order $order    Donation order.
+		 */
+		$settings = apply_filters(
+			'csdw_confetti_settings',
+			array(
+				'colors'   => array_values( array_filter( array( $accent, '#f4a261', '#e9c46a', '#2a9d8f', '#e76f51', '#8ecae6' ) ) ),
+				'count'    => 160,
+				'duration' => 3500,
+				'once'     => 'csdw-confetti-' . $order->get_id(),
+			),
+			$order
+		);
+
+		wp_add_inline_script( 'csdw-confetti', 'window.csdwConfetti = ' . wp_json_encode( $settings ) . ';', 'before' );
 	}
 
 	/**

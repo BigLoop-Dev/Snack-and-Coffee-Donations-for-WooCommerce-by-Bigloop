@@ -70,6 +70,20 @@ class CSDW_Form {
 	 * @return array<string,array<string,string>>
 	 */
 	public static function choices() {
+		/**
+		 * Filter the choices for the form's select options (icon, button style, shape, size).
+		 *
+		 * @param array $choices Option => value => label.
+		 */
+		return apply_filters( 'csdw_form_choices', self::default_choices() );
+	}
+
+	/**
+	 * Built-in choices.
+	 *
+	 * @return array<string,array<string,string>>
+	 */
+	private static function default_choices() {
 		return array(
 			'icon'         => array(
 				'coffee' => __( 'Coffee', 'coffee-snack-donations' ),
@@ -212,18 +226,29 @@ class CSDW_Form {
 			$classes = array_merge( $classes, array_map( 'sanitize_html_class', explode( ' ', (string) $args['class'] ) ) );
 		}
 
-		$icons = array(
+		$icons     = array(
 			'coffee' => '☕',
 			'snack'  => '🍪',
 			'heart'  => '❤️',
 			'none'   => '',
 		);
+		$emoji     = isset( $icons[ $s['icon'] ] ) ? $icons[ $s['icon'] ] : '';
+		$icon_html = '' !== $emoji ? '<span class="csdw-emoji">' . esc_html( $emoji ) . '</span>' : '';
+
+		/**
+		 * Filter the illustration shown in the form header.
+		 *
+		 * @param string $icon_html HTML (an emoji by default).
+		 * @param string $icon      Icon key chosen for this form.
+		 * @param array  $settings  Resolved form settings.
+		 */
+		$icon_html = (string) apply_filters( 'csdw_form_icon_html', $icon_html, $s['icon'], $s );
 
 		$template_args = array(
 			'form_id'         => wp_unique_id( 'csdw-form-' ),
 			'classes'         => implode( ' ', array_filter( $classes ) ),
 			'style'           => $style,
-			'icon'            => $icons[ $s['icon'] ],
+			'icon'            => $icon_html,
 			'title'           => (string) $s['title'],
 			'description'     => (string) $s['description'],
 			'amounts'         => $amounts,

@@ -45,6 +45,7 @@ function csdw_default_options() {
 		'csdw_myaccount_enabled'  => 'yes',
 		'csdw_myaccount_label'    => __( 'Donations', 'coffee-snack-donations' ),
 		'csdw_hide_from_orders'   => 'yes',
+		'csdw_confetti'           => 'yes',
 	);
 }
 
@@ -294,4 +295,94 @@ function csdw_is_donation_order( $order ) {
  */
 function csdw_get_template( $name, $args = array() ) {
 	wc_get_template( $name, $args, 'coffee-snack-donations/', CSDW_PATH . 'templates/' );
+}
+
+/**
+ * Markup allowed for illustrations (emoji or inline SVG) in the form and thank-you card.
+ *
+ * @return array
+ */
+function csdw_allowed_illustration_html() {
+	$common = array(
+		'class'             => true,
+		'id'                => true,
+		'style'             => true,
+		'fill'              => true,
+		'stroke'            => true,
+		'stroke-width'      => true,
+		'stroke-linecap'    => true,
+		'stroke-linejoin'   => true,
+		'stroke-dasharray'  => true,
+		'stroke-dashoffset' => true,
+		'opacity'           => true,
+		'transform'         => true,
+		'mask'              => true,
+		'clip-path'         => true,
+		'data-tier'         => true,
+		'data-key'          => true,
+	);
+
+	$allowed = array(
+		'span'           => $common + array( 'aria-hidden' => true ),
+		'div'            => $common + array( 'aria-hidden' => true ),
+		'svg'            => $common + array(
+			'xmlns'       => true,
+			'viewbox'     => true,
+			'width'       => true,
+			'height'      => true,
+			'aria-hidden' => true,
+			'focusable'   => true,
+			'role'        => true,
+		),
+		'g'              => $common,
+		'path'           => $common + array( 'd' => true ),
+		'circle'         => $common + array(
+			'cx' => true,
+			'cy' => true,
+			'r'  => true,
+		),
+		'ellipse'        => $common + array(
+			'cx' => true,
+			'cy' => true,
+			'rx' => true,
+			'ry' => true,
+		),
+		'rect'           => $common + array(
+			'x'      => true,
+			'y'      => true,
+			'width'  => true,
+			'height' => true,
+			'rx'     => true,
+			'ry'     => true,
+		),
+		'line'           => $common + array(
+			'x1' => true,
+			'y1' => true,
+			'x2' => true,
+			'y2' => true,
+		),
+		'polygon'        => $common + array( 'points' => true ),
+		'polyline'       => $common + array( 'points' => true ),
+		'defs'           => array(),
+		'mask'           => $common + array( 'maskunits' => true ),
+		'clippath'       => array( 'id' => true ),
+		'lineargradient' => array(
+			'id' => true,
+			'x1' => true,
+			'y1' => true,
+			'x2' => true,
+			'y2' => true,
+		),
+		'stop'           => array(
+			'offset'     => true,
+			'stop-color' => true,
+		),
+	);
+
+	/**
+	 * Filter the markup allowed in illustrations.
+	 *
+	 * @param array $allowed wp_kses() allowed HTML.
+	 */
+	return apply_filters( 'csdw_allowed_illustration_html', $allowed );
 }
