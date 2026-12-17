@@ -24,6 +24,9 @@ class CSDW_Thankyou {
 	 */
 	public static function init() {
 		add_filter( 'woocommerce_thankyou_order_received_text', array( __CLASS__, 'received_text' ), 10, 2 );
+		add_filter( 'woocommerce_thankyou_order_received_title', array( __CLASS__, 'received_title' ), 10, 2 );
+		add_filter( 'woocommerce_endpoint_order-received_title', array( __CLASS__, 'page_title' ) );
+		add_filter( 'render_block_core/heading', array( __CLASS__, 'rename_details_heading' ) );
 		// Top of the page: before the "Order received" heading in block themes,
 		// and at the start of the thank-you content in classic themes.
 		add_filter( 'render_block_woocommerce/order-confirmation-status', array( __CLASS__, 'prepend_to_status_block' ) );
@@ -40,9 +43,54 @@ class CSDW_Thankyou {
 	 */
 	public static function received_text( $text, $order = null ) {
 		if ( $order && csdw_is_donation_order( $order ) ) {
-			return __( 'Your donation has been received.', 'coffee-snack-donations' );
+			return __( 'Here is a summary of your donation.', 'coffee-snack-donations' );
 		}
 		return $text;
+	}
+
+	/**
+	 * Replace "Order completed" / "Order received" headings with donation wording.
+	 *
+	 * @param string        $title Title.
+	 * @param WC_Order|null $order Order.
+	 * @return string
+	 */
+	public static function received_title( $title, $order = null ) {
+		if ( $order instanceof WC_Order && csdw_is_donation_order( $order ) && ! $order->has_status( array( 'failed', 'cancelled', 'refunded' ) ) ) {
+			return __( 'Donation received', 'coffee-snack-donations' );
+		}
+		return $title;
+	}
+
+	/**
+	 * Rename the "Order details" heading of the block order confirmation template.
+	 *
+	 * @param string $block_content Rendered heading.
+	 * @return string
+	 */
+	public static function rename_details_heading( $block_content ) {
+		if ( false === strpos( (string) $block_content, 'Order details' ) || ! is_order_received_page() ) {
+			return $block_content;
+		}
+		$order = wc_get_order( absint( get_query_var( 'order-received' ) ) );
+		if ( ! $order || ! csdw_is_donation_order( $order ) ) {
+			return $block_content;
+		}
+		return str_replace( '>Order details<', '>' . esc_html__( 'Donation details', 'coffee-snack-donations' ) . '<', $block_content );
+	}
+
+	/**
+	 * Page title of the order received endpoint (classic themes).
+	 *
+	 * @param string $title Title.
+	 * @return string
+	 */
+	public static function page_title( $title ) {
+		$order = wc_get_order( absint( get_query_var( 'order-received' ) ) );
+		if ( $order && csdw_is_donation_order( $order ) && self::can_view( $order ) ) {
+			return __( 'Donation received', 'coffee-snack-donations' );
+		}
+		return $title;
 	}
 
 	/**
@@ -52,7 +100,9 @@ class CSDW_Thankyou {
 	 * @return string
 	 */
 	public static function prepend_to_status_block( $block_content ) {
-		if ( '' === trim( (string) $block_content ) ) {
+		// WooCommerce only prints the status heading when the visitor may see the order
+		// (otherwise it shows an email verification form). Follow the same rule.
+		if ( false === strpos( (string) $block_content, '<h1' ) || false !== strpos( (string) $block_content, 'wc_verify_email' ) ) {
 			return $block_content;
 		}
 
