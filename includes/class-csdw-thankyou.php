@@ -13,11 +13,21 @@ defined( 'ABSPATH' ) || exit;
 class CSDW_Thankyou {
 
 	/**
+	 * Whether the card was already printed on this request.
+	 *
+	 * @var bool
+	 */
+	private static $rendered = false;
+
+	/**
 	 * Hook in.
 	 */
 	public static function init() {
 		add_filter( 'woocommerce_thankyou_order_received_text', array( __CLASS__, 'received_text' ), 10, 2 );
-		add_action( 'woocommerce_thankyou', array( __CLASS__, 'render' ), 5 );
+		// Top of the page: before the "Order received" heading in block themes,
+		// and at the start of the thank-you content in classic themes.
+		add_filter( 'render_block_woocommerce/order-confirmation-status', array( __CLASS__, 'prepend_to_status_block' ) );
+		add_action( 'woocommerce_before_thankyou', array( __CLASS__, 'render' ), 5 );
 		add_action( 'woocommerce_order_details_after_order_table', array( __CLASS__, 'order_details_message' ) );
 	}
 
@@ -36,15 +46,53 @@ class CSDW_Thankyou {
 	}
 
 	/**
+	 * Put the card above the order confirmation status block (block themes).
+	 *
+	 * @param string $block_content Rendered block.
+	 * @return string
+	 */
+	public static function prepend_to_status_block( $block_content ) {
+		if ( '' === trim( (string) $block_content ) ) {
+			return $block_content;
+		}
+
+		$order = wc_get_order( absint( get_query_var( 'order-received' ) ) );
+		if ( ! $order || ! self::can_view( $order ) ) {
+			return $block_content;
+		}
+
+		ob_start();
+		self::render( $order->get_id() );
+		return ob_get_clean() . $block_content;
+	}
+
+	/**
+	 * Same check WooCommerce uses: a valid order key, and the right customer when logged in.
+	 *
+	 * @param WC_Order $order Order.
+	 * @return bool
+	 */
+	private static function can_view( $order ) {
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- the order key is the access check.
+		$key = isset( $_GET['key'] ) ? wc_clean( wp_unslash( $_GET['key'] ) ) : '';
+		if ( '' === $key || ! hash_equals( $order->get_order_key(), $key ) ) {
+			return false;
+		}
+		$customer_id = $order->get_customer_id();
+		return ! $customer_id || get_current_user_id() === $customer_id;
+	}
+
+	/**
 	 * Show the donation card at the top of the thank-you page.
 	 *
 	 * @param int $order_id Order ID.
 	 */
 	public static function render( $order_id ) {
 		$order = wc_get_order( $order_id );
-		if ( ! $order || ! csdw_is_donation_order( $order ) || $order->has_status( 'failed' ) ) {
+		if ( self::$rendered || ! $order || ! csdw_is_donation_order( $order ) || $order->has_status( 'failed' ) ) {
 			return;
 		}
+		self::$rendered = true;
 
 		wp_enqueue_style( 'csdw-form' );
 
