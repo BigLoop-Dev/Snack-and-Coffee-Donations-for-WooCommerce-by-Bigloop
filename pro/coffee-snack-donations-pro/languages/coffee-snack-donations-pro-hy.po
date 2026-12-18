@@ -1,0 +1,160 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Coffee & Snack Donations Pro 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-18T20:54:41+00:00\n"
+"PO-Revision-Date: 2026-12-18 12:00+0000\n"
+"Last-Translator: Bigloop\n"
+"Language-Team: Armenian\n"
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: coffee-snack-donations-pro\n"
+
+#. Plugin Name of the plugin
+#: coffee-snack-donations-pro.php
+msgid "Coffee & Snack Donations Pro"
+msgstr "Coffee & Snack Donations Pro"
+
+#. Plugin URI of the plugin
+#: coffee-snack-donations-pro.php
+msgid "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
+msgstr "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
+
+#. Description of the plugin
+#: coffee-snack-donations-pro.php
+msgid "Animated illustrations for Coffee & Snack Donations: steaming coffee, a bagel being bitten, donut, burger, pizza and a red sports car, chosen by donation amount."
+msgstr "Անիմացիոն նկարազարդումներ Coffee & Snack Donations-ի համար՝ գոլորշիացող սուրճ, կծվող բագել, պոնչիկ, բուրգեր, պիցցա և կարմիր սպորտային մեքենա՝ ընտրված ըստ նվիրատվության գումարի։"
+
+#. Author of the plugin
+#: coffee-snack-donations-pro.php
+msgid "Bigloop"
+msgstr "Bigloop"
+
+#: coffee-snack-donations-pro.php:32
+msgid "Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for WooCommerce plugin to be active."
+msgstr "Coffee & Snack Donations Pro-ի համար անհրաժեշտ է, որ անվճար Coffee & Snack Donations for WooCommerce պլագինն ակտիվ լինի։"
+
+#: includes/class-csdwp-illustrations.php:26
+msgid "Steaming coffee"
+msgstr "Գոլորշիացող սուրճ"
+
+#: includes/class-csdwp-illustrations.php:30
+msgid "Bagel being bitten"
+msgstr "Կծվող բագել"
+
+#: includes/class-csdwp-illustrations.php:34
+msgid "Donut"
+msgstr "Պոնչիկ"
+
+#: includes/class-csdwp-illustrations.php:38
+msgid "Burger"
+msgstr "Բուրգեր"
+
+#: includes/class-csdwp-illustrations.php:42
+msgid "Pizza"
+msgstr "Պիցցա"
+
+#: includes/class-csdwp-illustrations.php:46
+msgid "Red sports car"
+msgstr "Կարմիր սպորտային մեքենա"
+
+#: includes/class-csdwp-pro.php:77
+msgid "Choose an image or GIF"
+msgstr "Ընտրեք պատկեր կամ GIF"
+
+#: includes/class-csdwp-pro.php:78
+msgid "Use this image"
+msgstr "Օգտագործել այս պատկերը"
+
+#: includes/class-csdwp-pro.php:106
+msgid "Changes with the amount"
+msgstr "Փոխվում է ըստ գումարի"
+
+#: includes/class-csdwp-pro.php:219
+msgid "Illustrations"
+msgstr "Նկարազարդումներ"
+
+#: includes/class-csdwp-pro.php:221
+msgid "Set \"Icon\" in Form design to \"Changes with the amount\" to show a different animated illustration for each amount range. Donations above your highest range show the top illustration. Pick \"Your own image\" to upload a GIF, PNG or JPG instead."
+msgstr "«Ձևի դիզայն» բաժնում «Պատկերակ»-ը դրեք «Փոխվում է ըստ գումարի»՝ յուրաքանչյուր գումարի միջակայքի համար տարբեր անիմացիոն նկարազարդում ցուցադրելու համար։ Ամենաբարձր միջակայքից մեծ նվիրատվությունները ցուցադրում են վերին նկարազարդումը։ Ընտրեք «Ձեր սեփական պատկերը»՝ GIF, PNG կամ JPG վերբեռնելու համար։"
+
+#: includes/class-csdwp-pro.php:225
+msgid "Amount ranges"
+msgstr "Գումարների միջակայքեր"
+
+#: includes/class-csdwp-pro.php:230
+msgid "Above the highest range"
+msgstr "Ամենաբարձր միջակայքից վեր"
+
+#: includes/class-csdwp-pro.php:238
+msgid "Image above the highest range"
+msgstr "Պատկեր ամենաբարձր միջակայքից վեր"
+
+#: includes/class-csdwp-pro.php:243
+msgid "Caption above the highest range"
+msgstr "Մակագրություն ամենաբարձր միջակայքից վեր"
+
+#: includes/class-csdwp-pro.php:273
+msgid "Your own image (GIF, PNG, JPG)"
+msgstr "Ձեր սեփական պատկերը (GIF, PNG, JPG)"
+
+#: includes/class-csdwp-pro.php:289
+msgid "Choose image"
+msgstr "Ընտրել պատկեր"
+
+#: includes/class-csdwp-pro.php:290 includes/class-csdwp-pro.php:367
+msgid "Remove"
+msgstr "Հեռացնել"
+
+#: includes/class-csdwp-pro.php:305
+msgid "Used when \"Above the highest range\" is set to \"Your own image\"."
+msgstr "Օգտագործվում է, երբ «Ամենաբարձր միջակայքից վեր»-ը դրված է «Ձեր սեփական պատկերը»։"
+
+#: includes/class-csdwp-pro.php:329
+msgid "Remove range"
+msgstr "Հեռացնել միջակայքը"
+
+#. translators: %s: currency symbol.
+#: includes/class-csdwp-pro.php:362
+msgid "Up to (%s)"
+msgstr "Մինչև (%s)"
+
+#: includes/class-csdwp-pro.php:365
+msgid "Illustration"
+msgstr "Նկարազարդում"
+
+#: includes/class-csdwp-pro.php:366
+msgid "Caption"
+msgstr "Մակագրություն"
+
+#: includes/class-csdwp-pro.php:372
+msgid "Add range"
+msgstr "Ավելացնել միջակայք"
+
+#: includes/class-csdwp-pro.php:373
+msgid "Each range starts just above the previous one. Example: up to 10 = coffee, up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
+msgstr "Յուրաքանչյուր միջակայք սկսվում է նախորդից անմիջապես վեր։ Օրինակ՝ մինչև 10 = սուրճ, մինչև 15 = բագել, մինչև 25 = բուրգեր, մինչև 50 = պիցցա։"
+
+#: includes/class-csdwp-tiers.php:26
+msgid "That's a coffee!"
+msgstr "Սա մի սուրճ է։"
+
+#: includes/class-csdwp-tiers.php:31
+msgid "That's a bagel!"
+msgstr "Սա մի բագել է։"
+
+#: includes/class-csdwp-tiers.php:36
+msgid "That's a burger!"
+msgstr "Սա մի բուրգեր է։"
+
+#: includes/class-csdwp-tiers.php:41
+msgid "That's a whole pizza!"
+msgstr "Սա մի ամբողջ պիցցա է։"
+
+#: includes/class-csdwp-tiers.php:46
+msgid "Whoa, that's a sports car!"
+msgstr "Վա՜յ, սա սպորտային մեքենա է։"

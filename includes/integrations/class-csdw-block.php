@@ -31,6 +31,7 @@ class CSDW_Block {
 		);
 
 		if ( $type && ! empty( $type->editor_script_handles ) ) {
+			wp_set_script_translations( $type->editor_script_handles[0], 'coffee-snack-donations', CSDW_PATH . 'languages' );
 			$defaults = array( 'choices' => CSDW_Form::choices() );
 			foreach ( CSDW_Form::option_keys() as $key => $option ) {
 				$value = csdw_get_option( $option );

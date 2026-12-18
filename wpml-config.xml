@@ -1,0 +1,40 @@
+<wpml-config>
+	<!-- Texts set in WooCommerce > Settings > Donations. WPML String Translation and Polylang show them for translation. -->
+	<admin-texts>
+		<key name="csdw_form_title" />
+		<key name="csdw_form_description" />
+		<key name="csdw_custom_label" />
+		<key name="csdw_button_label" />
+		<key name="csdw_message_label" />
+		<key name="csdw_donation_title" />
+		<key name="csdw_onetime_label" />
+		<key name="csdw_monthly_label" />
+		<key name="csdw_yearly_label" />
+		<key name="csdw_thankyou_message" />
+		<key name="csdw_myaccount_label" />
+	</admin-texts>
+
+	<!-- Texts set per block. -->
+	<gutenberg-blocks>
+		<gutenberg-block type="coffee-snack-donations/donation-form" translate="1">
+			<key name="title" />
+			<key name="description" />
+			<key name="customLabel" />
+			<key name="buttonLabel" />
+			<key name="messageLabel" />
+		</gutenberg-block>
+	</gutenberg-blocks>
+
+	<!-- Texts set per Elementor widget. -->
+	<elementor-widgets>
+		<widget name="csdw_donation_form">
+			<fields>
+				<field type="Donation form: title" editor_type="LINE">title</field>
+				<field type="Donation form: description" editor_type="AREA">description</field>
+				<field type="Donation form: custom amount button" editor_type="LINE">custom_label</field>
+				<field type="Donation form: donate button" editor_type="LINE">button_label</field>
+				<field type="Donation form: message label" editor_type="LINE">message_label</field>
+			</fields>
+		</widget>
+	</elementor-widgets>
+</wpml-config>

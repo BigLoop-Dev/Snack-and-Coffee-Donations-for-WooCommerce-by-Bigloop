@@ -58,7 +58,35 @@ function csdw_default_options() {
 function csdw_get_option( $key ) {
 	$defaults = csdw_default_options();
 	$default  = isset( $defaults[ $key ] ) ? $defaults[ $key ] : '';
-	return get_option( $key, $default );
+	$value    = get_option( $key, $default );
+
+	// A saved text that is still the English default follows the site language.
+	$english = csdw_default_texts_en();
+	if ( isset( $english[ $key ] ) && is_string( $value ) && $value === $english[ $key ] ) {
+		return $default;
+	}
+	return $value;
+}
+
+/**
+ * The English defaults of the text options, to recognize untouched texts after saving.
+ *
+ * @return array<string,string>
+ */
+function csdw_default_texts_en() {
+	return array(
+		'csdw_custom_label'     => 'Custom amount',
+		'csdw_button_label'     => 'Donate',
+		'csdw_donation_title'   => 'Donation',
+		'csdw_form_title'       => 'Support my work',
+		'csdw_form_description' => 'If you enjoy my work, a small donation keeps it going. Thank you!',
+		'csdw_message_label'    => 'Leave a message (optional)',
+		'csdw_onetime_label'    => 'One-time',
+		'csdw_monthly_label'    => 'Monthly',
+		'csdw_yearly_label'     => 'Yearly',
+		'csdw_thankyou_message' => 'Thank you so much for your support! Your donation really makes a difference.',
+		'csdw_myaccount_label'  => 'Donations',
+	);
 }
 
 /**

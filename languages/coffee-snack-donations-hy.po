@@ -1,0 +1,901 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Coffee & Snack Donations for WooCommerce 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-18T20:54:45+00:00\n"
+"PO-Revision-Date: 2026-12-18 12:00+0000\n"
+"Last-Translator: Bigloop\n"
+"Language-Team: Armenian\n"
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: coffee-snack-donations\n"
+
+#. Plugin Name of the plugin
+#: coffee-snack-donations.php
+msgid "Coffee & Snack Donations for WooCommerce"
+msgstr "Coffee & Snack Donations for WooCommerce"
+
+#. Plugin URI of the plugin
+#: coffee-snack-donations.php
+msgid "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
+msgstr "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
+
+#. Description of the plugin
+#: coffee-snack-donations.php
+msgid "Let supporters buy you a coffee or a snack through WooCommerce: preset and custom amounts, one-time or recurring, with a dedicated Donations area in My Account."
+msgstr "Թույլ տվեք աջակիցներին հյուրասիրել ձեզ սուրճով կամ խորտիկով WooCommerce-ի միջոցով՝ նախապես սահմանված կամ ազատ գումարներ, միանվագ կամ պարբերական, «Իմ հաշիվը» բաժնում առանձին Նվիրատվություններ էջով։"
+
+#. Author of the plugin
+#: coffee-snack-donations.php
+msgid "Bigloop"
+msgstr "Bigloop"
+
+#: includes/admin/class-csdw-settings.php:59
+msgid "Changes with the amount"
+msgstr "Փոխվում է ըստ գումարի"
+
+#: includes/admin/class-csdw-settings.php:60 includes/admin/class-csdw-settings.php:99
+msgid "Steaming coffee"
+msgstr "Գոլորշիացող սուրճ"
+
+#: includes/admin/class-csdw-settings.php:61 includes/admin/class-csdw-settings.php:100
+msgid "Bagel being bitten"
+msgstr "Կծվող բագել"
+
+#: includes/admin/class-csdw-settings.php:62
+msgid "Donut"
+msgstr "Պոնչիկ"
+
+#: includes/admin/class-csdw-settings.php:63 includes/admin/class-csdw-settings.php:101
+msgid "Burger"
+msgstr "Բուրգեր"
+
+#: includes/admin/class-csdw-settings.php:64 includes/admin/class-csdw-settings.php:102
+msgid "Pizza"
+msgstr "Պիցցա"
+
+#: includes/admin/class-csdw-settings.php:65 includes/admin/class-csdw-settings.php:103
+msgid "Red sports car"
+msgstr "Կարմիր սպորտային մեքենա"
+
+#: includes/admin/class-csdw-settings.php:66
+msgid "Your own image or GIF"
+msgstr "Ձեր սեփական պատկերը կամ GIF-ը"
+
+#: includes/admin/class-csdw-settings.php:68 includes/admin/class-csdw-settings.php:89
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/admin/class-csdw-settings.php:89
+msgid "Available in Pro"
+msgstr "Հասանելի է Pro տարբերակում"
+
+#: includes/admin/class-csdw-settings.php:114
+msgid "Up to"
+msgstr "Մինչև"
+
+#: includes/admin/class-csdw-settings.php:115
+msgid "Illustration"
+msgstr "Նկարազարդում"
+
+#: includes/admin/class-csdw-settings.php:116
+msgid "Caption"
+msgstr "Մակագրություն"
+
+#: includes/admin/class-csdw-settings.php:122
+msgid "That's a coffee!"
+msgstr "Սա մի սուրճ է։"
+
+#: includes/admin/class-csdw-settings.php:123
+msgid "That's a bagel!"
+msgstr "Սա մի բագել է։"
+
+#: includes/admin/class-csdw-settings.php:124
+msgid "That's a burger!"
+msgstr "Սա մի բուրգեր է։"
+
+#: includes/admin/class-csdw-settings.php:125
+msgid "That's a whole pizza!"
+msgstr "Սա մի ամբողջ պիցցա է։"
+
+#: includes/admin/class-csdw-settings.php:138
+msgid "Add range"
+msgstr "Ավելացնել միջակայք"
+
+#: includes/admin/class-csdw-settings.php:139
+msgid "Upload GIF or image"
+msgstr "Վերբեռնել GIF կամ պատկեր"
+
+#: includes/admin/class-csdw-settings.php:143
+msgid "Make every amount a little celebration"
+msgstr "Յուրաքանչյուր գումար դարձրեք փոքրիկ տոն"
+
+#: includes/admin/class-csdw-settings.php:144
+msgid "Steaming coffee, a bitten bagel, a donut, burger, pizza and a red sports car, animated and picked by the amount. Or upload your own GIFs."
+msgstr "Գոլորշիացող սուրճ, կծված բագել, պոնչիկ, բուրգեր, պիցցա և կարմիր սպորտային մեքենա՝ անիմացիոն և ընտրված ըստ գումարի։ Կամ վերբեռնեք ձեր սեփական GIF-երը։"
+
+#: includes/admin/class-csdw-settings.php:145
+msgid "Unlock with Pro"
+msgstr "Բացել Pro-ով"
+
+#: includes/admin/class-csdw-settings.php:151
+msgid "Whoa, that's a sports car!"
+msgstr "Վա՜յ, սա սպորտային մեքենա է։"
+
+#: includes/admin/class-csdw-settings.php:213 includes/class-csdw-order.php:134 includes/functions.php:46
+msgid "Donations"
+msgstr "Նվիրատվություններ"
+
+#: includes/admin/class-csdw-settings.php:228
+msgid "Donation amounts"
+msgstr "Նվիրատվության գումարներ"
+
+#: includes/admin/class-csdw-settings.php:230
+msgid "The amounts donors can pick from, and the limits for amounts they type in."
+msgstr "Գումարները, որոնցից կարող են ընտրել նվիրատուները, և իրենց մուտքագրած գումարների սահմանները։"
+
+#: includes/admin/class-csdw-settings.php:234 includes/integrations/class-csdw-elementor-widget.php:114 blocks/donation-form/index.js:102
+msgid "Preset amounts"
+msgstr "Նախապես սահմանված գումարներ"
+
+#: includes/admin/class-csdw-settings.php:235
+msgid "Comma separated, e.g. 3, 5, 10, 25."
+msgstr "Ստորակետով բաժանված, օր.՝ 3, 5, 10, 25։"
+
+#: includes/admin/class-csdw-settings.php:242 includes/integrations/class-csdw-elementor-widget.php:115 blocks/donation-form/index.js:103
+msgid "Selected by default"
+msgstr "Ընտրված ըստ նախնականի"
+
+#: includes/admin/class-csdw-settings.php:243
+msgid "Must be one of the preset amounts. Leave empty to select the first one."
+msgstr "Պետք է լինի նախապես սահմանված գումարներից մեկը։ Թողեք դատարկ՝ առաջինն ընտրելու համար։"
+
+#: includes/admin/class-csdw-settings.php:249 includes/functions.php:20
+msgid "Custom amount"
+msgstr "Այլ գումար"
+
+#: includes/admin/class-csdw-settings.php:250
+msgid "Let donors enter their own amount"
+msgstr "Թույլ տալ նվիրատուներին մուտքագրել սեփական գումարը"
+
+#: includes/admin/class-csdw-settings.php:256 includes/integrations/class-csdw-elementor-widget.php:116 blocks/donation-form/index.js:104
+msgid "Custom amount button text"
+msgstr "«Այլ գումար» կոճակի տեքստը"
+
+#: includes/admin/class-csdw-settings.php:262
+msgid "Minimum amount"
+msgstr "Նվազագույն գումար"
+
+#: includes/admin/class-csdw-settings.php:272
+msgid "Maximum amount"
+msgstr "Առավելագույն գումար"
+
+#: includes/admin/class-csdw-settings.php:273
+msgid "Leave empty for no limit."
+msgstr "Թողեք դատարկ՝ առանց սահմանափակման։"
+
+#: includes/admin/class-csdw-settings.php:288
+msgid "Form and checkout"
+msgstr "Ձև և վճարում"
+
+#: includes/admin/class-csdw-settings.php:290
+msgid "What donors see on the form, and where they go after clicking Donate."
+msgstr "Ինչ են տեսնում նվիրատուները ձևում, և ուր են անցնում «Նվիրաբերել» սեղմելուց հետո։"
+
+#: includes/admin/class-csdw-settings.php:294 includes/integrations/class-csdw-elementor-widget.php:117 blocks/donation-form/index.js:105
+msgid "Donate button text"
+msgstr "«Նվիրաբերել» կոճակի տեքստը"
+
+#: includes/admin/class-csdw-settings.php:300 includes/class-csdw-order.php:215
+msgid "Donor message"
+msgstr "Նվիրատուի հաղորդագրություն"
+
+#: includes/admin/class-csdw-settings.php:301
+msgid "Let donors leave a message with their donation"
+msgstr "Թույլ տալ նվիրատուներին հաղորդագրություն թողնել"
+
+#: includes/admin/class-csdw-settings.php:307
+msgid "Message length limit"
+msgstr "Հաղորդագրության երկարության սահման"
+
+#: includes/admin/class-csdw-settings.php:308
+msgid "Characters. 0 for no limit."
+msgstr "Նիշեր։ 0՝ առանց սահմանափակման։"
+
+#: includes/admin/class-csdw-settings.php:315
+msgid "After clicking Donate"
+msgstr "«Նվիրաբերել» սեղմելուց հետո"
+
+#: includes/admin/class-csdw-settings.php:320
+msgid "Go straight to checkout"
+msgstr "Անցնել անմիջապես վճարման"
+
+#: includes/admin/class-csdw-settings.php:321
+msgid "Go to the cart"
+msgstr "Անցնել զամբյուղ"
+
+#: includes/admin/class-csdw-settings.php:325
+msgid "Donation name"
+msgstr "Նվիրատվության անվանումը"
+
+#: includes/admin/class-csdw-settings.php:326
+msgid "How the donation appears in the cart, orders and emails."
+msgstr "Ինչպես է նվիրատվությունը երևում զամբյուղում, պատվերներում և նամակներում։"
+
+#: includes/admin/class-csdw-settings.php:343
+msgid "Form design"
+msgstr "Ձևի դիզայն"
+
+#: includes/admin/class-csdw-settings.php:345
+msgid "Defaults for every donation form. Each block, Elementor widget or shortcode can override them."
+msgstr "Նախնական արժեքներ բոլոր ձևերի համար։ Յուրաքանչյուր բլոկ, Elementor վիջեթ կամ shortcode կարող է փոխել դրանք։"
+
+#: includes/admin/class-csdw-settings.php:349 includes/integrations/class-csdw-elementor-widget.php:112 blocks/donation-form/index.js:99
+msgid "Title"
+msgstr "Վերնագիր"
+
+#: includes/admin/class-csdw-settings.php:355 includes/integrations/class-csdw-elementor-widget.php:113 blocks/donation-form/index.js:100
+msgid "Description"
+msgstr "Նկարագրություն"
+
+#: includes/admin/class-csdw-settings.php:361 includes/integrations/class-csdw-elementor-widget.php:138 blocks/donation-form/index.js:101
+msgid "Icon"
+msgstr "Պատկերակ"
+
+#: includes/admin/class-csdw-settings.php:368 includes/integrations/class-csdw-elementor-widget.php:118 blocks/donation-form/index.js:107
+msgid "Message field label"
+msgstr "Հաղորդագրության դաշտի պիտակ"
+
+#: includes/admin/class-csdw-settings.php:374 includes/integrations/class-csdw-elementor-widget.php:193
+msgid "Accent color"
+msgstr "Շեշտադրման գույն"
+
+#: includes/admin/class-csdw-settings.php:375
+msgid "Buttons, borders and the selected amount."
+msgstr "Կոճակներ, եզրագծեր և ընտրված գումարը։"
+
+#: includes/admin/class-csdw-settings.php:382 includes/integrations/class-csdw-elementor-widget.php:194
+msgid "Button text color"
+msgstr "Կոճակի տեքստի գույն"
+
+#: includes/admin/class-csdw-settings.php:389 includes/integrations/class-csdw-elementor-widget.php:195
+msgid "Text color"
+msgstr "Տեքստի գույն"
+
+#: includes/admin/class-csdw-settings.php:390
+msgid "Leave empty to use your theme's text color."
+msgstr "Թողեք դատարկ՝ թեմայի տեքստի գույնն օգտագործելու համար։"
+
+#: includes/admin/class-csdw-settings.php:397 includes/integrations/class-csdw-elementor-widget.php:196
+msgid "Background color"
+msgstr "Ֆոնի գույն"
+
+#: includes/admin/class-csdw-settings.php:398
+msgid "Leave empty for no background."
+msgstr "Թողեք դատարկ՝ առանց ֆոնի։"
+
+#: includes/admin/class-csdw-settings.php:405 includes/integrations/class-csdw-elementor-widget.php:176
+msgid "Button style"
+msgstr "Կոճակի ոճ"
+
+#: includes/admin/class-csdw-settings.php:412 includes/integrations/class-csdw-elementor-widget.php:177
+msgid "Button shape"
+msgstr "Կոճակի ձև"
+
+#: includes/admin/class-csdw-settings.php:419 includes/integrations/class-csdw-elementor-widget.php:178
+msgid "Button size"
+msgstr "Կոճակի չափ"
+
+#: includes/admin/class-csdw-settings.php:431 includes/admin/class-csdw-settings.php:439 templates/myaccount/donations.php:51
+msgid "Recurring donations"
+msgstr "Պարբերական նվիրատվություններ"
+
+#: includes/admin/class-csdw-settings.php:434
+msgid "Recurring donations are processed by WooCommerce Subscriptions."
+msgstr "Պարբերական նվիրատվությունները մշակվում են WooCommerce Subscriptions-ի միջոցով։"
+
+#: includes/admin/class-csdw-settings.php:435
+msgid "Install and activate WooCommerce Subscriptions to accept recurring donations. Until then the frequency options stay hidden."
+msgstr "Տեղադրեք և ակտիվացրեք WooCommerce Subscriptions-ը՝ պարբերական նվիրատվություններ ընդունելու համար։ Մինչ այդ հաճախականության ընտրանքները թաքնված են։"
+
+#: includes/admin/class-csdw-settings.php:440
+msgid "Let donors give monthly or yearly"
+msgstr "Թույլ տալ նվիրաբերել ամսական կամ տարեկան"
+
+#: includes/admin/class-csdw-settings.php:446
+msgid "Frequencies offered"
+msgstr "Առաջարկվող հաճախականություններ"
+
+#: includes/admin/class-csdw-settings.php:452 includes/functions.php:42
+msgid "Monthly"
+msgstr "Ամսական"
+
+#: includes/admin/class-csdw-settings.php:453 includes/functions.php:43
+msgid "Yearly"
+msgstr "Տարեկան"
+
+#: includes/admin/class-csdw-settings.php:457
+msgid "\"One-time\" label"
+msgstr "«Միանվագ» պիտակը"
+
+#: includes/admin/class-csdw-settings.php:463
+msgid "\"Monthly\" label"
+msgstr "«Ամսական» պիտակը"
+
+#: includes/admin/class-csdw-settings.php:469
+msgid "\"Yearly\" label"
+msgstr "«Տարեկան» պիտակը"
+
+#: includes/admin/class-csdw-settings.php:480
+msgid "After the donation"
+msgstr "Նվիրատվությունից հետո"
+
+#: includes/admin/class-csdw-settings.php:482
+msgid "The thank-you page, the celebration and where donors find their donations later."
+msgstr "Շնորհակալական էջը, տոնական էֆեկտը և որտեղ նվիրատուները հետագայում կգտնեն իրենց նվիրատվությունները։"
+
+#: includes/admin/class-csdw-settings.php:486
+msgid "Thank-you message"
+msgstr "Շնորհակալական հաղորդագրություն"
+
+#: includes/admin/class-csdw-settings.php:487
+msgid "Shown on the order received page and in the donation email."
+msgstr "Ցուցադրվում է պատվերի ստացման էջում և նվիրատվության նամակում։"
+
+#: includes/admin/class-csdw-settings.php:494
+msgid "Confetti"
+msgstr "Կոնֆետի"
+
+#: includes/admin/class-csdw-settings.php:495
+msgid "Celebrate with a confetti burst on the thank-you page"
+msgstr "Տոնել կոնֆետիով շնորհակալական էջում"
+
+#: includes/admin/class-csdw-settings.php:501
+msgid "My Account tab"
+msgstr "«Իմ հաշիվը» ներդիր"
+
+#: includes/admin/class-csdw-settings.php:502
+msgid "Show a Donations tab in My Account"
+msgstr "Ցուցադրել Նվիրատվություններ ներդիրը «Իմ հաշիվը» բաժնում"
+
+#: includes/admin/class-csdw-settings.php:508
+msgid "Tab name"
+msgstr "Ներդիրի անվանումը"
+
+#: includes/admin/class-csdw-settings.php:514
+msgid "Orders tab"
+msgstr "Պատվերներ ներդիր"
+
+#: includes/admin/class-csdw-settings.php:515
+msgid "Hide donations from the regular Orders tab"
+msgstr "Թաքցնել նվիրատվությունները սովորական Պատվերներ ներդիրից"
+
+#: includes/admin/class-csdw-settings.php:529
+msgid "Donation product"
+msgstr "Նվիրատվության ապրանք"
+
+#. translators: %s: edit link.
+#: includes/admin/class-csdw-settings.php:533
+msgid "Donations are processed through a hidden product (%s). You can set its tax class there if your donations are taxable."
+msgstr "Նվիրատվությունները մշակվում են թաքնված ապրանքի միջոցով (%s)։ Այնտեղ կարող եք սահմանել հարկային դասը, եթե ձեր նվիրատվությունները հարկվում են։"
+
+#: includes/admin/class-csdw-settings.php:547
+msgid "Illustrations"
+msgstr "Նկարազարդումներ"
+
+#: includes/admin/class-csdw-settings.php:549
+msgid "Animated illustrations that change with the amount donated, or your own GIFs and images. Available in Pro."
+msgstr "Անիմացիոն նկարազարդումներ, որոնք փոխվում են ըստ նվիրաբերված գումարի, կամ ձեր սեփական GIF-երն ու պատկերները։ Հասանելի է Pro տարբերակում։"
+
+#: includes/admin/class-csdw-settings.php:553
+msgid "Amount ranges"
+msgstr "Գումարների միջակայքեր"
+
+#: includes/admin/class-csdw-settings.php:559
+msgid "Above the highest range"
+msgstr "Ամենաբարձր միջակայքից վեր"
+
+#: includes/admin/class-csdw-settings.php:565
+msgid "Caption above the highest range"
+msgstr "Մակագրություն ամենաբարձր միջակայքից վեր"
+
+#: includes/admin/class-csdw-settings.php:604
+msgid "Coffee & Snack Donations"
+msgstr "Coffee & Snack Donations"
+
+#. translators: %s: shortcode.
+#: includes/admin/class-csdw-settings.php:610
+msgid "Add the form with the \"Donation form\" block, the Elementor widget or the %s shortcode."
+msgstr "Ավելացրեք ձևը «Նվիրատվության ձև» բլոկով, Elementor վիջեթով կամ %s shortcode-ով։"
+
+#: includes/admin/class-csdw-settings.php:618 includes/class-csdw-plugin.php:115
+msgid "Get Pro"
+msgstr "Ձեռք բերել Pro"
+
+#: includes/admin/class-csdw-settings.php:620 includes/class-csdw-plugin.php:117
+msgid "Buy me a coffee"
+msgstr "Հյուրասիրիր ինձ սուրճով"
+
+#: includes/admin/class-csdw-settings.php:624
+msgid "Donation settings sections"
+msgstr "Նվիրատվության կարգավորումների բաժիններ"
+
+#: includes/admin/class-csdw-settings.php:629 includes/admin/class-csdw-settings.php:633
+msgid "Live preview"
+msgstr "Կենդանի նախադիտում"
+
+#: includes/admin/class-csdw-settings.php:639
+msgid "Updates as you edit. Changes apply to your site after you save."
+msgstr "Թարմացվում է խմբագրելիս։ Փոփոխությունները կայքում կկիրառվեն պահպանելուց հետո։"
+
+#: includes/class-csdw-cart.php:43
+msgid "Your session expired. Please try again."
+msgstr "Ձեր աշխատաշրջանն ավարտվել է։ Խնդրում ենք կրկին փորձել։"
+
+#: includes/class-csdw-cart.php:119 includes/class-csdw-cart.php:123
+msgid "Recurring donations are not available right now."
+msgstr "Պարբերական նվիրատվություններն այս պահին հասանելի չեն։"
+
+#: includes/class-csdw-cart.php:128
+msgid "The cart is not available right now."
+msgstr "Զամբյուղն այս պահին հասանելի չէ։"
+
+#: includes/class-csdw-cart.php:153
+msgid "Sorry, we could not add your donation. Please try again."
+msgstr "Ցավոք, չհաջողվեց ավելացնել ձեր նվիրատվությունը։ Խնդրում ենք կրկին փորձել։"
+
+#: includes/class-csdw-cart.php:209 includes/class-csdw-thankyou.php:294 templates/emails/donation-receipt.php:83
+msgid "Your message"
+msgstr "Ձեր հաղորդագրությունը"
+
+#: includes/class-csdw-donation-product.php:102
+msgid "Monthly donation"
+msgstr "Ամսական նվիրատվություն"
+
+#: includes/class-csdw-donation-product.php:103
+msgid "Yearly donation"
+msgstr "Տարեկան նվիրատվություն"
+
+#: includes/class-csdw-donation-product.php:181
+msgid "Please use the donation form to choose an amount."
+msgstr "Խնդրում ենք գումարն ընտրել նվիրատվության ձևի միջոցով։"
+
+#: includes/class-csdw-donation-product.php:213
+msgid "This hidden product is used by Coffee & Snack Donations to process every donation. Its price is set by the donor, so please don't delete it."
+msgstr "Այս թաքնված ապրանքն օգտագործվում է Coffee & Snack Donations-ի կողմից՝ յուրաքանչյուր նվիրատվություն մշակելու համար։ Գինը սահմանում է նվիրատուն, ուստի խնդրում ենք չջնջել այն։"
+
+#: includes/class-csdw-donation-product.php:215
+msgid "Donation settings"
+msgstr "Նվիրատվության կարգավորումներ"
+
+#. translators: 1: site title, 2: formatted amount, 3: donor name.
+#: includes/class-csdw-emails.php:87
+msgid "[%1$s] New donation of %2$s from %3$s"
+msgstr "[%1$s] Նոր նվիրատվություն՝ %2$s, %3$s-ից"
+
+#: includes/class-csdw-form.php:89
+msgid "Coffee"
+msgstr "Սուրճ"
+
+#: includes/class-csdw-form.php:90
+msgid "Snack"
+msgstr "Խորտիկ"
+
+#: includes/class-csdw-form.php:91
+msgid "Heart"
+msgstr "Սիրտ"
+
+#: includes/class-csdw-form.php:92
+msgid "No icon"
+msgstr "Առանց պատկերակի"
+
+#: includes/class-csdw-form.php:95
+msgid "Filled"
+msgstr "Լցված"
+
+#: includes/class-csdw-form.php:96
+msgid "Outline"
+msgstr "Եզրագիծ"
+
+#: includes/class-csdw-form.php:97
+msgid "Soft"
+msgstr "Մեղմ"
+
+#: includes/class-csdw-form.php:100
+msgid "Rounded"
+msgstr "Կլորացված"
+
+#: includes/class-csdw-form.php:101
+msgid "Pill"
+msgstr "Պարկուճ"
+
+#: includes/class-csdw-form.php:102
+msgid "Square"
+msgstr "Քառակուսի"
+
+#: includes/class-csdw-form.php:105
+msgid "Small"
+msgstr "Փոքր"
+
+#: includes/class-csdw-form.php:106
+msgid "Medium"
+msgstr "Միջին"
+
+#: includes/class-csdw-form.php:107
+msgid "Large"
+msgstr "Մեծ"
+
+#: includes/class-csdw-order.php:242 includes/class-csdw-order.php:246 includes/class-csdw-order.php:262 includes/functions.php:27 templates/myaccount/donations.php:39
+msgid "Donation"
+msgid_plural "Donations"
+msgstr[0] "Նվիրատվություն"
+msgstr[1] "Նվիրատվություններ"
+
+#: includes/class-csdw-order.php:275
+msgid "Donation order"
+msgstr "Նվիրատվության պատվեր"
+
+#: includes/class-csdw-order.php:278
+msgid "Donor message:"
+msgstr "Նվիրատուի հաղորդագրությունը՝"
+
+#: includes/class-csdw-plugin.php:99
+msgid "Settings"
+msgstr "Կարգավորումներ"
+
+#: includes/class-csdw-plugin.php:125
+msgid "Coffee & Snack Donations for WooCommerce needs WooCommerce to be installed and active."
+msgstr "Coffee & Snack Donations for WooCommerce-ի համար անհրաժեշտ է տեղադրված և ակտիվ WooCommerce։"
+
+#: includes/class-csdw-thankyou.php:54
+msgid "Here is a summary of your donation."
+msgstr "Ահա ձեր նվիրատվության ամփոփումը։"
+
+#: includes/class-csdw-thankyou.php:68 includes/class-csdw-thankyou.php:164
+msgid "Donation received"
+msgstr "Նվիրատվությունը ստացված է"
+
+#: includes/class-csdw-thankyou.php:152
+msgid "Donation details"
+msgstr "Նվիրատվության մանրամասներ"
+
+#: includes/emails/class-csdw-email-donation-receipt.php:21
+msgid "Donation receipt"
+msgstr "Նվիրատվության անդորրագիր"
+
+#: includes/emails/class-csdw-email-donation-receipt.php:22
+msgid "Sent to donors when their donation is paid, including each recurring payment. Replaces the regular processing and completed order emails for donation orders."
+msgstr "Ուղարկվում է նվիրատուներին, երբ նվիրատվությունը վճարված է, ներառյալ յուրաքանչյուր պարբերական վճարում։ Նվիրատվության պատվերների համար փոխարինում է սովորական «մշակվում է» և «ավարտված» պատվերի նամակները։"
+
+#: includes/emails/class-csdw-email-donation-receipt.php:48
+msgid "Thank you for your donation, {first_name}!"
+msgstr "Շնորհակալություն նվիրատվության համար, {first_name}։"
+
+#: includes/emails/class-csdw-email-donation-receipt.php:57
+msgid "Thank you for your support"
+msgstr "Շնորհակալություն աջակցության համար"
+
+#: includes/functions.php:25
+msgid "Donate"
+msgstr "Նվիրաբերել"
+
+#: includes/functions.php:28
+msgid "Support my work"
+msgstr "Աջակցեք իմ աշխատանքին"
+
+#: includes/functions.php:29
+msgid "If you enjoy my work, a small donation keeps it going. Thank you!"
+msgstr "Եթե ձեզ դուր է գալիս իմ աշխատանքը, փոքրիկ նվիրատվությունն օգնում է այն շարունակել։ Շնորհակալություն։"
+
+#: includes/functions.php:30
+msgid "Leave a message (optional)"
+msgstr "Թողեք հաղորդագրություն (ըստ ցանկության)"
+
+#: includes/functions.php:41 templates/myaccount/donations.php:101
+msgid "One-time"
+msgstr "Միանվագ"
+
+#: includes/functions.php:44
+msgid "Thank you so much for your support! Your donation really makes a difference."
+msgstr "Շատ շնորհակալություն աջակցության համար։ Ձեր նվիրատվությունն իսկապես կարևոր է։"
+
+#: includes/functions.php:119
+msgid "Please choose or enter a donation amount."
+msgstr "Խնդրում ենք ընտրել կամ մուտքագրել նվիրատվության գումարը։"
+
+#. translators: %s: minimum amount with currency.
+#: includes/functions.php:124
+msgid "The minimum donation is %s."
+msgstr "Նվազագույն նվիրատվությունը %s է։"
+
+#. translators: %s: maximum amount with currency.
+#: includes/functions.php:129
+msgid "The maximum donation is %s."
+msgstr "Առավելագույն նվիրատվությունը %s է։"
+
+#: includes/functions.php:135
+msgid "Please choose one of the listed amounts."
+msgstr "Խնդրում ենք ընտրել նշված գումարներից մեկը։"
+
+#: includes/functions.php:235
+msgid "per month"
+msgstr "ամսական"
+
+#: includes/functions.php:237
+msgid "per year"
+msgstr "տարեկան"
+
+#: includes/integrations/class-csdw-elementor-widget.php:33
+msgid "Donation form"
+msgstr "Նվիրատվության ձև"
+
+#: includes/integrations/class-csdw-elementor-widget.php:88 includes/integrations/class-csdw-elementor-widget.php:98 blocks/donation-form/index.js:18 blocks/donation-form/index.js:26
+msgid "Use global setting"
+msgstr "Օգտագործել ընդհանուր կարգավորումը"
+
+#: includes/integrations/class-csdw-elementor-widget.php:96
+msgid "Leave empty to use the default from WooCommerce › Settings › Donations."
+msgstr "Թողեք դատարկ՝ WooCommerce › Կարգավորումներ › Նվիրատվություններ բաժնի նախնական արժեքն օգտագործելու համար։"
+
+#: includes/integrations/class-csdw-elementor-widget.php:99 blocks/donation-form/index.js:27
+msgid "Show"
+msgstr "Ցուցադրել"
+
+#: includes/integrations/class-csdw-elementor-widget.php:100 blocks/donation-form/index.js:28
+msgid "Hide"
+msgstr "Թաքցնել"
+
+#: includes/integrations/class-csdw-elementor-widget.php:106 blocks/donation-form/index.js:97
+msgid "Content"
+msgstr "Բովանդակություն"
+
+#: includes/integrations/class-csdw-elementor-widget.php:148 blocks/donation-form/index.js:106
+msgid "Message field"
+msgstr "Հաղորդագրության դաշտ"
+
+#: includes/integrations/class-csdw-elementor-widget.php:158 blocks/donation-form/index.js:108
+msgid "Monthly / yearly options"
+msgstr "Ամսական / տարեկան ընտրանքներ"
+
+#: includes/integrations/class-csdw-elementor-widget.php:170
+msgid "Form"
+msgstr "Ձև"
+
+#: templates/donation-form.php:64
+msgid "How often"
+msgstr "Որքան հաճախ"
+
+#: templates/donation-form.php:79
+msgid "Donation amount"
+msgstr "Նվիրատվության գումարը"
+
+#: templates/emails/donation-receipt.php:33
+msgid "Recurring donation (renewal)"
+msgstr "Պարբերական նվիրատվություն (երկարաձգում)"
+
+#: templates/emails/donation-receipt.php:35
+msgid "Recurring donation"
+msgstr "Պարբերական նվիրատվություն"
+
+#: templates/emails/donation-receipt.php:37
+msgid "One-time donation"
+msgstr "Միանվագ նվիրատվություն"
+
+#. translators: %s: donor first name.
+#: templates/emails/donation-receipt.php:53 templates/emails/plain/donation-receipt.php:31
+msgid "Hi %s,"
+msgstr "Բարև, %s,"
+
+#: templates/emails/donation-receipt.php:55
+msgid "Hi there,"
+msgstr "Բարև ձեզ,"
+
+#: templates/emails/donation-receipt.php:59
+msgid "We received your donation of"
+msgstr "Մենք ստացել ենք ձեր նվիրատվությունը՝"
+
+#: templates/emails/donation-receipt.php:96
+msgid "Receipt number"
+msgstr "Անդորրագրի համար"
+
+#: templates/emails/donation-receipt.php:100 templates/myaccount/donations.php:88 templates/myaccount/donations.php:105
+msgid "Date"
+msgstr "Ամսաթիվ"
+
+#: templates/emails/donation-receipt.php:104 templates/myaccount/donations.php:90 templates/myaccount/donations.php:112
+msgid "Type"
+msgstr "Տեսակ"
+
+#: templates/emails/donation-receipt.php:109
+msgid "Payment method"
+msgstr "Վճարման եղանակ"
+
+#: templates/emails/donation-receipt.php:114
+msgid "Total"
+msgstr "Ընդամենը"
+
+#: templates/emails/donation-receipt.php:125
+msgid "Manage your donations"
+msgstr "Կառավարել ձեր նվիրատվությունները"
+
+#: templates/emails/donation-receipt.php:125
+msgid "View your donations"
+msgstr "Դիտել ձեր նվիրատվությունները"
+
+#. translators: %s: donation amount.
+#: templates/emails/plain/donation-receipt.php:35
+msgid "We received your donation of %s"
+msgstr "Մենք ստացել ենք ձեր %s նվիրատվությունը"
+
+#: templates/emails/plain/donation-receipt.php:44
+msgid "Your message:"
+msgstr "Ձեր հաղորդագրությունը՝"
+
+#. translators: %s: order number.
+#: templates/emails/plain/donation-receipt.php:50
+msgid "Receipt number: #%s"
+msgstr "Անդորրագրի համար՝ #%s"
+
+#. translators: %s: date.
+#: templates/emails/plain/donation-receipt.php:52
+msgid "Date: %s"
+msgstr "Ամսաթիվ՝ %s"
+
+#. translators: %s: payment method.
+#: templates/emails/plain/donation-receipt.php:55
+msgid "Payment method: %s"
+msgstr "Վճարման եղանակ՝ %s"
+
+#. translators: %s: total.
+#: templates/emails/plain/donation-receipt.php:58
+msgid "Total: %s"
+msgstr "Ընդամենը՝ %s"
+
+#. translators: %s: URL.
+#: templates/emails/plain/donation-receipt.php:63
+msgid "See all your donations: %s"
+msgstr "Տեսնել ձեր բոլոր նվիրատվությունները՝ %s"
+
+#: templates/myaccount/donations.php:35
+msgid "Donated in total"
+msgstr "Ընդհանուր նվիրաբերված"
+
+#: templates/myaccount/donations.php:44
+msgid "Active recurring donations"
+msgstr "Ակտիվ պարբերական նվիրատվություններ"
+
+#: templates/myaccount/donations.php:55 templates/myaccount/donations.php:64 templates/myaccount/donations.php:89 templates/myaccount/donations.php:111
+msgid "Amount"
+msgstr "Գումար"
+
+#: templates/myaccount/donations.php:56 templates/myaccount/donations.php:65 templates/myaccount/donations.php:91 templates/myaccount/donations.php:113
+msgid "Status"
+msgstr "Կարգավիճակ"
+
+#: templates/myaccount/donations.php:57 templates/myaccount/donations.php:66
+msgid "Next payment"
+msgstr "Հաջորդ վճարումը"
+
+#: templates/myaccount/donations.php:58 templates/myaccount/donations.php:92
+msgid "Actions"
+msgstr "Գործողություններ"
+
+#: templates/myaccount/donations.php:73
+msgid "Manage"
+msgstr "Կառավարել"
+
+#: templates/myaccount/donations.php:83
+msgid "Donation history"
+msgstr "Նվիրատվությունների պատմություն"
+
+#: templates/myaccount/donations.php:100
+msgid "Recurring"
+msgstr "Պարբերական"
+
+#: templates/myaccount/donations.php:115
+msgid "View"
+msgstr "Դիտել"
+
+#: templates/myaccount/donations.php:125
+msgid "Previous"
+msgstr "Նախորդ"
+
+#: templates/myaccount/donations.php:128
+msgid "Next"
+msgstr "Հաջորդ"
+
+#: templates/myaccount/donations.php:134
+msgid "You haven't made any donations yet."
+msgstr "Դուք դեռ նվիրատվություններ չեք կատարել։"
+
+#. translators: %s: donor first name.
+#: templates/thankyou.php:31
+msgid "Thank you, %s!"
+msgstr "Շնորհակալություն, %s։"
+
+#: templates/thankyou.php:33
+msgid "Thank you!"
+msgstr "Շնորհակալություն։"
+
+#: blocks/donation-form/index.js:61
+msgid "Accent"
+msgstr "Շեշտադրում"
+
+#: blocks/donation-form/index.js:62
+msgid "Button text"
+msgstr "Կոճակի տեքստ"
+
+#: blocks/donation-form/index.js:63
+msgid "Text"
+msgstr "Տեքստ"
+
+#: blocks/donation-form/index.js:64
+msgid "Background"
+msgstr "Ֆոն"
+
+#: blocks/donation-form/index.js:78
+msgid "Colors"
+msgstr "Գույներ"
+
+#: blocks/donation-form/index.js:98
+msgid "Leave a field empty to use the default from WooCommerce › Settings › Donations."
+msgstr "Թողեք դաշտը դատարկ՝ WooCommerce › Կարգավորումներ › Նվիրատվություններ բաժնի նախնական արժեքն օգտագործելու համար։"
+
+#: blocks/donation-form/index.js:102
+msgid "Comma separated, e.g. 3, 5, 10"
+msgstr "Ստորակետով բաժանված, օր.՝ 3, 5, 10"
+
+#: blocks/donation-form/index.js:112
+msgid "Buttons"
+msgstr "Կոճակներ"
+
+#: blocks/donation-form/index.js:113
+msgid "Style"
+msgstr "Ոճ"
+
+#: blocks/donation-form/index.js:114
+msgid "Shape"
+msgstr "Ձև"
+
+#: blocks/donation-form/index.js:115
+msgid "Size"
+msgstr "Չափ"
+
+#: blocks/donation-form/block.json
+msgctxt "block title"
+msgid "Donation form"
+msgstr "Նվիրատվության ձև"
+
+#: blocks/donation-form/block.json
+msgctxt "block description"
+msgid "Let visitors buy you a coffee or a snack with preset or custom amounts."
+msgstr "Թույլ տվեք այցելուներին հյուրասիրել ձեզ սուրճով կամ խորտիկով՝ նախապես սահմանված կամ ազատ գումարներով։"
+
+#: blocks/donation-form/block.json
+msgctxt "block keyword"
+msgid "donation"
+msgstr "նվիրատվություն"
+
+#: blocks/donation-form/block.json
+msgctxt "block keyword"
+msgid "donate"
+msgstr "նվիրաբերել"
+
+#: blocks/donation-form/block.json
+msgctxt "block keyword"
+msgid "coffee"
+msgstr "սուրճ"
+
+#: blocks/donation-form/block.json
+msgctxt "block keyword"
+msgid "tip"
+msgstr "թեյավճար"
+
+#: blocks/donation-form/block.json
+msgctxt "block keyword"
+msgid "support"
+msgstr "աջակցություն"

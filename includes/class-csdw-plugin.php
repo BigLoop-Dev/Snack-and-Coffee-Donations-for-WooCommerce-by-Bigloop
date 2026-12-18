@@ -35,6 +35,9 @@ final class CSDW_Plugin {
 	 * Constructor.
 	 */
 	private function __construct() {
+		// Bundled translations (Spanish, Armenian, Japanese, Russian). Language packs from WordPress.org take priority.
+		add_action( 'init', array( $this, 'load_textdomain' ), 0 );
+
 		if ( ! class_exists( 'WooCommerce' ) ) {
 			add_action( 'admin_notices', array( $this, 'missing_woocommerce_notice' ) );
 			return;
@@ -42,6 +45,13 @@ final class CSDW_Plugin {
 
 		// Components read translated settings, so they start on init (translations are ready by then).
 		add_action( 'init', array( $this, 'load' ), 0 );
+	}
+
+	/**
+	 * Load the plugin's translations.
+	 */
+	public function load_textdomain() {
+		load_plugin_textdomain( 'coffee-snack-donations', false, dirname( plugin_basename( CSDW_FILE ) ) . '/languages' );
 	}
 
 	/**

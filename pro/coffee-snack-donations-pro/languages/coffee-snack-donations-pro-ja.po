@@ -1,0 +1,160 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Coffee & Snack Donations Pro 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-18T20:54:41+00:00\n"
+"PO-Revision-Date: 2026-12-18 12:00+0000\n"
+"Last-Translator: Bigloop\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: coffee-snack-donations-pro\n"
+
+#. Plugin Name of the plugin
+#: coffee-snack-donations-pro.php
+msgid "Coffee & Snack Donations Pro"
+msgstr "Coffee & Snack Donations Pro"
+
+#. Plugin URI of the plugin
+#: coffee-snack-donations-pro.php
+msgid "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
+msgstr "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
+
+#. Description of the plugin
+#: coffee-snack-donations-pro.php
+msgid "Animated illustrations for Coffee & Snack Donations: steaming coffee, a bagel being bitten, donut, burger, pizza and a red sports car, chosen by donation amount."
+msgstr "Coffee & Snack Donations 用のアニメーションイラスト。湯気の立つコーヒー、かじられるベーグル、ドーナツ、ハンバーガー、ピザ、赤いスポーツカーを寄付金額に応じて表示します。"
+
+#. Author of the plugin
+#: coffee-snack-donations-pro.php
+msgid "Bigloop"
+msgstr "Bigloop"
+
+#: coffee-snack-donations-pro.php:32
+msgid "Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for WooCommerce plugin to be active."
+msgstr "Coffee & Snack Donations Pro を使うには、無料の Coffee & Snack Donations for WooCommerce プラグインを有効化する必要があります。"
+
+#: includes/class-csdwp-illustrations.php:26
+msgid "Steaming coffee"
+msgstr "湯気の立つコーヒー"
+
+#: includes/class-csdwp-illustrations.php:30
+msgid "Bagel being bitten"
+msgstr "かじられるベーグル"
+
+#: includes/class-csdwp-illustrations.php:34
+msgid "Donut"
+msgstr "ドーナツ"
+
+#: includes/class-csdwp-illustrations.php:38
+msgid "Burger"
+msgstr "ハンバーガー"
+
+#: includes/class-csdwp-illustrations.php:42
+msgid "Pizza"
+msgstr "ピザ"
+
+#: includes/class-csdwp-illustrations.php:46
+msgid "Red sports car"
+msgstr "赤いスポーツカー"
+
+#: includes/class-csdwp-pro.php:77
+msgid "Choose an image or GIF"
+msgstr "画像または GIF を選択"
+
+#: includes/class-csdwp-pro.php:78
+msgid "Use this image"
+msgstr "この画像を使う"
+
+#: includes/class-csdwp-pro.php:106
+msgid "Changes with the amount"
+msgstr "金額に応じて変わる"
+
+#: includes/class-csdwp-pro.php:219
+msgid "Illustrations"
+msgstr "イラスト"
+
+#: includes/class-csdwp-pro.php:221
+msgid "Set \"Icon\" in Form design to \"Changes with the amount\" to show a different animated illustration for each amount range. Donations above your highest range show the top illustration. Pick \"Your own image\" to upload a GIF, PNG or JPG instead."
+msgstr "「フォームのデザイン」のアイコンを「金額に応じて変わる」に設定すると、金額の範囲ごとに異なるアニメーションイラストが表示されます。最上位の範囲を超える寄付には最上位のイラストが表示されます。「自分の画像」を選ぶと GIF・PNG・JPG をアップロードできます。"
+
+#: includes/class-csdwp-pro.php:225
+msgid "Amount ranges"
+msgstr "金額の範囲"
+
+#: includes/class-csdwp-pro.php:230
+msgid "Above the highest range"
+msgstr "最上位の範囲を超える場合"
+
+#: includes/class-csdwp-pro.php:238
+msgid "Image above the highest range"
+msgstr "最上位の範囲を超える場合の画像"
+
+#: includes/class-csdwp-pro.php:243
+msgid "Caption above the highest range"
+msgstr "最上位の範囲を超える場合のキャプション"
+
+#: includes/class-csdwp-pro.php:273
+msgid "Your own image (GIF, PNG, JPG)"
+msgstr "自分の画像（GIF・PNG・JPG）"
+
+#: includes/class-csdwp-pro.php:289
+msgid "Choose image"
+msgstr "画像を選択"
+
+#: includes/class-csdwp-pro.php:290 includes/class-csdwp-pro.php:367
+msgid "Remove"
+msgstr "削除"
+
+#: includes/class-csdwp-pro.php:305
+msgid "Used when \"Above the highest range\" is set to \"Your own image\"."
+msgstr "「最上位の範囲を超える場合」が「自分の画像」のときに使われます。"
+
+#: includes/class-csdwp-pro.php:329
+msgid "Remove range"
+msgstr "範囲を削除"
+
+#. translators: %s: currency symbol.
+#: includes/class-csdwp-pro.php:362
+msgid "Up to (%s)"
+msgstr "上限（%s）"
+
+#: includes/class-csdwp-pro.php:365
+msgid "Illustration"
+msgstr "イラスト"
+
+#: includes/class-csdwp-pro.php:366
+msgid "Caption"
+msgstr "キャプション"
+
+#: includes/class-csdwp-pro.php:372
+msgid "Add range"
+msgstr "範囲を追加"
+
+#: includes/class-csdwp-pro.php:373
+msgid "Each range starts just above the previous one. Example: up to 10 = coffee, up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
+msgstr "各範囲は前の範囲のすぐ上から始まります。例: 10 まで＝コーヒー、15 まで＝ベーグル、25 まで＝ハンバーガー、50 まで＝ピザ。"
+
+#: includes/class-csdwp-tiers.php:26
+msgid "That's a coffee!"
+msgstr "コーヒー1杯分！"
+
+#: includes/class-csdwp-tiers.php:31
+msgid "That's a bagel!"
+msgstr "ベーグル1個分！"
+
+#: includes/class-csdwp-tiers.php:36
+msgid "That's a burger!"
+msgstr "ハンバーガー1個分！"
+
+#: includes/class-csdwp-tiers.php:41
+msgid "That's a whole pizza!"
+msgstr "ピザ1枚分！"
+
+#: includes/class-csdwp-tiers.php:46
+msgid "Whoa, that's a sports car!"
+msgstr "わお、スポーツカー級！"

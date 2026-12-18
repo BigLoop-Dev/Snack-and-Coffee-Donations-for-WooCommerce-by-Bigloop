@@ -1,0 +1,160 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Coffee & Snack Donations Pro 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-18T20:54:41+00:00\n"
+"PO-Revision-Date: 2026-12-18 12:00+0000\n"
+"Last-Translator: Bigloop\n"
+"Language-Team: Spanish (Spain)\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: coffee-snack-donations-pro\n"
+
+#. Plugin Name of the plugin
+#: coffee-snack-donations-pro.php
+msgid "Coffee & Snack Donations Pro"
+msgstr "Coffee & Snack Donations Pro"
+
+#. Plugin URI of the plugin
+#: coffee-snack-donations-pro.php
+msgid "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
+msgstr "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
+
+#. Description of the plugin
+#: coffee-snack-donations-pro.php
+msgid "Animated illustrations for Coffee & Snack Donations: steaming coffee, a bagel being bitten, donut, burger, pizza and a red sports car, chosen by donation amount."
+msgstr "Ilustraciones animadas para Coffee & Snack Donations: café humeante, un bagel mordido, dónut, hamburguesa, pizza y un deportivo rojo, elegidos según el importe donado."
+
+#. Author of the plugin
+#: coffee-snack-donations-pro.php
+msgid "Bigloop"
+msgstr "Bigloop"
+
+#: coffee-snack-donations-pro.php:32
+msgid "Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for WooCommerce plugin to be active."
+msgstr "Coffee & Snack Donations Pro necesita que el plugin gratuito Coffee & Snack Donations for WooCommerce esté activo."
+
+#: includes/class-csdwp-illustrations.php:26
+msgid "Steaming coffee"
+msgstr "Café humeante"
+
+#: includes/class-csdwp-illustrations.php:30
+msgid "Bagel being bitten"
+msgstr "Bagel mordido"
+
+#: includes/class-csdwp-illustrations.php:34
+msgid "Donut"
+msgstr "Dónut"
+
+#: includes/class-csdwp-illustrations.php:38
+msgid "Burger"
+msgstr "Hamburguesa"
+
+#: includes/class-csdwp-illustrations.php:42
+msgid "Pizza"
+msgstr "Pizza"
+
+#: includes/class-csdwp-illustrations.php:46
+msgid "Red sports car"
+msgstr "Deportivo rojo"
+
+#: includes/class-csdwp-pro.php:77
+msgid "Choose an image or GIF"
+msgstr "Elige una imagen o GIF"
+
+#: includes/class-csdwp-pro.php:78
+msgid "Use this image"
+msgstr "Usar esta imagen"
+
+#: includes/class-csdwp-pro.php:106
+msgid "Changes with the amount"
+msgstr "Cambia según el importe"
+
+#: includes/class-csdwp-pro.php:219
+msgid "Illustrations"
+msgstr "Ilustraciones"
+
+#: includes/class-csdwp-pro.php:221
+msgid "Set \"Icon\" in Form design to \"Changes with the amount\" to show a different animated illustration for each amount range. Donations above your highest range show the top illustration. Pick \"Your own image\" to upload a GIF, PNG or JPG instead."
+msgstr "Elige «Cambia según el importe» en Icono (Diseño del formulario) para mostrar una ilustración animada distinta en cada rango de importe. Las donaciones por encima del rango más alto muestran la ilustración superior. Elige «Tu propia imagen» para subir un GIF, PNG o JPG."
+
+#: includes/class-csdwp-pro.php:225
+msgid "Amount ranges"
+msgstr "Rangos de importe"
+
+#: includes/class-csdwp-pro.php:230
+msgid "Above the highest range"
+msgstr "Por encima del rango más alto"
+
+#: includes/class-csdwp-pro.php:238
+msgid "Image above the highest range"
+msgstr "Imagen por encima del rango más alto"
+
+#: includes/class-csdwp-pro.php:243
+msgid "Caption above the highest range"
+msgstr "Texto por encima del rango más alto"
+
+#: includes/class-csdwp-pro.php:273
+msgid "Your own image (GIF, PNG, JPG)"
+msgstr "Tu propia imagen (GIF, PNG, JPG)"
+
+#: includes/class-csdwp-pro.php:289
+msgid "Choose image"
+msgstr "Elegir imagen"
+
+#: includes/class-csdwp-pro.php:290 includes/class-csdwp-pro.php:367
+msgid "Remove"
+msgstr "Quitar"
+
+#: includes/class-csdwp-pro.php:305
+msgid "Used when \"Above the highest range\" is set to \"Your own image\"."
+msgstr "Se usa cuando «Por encima del rango más alto» es «Tu propia imagen»."
+
+#: includes/class-csdwp-pro.php:329
+msgid "Remove range"
+msgstr "Quitar rango"
+
+#. translators: %s: currency symbol.
+#: includes/class-csdwp-pro.php:362
+msgid "Up to (%s)"
+msgstr "Hasta (%s)"
+
+#: includes/class-csdwp-pro.php:365
+msgid "Illustration"
+msgstr "Ilustración"
+
+#: includes/class-csdwp-pro.php:366
+msgid "Caption"
+msgstr "Texto"
+
+#: includes/class-csdwp-pro.php:372
+msgid "Add range"
+msgstr "Añadir rango"
+
+#: includes/class-csdwp-pro.php:373
+msgid "Each range starts just above the previous one. Example: up to 10 = coffee, up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
+msgstr "Cada rango empieza justo por encima del anterior. Ejemplo: hasta 10 = café, hasta 15 = bagel, hasta 25 = hamburguesa, hasta 50 = pizza."
+
+#: includes/class-csdwp-tiers.php:26
+msgid "That's a coffee!"
+msgstr "¡Eso es un café!"
+
+#: includes/class-csdwp-tiers.php:31
+msgid "That's a bagel!"
+msgstr "¡Eso es un bagel!"
+
+#: includes/class-csdwp-tiers.php:36
+msgid "That's a burger!"
+msgstr "¡Eso es una hamburguesa!"
+
+#: includes/class-csdwp-tiers.php:41
+msgid "That's a whole pizza!"
+msgstr "¡Eso es una pizza entera!"
+
+#: includes/class-csdwp-tiers.php:46
+msgid "Whoa, that's a sports car!"
+msgstr "¡Guau, eso es un deportivo!"

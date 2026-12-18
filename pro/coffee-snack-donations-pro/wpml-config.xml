@@ -1,0 +1,11 @@
+<wpml-config>
+	<!-- Captions set in WooCommerce > Settings > Donations > Illustrations. -->
+	<admin-texts>
+		<key name="csdwp_top_caption" />
+		<key name="csdwp_tiers">
+			<key name="*">
+				<key name="caption" />
+			</key>
+		</key>
+	</admin-texts>
+</wpml-config>

@@ -49,6 +49,23 @@ class CSDWP_Tiers {
 	}
 
 	/**
+	 * Show default captions saved in English in the site language.
+	 *
+	 * @param string $caption Saved caption.
+	 * @return string
+	 */
+	public static function localize( $caption ) {
+		$english = array(
+			'That\'s a coffee!'           => __( 'That\'s a coffee!', 'coffee-snack-donations-pro' ),
+			'That\'s a bagel!'            => __( 'That\'s a bagel!', 'coffee-snack-donations-pro' ),
+			'That\'s a burger!'           => __( 'That\'s a burger!', 'coffee-snack-donations-pro' ),
+			'That\'s a whole pizza!'      => __( 'That\'s a whole pizza!', 'coffee-snack-donations-pro' ),
+			'Whoa, that\'s a sports car!' => __( 'Whoa, that\'s a sports car!', 'coffee-snack-donations-pro' ),
+		);
+		return isset( $english[ $caption ] ) ? $english[ $caption ] : $caption;
+	}
+
+	/**
 	 * Saved tiers, sorted by amount.
 	 *
 	 * @return array<int,array{up_to:float,art:string,caption:string}>
@@ -69,7 +86,7 @@ class CSDWP_Tiers {
 				'up_to'   => $up_to,
 				'art'     => $art,
 				'image'   => $image,
-				'caption' => isset( $tier['caption'] ) ? (string) $tier['caption'] : '',
+				'caption' => isset( $tier['caption'] ) ? self::localize( (string) $tier['caption'] ) : '',
 			);
 		}
 
@@ -91,7 +108,7 @@ class CSDWP_Tiers {
 		return array(
 			'art'     => $valid ? $art : $defaults['art'],
 			'image'   => $valid ? $image : 0,
-			'caption' => (string) get_option( 'csdwp_top_caption', $defaults['caption'] ),
+			'caption' => self::localize( (string) get_option( 'csdwp_top_caption', $defaults['caption'] ) ),
 		);
 	}
 

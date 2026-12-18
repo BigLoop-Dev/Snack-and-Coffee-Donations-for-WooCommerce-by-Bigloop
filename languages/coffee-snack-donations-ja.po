@@ -1,0 +1,900 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Coffee & Snack Donations for WooCommerce 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-18T20:54:45+00:00\n"
+"PO-Revision-Date: 2026-12-18 12:00+0000\n"
+"Last-Translator: Bigloop\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: coffee-snack-donations\n"
+
+#. Plugin Name of the plugin
+#: coffee-snack-donations.php
+msgid "Coffee & Snack Donations for WooCommerce"
+msgstr "Coffee & Snack Donations for WooCommerce"
+
+#. Plugin URI of the plugin
+#: coffee-snack-donations.php
+msgid "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
+msgstr "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
+
+#. Description of the plugin
+#: coffee-snack-donations.php
+msgid "Let supporters buy you a coffee or a snack through WooCommerce: preset and custom amounts, one-time or recurring, with a dedicated Donations area in My Account."
+msgstr "WooCommerce でサポーターからコーヒーやおやつをごちそうしてもらえます。プリセット金額・自由金額、単発・定期の寄付に対応し、マイアカウントに専用の寄付ページを追加します。"
+
+#. Author of the plugin
+#: coffee-snack-donations.php
+msgid "Bigloop"
+msgstr "Bigloop"
+
+#: includes/admin/class-csdw-settings.php:59
+msgid "Changes with the amount"
+msgstr "金額に応じて変わる"
+
+#: includes/admin/class-csdw-settings.php:60 includes/admin/class-csdw-settings.php:99
+msgid "Steaming coffee"
+msgstr "湯気の立つコーヒー"
+
+#: includes/admin/class-csdw-settings.php:61 includes/admin/class-csdw-settings.php:100
+msgid "Bagel being bitten"
+msgstr "かじられるベーグル"
+
+#: includes/admin/class-csdw-settings.php:62
+msgid "Donut"
+msgstr "ドーナツ"
+
+#: includes/admin/class-csdw-settings.php:63 includes/admin/class-csdw-settings.php:101
+msgid "Burger"
+msgstr "ハンバーガー"
+
+#: includes/admin/class-csdw-settings.php:64 includes/admin/class-csdw-settings.php:102
+msgid "Pizza"
+msgstr "ピザ"
+
+#: includes/admin/class-csdw-settings.php:65 includes/admin/class-csdw-settings.php:103
+msgid "Red sports car"
+msgstr "赤いスポーツカー"
+
+#: includes/admin/class-csdw-settings.php:66
+msgid "Your own image or GIF"
+msgstr "自分の画像または GIF"
+
+#: includes/admin/class-csdw-settings.php:68 includes/admin/class-csdw-settings.php:89
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/admin/class-csdw-settings.php:89
+msgid "Available in Pro"
+msgstr "Pro で利用可能"
+
+#: includes/admin/class-csdw-settings.php:114
+msgid "Up to"
+msgstr "上限"
+
+#: includes/admin/class-csdw-settings.php:115
+msgid "Illustration"
+msgstr "イラスト"
+
+#: includes/admin/class-csdw-settings.php:116
+msgid "Caption"
+msgstr "キャプション"
+
+#: includes/admin/class-csdw-settings.php:122
+msgid "That's a coffee!"
+msgstr "コーヒー1杯分！"
+
+#: includes/admin/class-csdw-settings.php:123
+msgid "That's a bagel!"
+msgstr "ベーグル1個分！"
+
+#: includes/admin/class-csdw-settings.php:124
+msgid "That's a burger!"
+msgstr "ハンバーガー1個分！"
+
+#: includes/admin/class-csdw-settings.php:125
+msgid "That's a whole pizza!"
+msgstr "ピザ1枚分！"
+
+#: includes/admin/class-csdw-settings.php:138
+msgid "Add range"
+msgstr "範囲を追加"
+
+#: includes/admin/class-csdw-settings.php:139
+msgid "Upload GIF or image"
+msgstr "GIF または画像をアップロード"
+
+#: includes/admin/class-csdw-settings.php:143
+msgid "Make every amount a little celebration"
+msgstr "どの金額もちょっとしたお祝いに"
+
+#: includes/admin/class-csdw-settings.php:144
+msgid "Steaming coffee, a bitten bagel, a donut, burger, pizza and a red sports car, animated and picked by the amount. Or upload your own GIFs."
+msgstr "湯気の立つコーヒー、かじられるベーグル、ドーナツ、ハンバーガー、ピザ、赤いスポーツカーが金額に応じてアニメーションで登場します。自分の GIF もアップロードできます。"
+
+#: includes/admin/class-csdw-settings.php:145
+msgid "Unlock with Pro"
+msgstr "Pro で利用する"
+
+#: includes/admin/class-csdw-settings.php:151
+msgid "Whoa, that's a sports car!"
+msgstr "わお、スポーツカー級！"
+
+#: includes/admin/class-csdw-settings.php:213 includes/class-csdw-order.php:134 includes/functions.php:46
+msgid "Donations"
+msgstr "寄付"
+
+#: includes/admin/class-csdw-settings.php:228
+msgid "Donation amounts"
+msgstr "寄付金額"
+
+#: includes/admin/class-csdw-settings.php:230
+msgid "The amounts donors can pick from, and the limits for amounts they type in."
+msgstr "寄付者が選べる金額と、自由入力する金額の上限・下限です。"
+
+#: includes/admin/class-csdw-settings.php:234 includes/integrations/class-csdw-elementor-widget.php:114 blocks/donation-form/index.js:102
+msgid "Preset amounts"
+msgstr "プリセット金額"
+
+#: includes/admin/class-csdw-settings.php:235
+msgid "Comma separated, e.g. 3, 5, 10, 25."
+msgstr "カンマ区切り（例: 3, 5, 10, 25）。"
+
+#: includes/admin/class-csdw-settings.php:242 includes/integrations/class-csdw-elementor-widget.php:115 blocks/donation-form/index.js:103
+msgid "Selected by default"
+msgstr "初期選択"
+
+#: includes/admin/class-csdw-settings.php:243
+msgid "Must be one of the preset amounts. Leave empty to select the first one."
+msgstr "プリセット金額のいずれかを指定します。空欄にすると最初の金額が選択されます。"
+
+#: includes/admin/class-csdw-settings.php:249 includes/functions.php:20
+msgid "Custom amount"
+msgstr "自由金額"
+
+#: includes/admin/class-csdw-settings.php:250
+msgid "Let donors enter their own amount"
+msgstr "寄付者が金額を自由に入力できるようにする"
+
+#: includes/admin/class-csdw-settings.php:256 includes/integrations/class-csdw-elementor-widget.php:116 blocks/donation-form/index.js:104
+msgid "Custom amount button text"
+msgstr "自由金額ボタンのテキスト"
+
+#: includes/admin/class-csdw-settings.php:262
+msgid "Minimum amount"
+msgstr "最低金額"
+
+#: includes/admin/class-csdw-settings.php:272
+msgid "Maximum amount"
+msgstr "最高金額"
+
+#: includes/admin/class-csdw-settings.php:273
+msgid "Leave empty for no limit."
+msgstr "空欄の場合は上限なし。"
+
+#: includes/admin/class-csdw-settings.php:288
+msgid "Form and checkout"
+msgstr "フォームと決済"
+
+#: includes/admin/class-csdw-settings.php:290
+msgid "What donors see on the form, and where they go after clicking Donate."
+msgstr "フォームに表示される内容と、「寄付する」を押した後の移動先です。"
+
+#: includes/admin/class-csdw-settings.php:294 includes/integrations/class-csdw-elementor-widget.php:117 blocks/donation-form/index.js:105
+msgid "Donate button text"
+msgstr "寄付ボタンのテキスト"
+
+#: includes/admin/class-csdw-settings.php:300 includes/class-csdw-order.php:215
+msgid "Donor message"
+msgstr "寄付者のメッセージ"
+
+#: includes/admin/class-csdw-settings.php:301
+msgid "Let donors leave a message with their donation"
+msgstr "寄付者がメッセージを添えられるようにする"
+
+#: includes/admin/class-csdw-settings.php:307
+msgid "Message length limit"
+msgstr "メッセージの文字数制限"
+
+#: includes/admin/class-csdw-settings.php:308
+msgid "Characters. 0 for no limit."
+msgstr "文字数。0 で無制限。"
+
+#: includes/admin/class-csdw-settings.php:315
+msgid "After clicking Donate"
+msgstr "「寄付する」を押した後"
+
+#: includes/admin/class-csdw-settings.php:320
+msgid "Go straight to checkout"
+msgstr "すぐに決済へ進む"
+
+#: includes/admin/class-csdw-settings.php:321
+msgid "Go to the cart"
+msgstr "カートへ進む"
+
+#: includes/admin/class-csdw-settings.php:325
+msgid "Donation name"
+msgstr "寄付の名称"
+
+#: includes/admin/class-csdw-settings.php:326
+msgid "How the donation appears in the cart, orders and emails."
+msgstr "カート、注文、メールでの寄付の表示名です。"
+
+#: includes/admin/class-csdw-settings.php:343
+msgid "Form design"
+msgstr "フォームのデザイン"
+
+#: includes/admin/class-csdw-settings.php:345
+msgid "Defaults for every donation form. Each block, Elementor widget or shortcode can override them."
+msgstr "すべての寄付フォームの初期設定です。ブロック、Elementor ウィジェット、ショートコードごとに上書きできます。"
+
+#: includes/admin/class-csdw-settings.php:349 includes/integrations/class-csdw-elementor-widget.php:112 blocks/donation-form/index.js:99
+msgid "Title"
+msgstr "タイトル"
+
+#: includes/admin/class-csdw-settings.php:355 includes/integrations/class-csdw-elementor-widget.php:113 blocks/donation-form/index.js:100
+msgid "Description"
+msgstr "説明"
+
+#: includes/admin/class-csdw-settings.php:361 includes/integrations/class-csdw-elementor-widget.php:138 blocks/donation-form/index.js:101
+msgid "Icon"
+msgstr "アイコン"
+
+#: includes/admin/class-csdw-settings.php:368 includes/integrations/class-csdw-elementor-widget.php:118 blocks/donation-form/index.js:107
+msgid "Message field label"
+msgstr "メッセージ欄のラベル"
+
+#: includes/admin/class-csdw-settings.php:374 includes/integrations/class-csdw-elementor-widget.php:193
+msgid "Accent color"
+msgstr "アクセントカラー"
+
+#: includes/admin/class-csdw-settings.php:375
+msgid "Buttons, borders and the selected amount."
+msgstr "ボタン、枠線、選択中の金額に使われます。"
+
+#: includes/admin/class-csdw-settings.php:382 includes/integrations/class-csdw-elementor-widget.php:194
+msgid "Button text color"
+msgstr "ボタンの文字色"
+
+#: includes/admin/class-csdw-settings.php:389 includes/integrations/class-csdw-elementor-widget.php:195
+msgid "Text color"
+msgstr "文字色"
+
+#: includes/admin/class-csdw-settings.php:390
+msgid "Leave empty to use your theme's text color."
+msgstr "空欄の場合はテーマの文字色を使います。"
+
+#: includes/admin/class-csdw-settings.php:397 includes/integrations/class-csdw-elementor-widget.php:196
+msgid "Background color"
+msgstr "背景色"
+
+#: includes/admin/class-csdw-settings.php:398
+msgid "Leave empty for no background."
+msgstr "空欄の場合は背景なし。"
+
+#: includes/admin/class-csdw-settings.php:405 includes/integrations/class-csdw-elementor-widget.php:176
+msgid "Button style"
+msgstr "ボタンのスタイル"
+
+#: includes/admin/class-csdw-settings.php:412 includes/integrations/class-csdw-elementor-widget.php:177
+msgid "Button shape"
+msgstr "ボタンの形"
+
+#: includes/admin/class-csdw-settings.php:419 includes/integrations/class-csdw-elementor-widget.php:178
+msgid "Button size"
+msgstr "ボタンのサイズ"
+
+#: includes/admin/class-csdw-settings.php:431 includes/admin/class-csdw-settings.php:439 templates/myaccount/donations.php:51
+msgid "Recurring donations"
+msgstr "定期寄付"
+
+#: includes/admin/class-csdw-settings.php:434
+msgid "Recurring donations are processed by WooCommerce Subscriptions."
+msgstr "定期寄付は WooCommerce Subscriptions で処理されます。"
+
+#: includes/admin/class-csdw-settings.php:435
+msgid "Install and activate WooCommerce Subscriptions to accept recurring donations. Until then the frequency options stay hidden."
+msgstr "定期寄付を受け付けるには WooCommerce Subscriptions をインストールして有効化してください。それまで頻度の選択肢は表示されません。"
+
+#: includes/admin/class-csdw-settings.php:440
+msgid "Let donors give monthly or yearly"
+msgstr "毎月・毎年の寄付を可能にする"
+
+#: includes/admin/class-csdw-settings.php:446
+msgid "Frequencies offered"
+msgstr "選べる頻度"
+
+#: includes/admin/class-csdw-settings.php:452 includes/functions.php:42
+msgid "Monthly"
+msgstr "毎月"
+
+#: includes/admin/class-csdw-settings.php:453 includes/functions.php:43
+msgid "Yearly"
+msgstr "毎年"
+
+#: includes/admin/class-csdw-settings.php:457
+msgid "\"One-time\" label"
+msgstr "「1回のみ」のラベル"
+
+#: includes/admin/class-csdw-settings.php:463
+msgid "\"Monthly\" label"
+msgstr "「毎月」のラベル"
+
+#: includes/admin/class-csdw-settings.php:469
+msgid "\"Yearly\" label"
+msgstr "「毎年」のラベル"
+
+#: includes/admin/class-csdw-settings.php:480
+msgid "After the donation"
+msgstr "寄付の後"
+
+#: includes/admin/class-csdw-settings.php:482
+msgid "The thank-you page, the celebration and where donors find their donations later."
+msgstr "お礼ページ、お祝いの演出、寄付者が後から寄付を確認できる場所です。"
+
+#: includes/admin/class-csdw-settings.php:486
+msgid "Thank-you message"
+msgstr "お礼メッセージ"
+
+#: includes/admin/class-csdw-settings.php:487
+msgid "Shown on the order received page and in the donation email."
+msgstr "注文完了ページと寄付メールに表示されます。"
+
+#: includes/admin/class-csdw-settings.php:494
+msgid "Confetti"
+msgstr "紙吹雪"
+
+#: includes/admin/class-csdw-settings.php:495
+msgid "Celebrate with a confetti burst on the thank-you page"
+msgstr "お礼ページで紙吹雪を舞わせてお祝いする"
+
+#: includes/admin/class-csdw-settings.php:501
+msgid "My Account tab"
+msgstr "マイアカウントのタブ"
+
+#: includes/admin/class-csdw-settings.php:502
+msgid "Show a Donations tab in My Account"
+msgstr "マイアカウントに「寄付」タブを表示する"
+
+#: includes/admin/class-csdw-settings.php:508
+msgid "Tab name"
+msgstr "タブ名"
+
+#: includes/admin/class-csdw-settings.php:514
+msgid "Orders tab"
+msgstr "注文タブ"
+
+#: includes/admin/class-csdw-settings.php:515
+msgid "Hide donations from the regular Orders tab"
+msgstr "通常の注文タブに寄付を表示しない"
+
+#: includes/admin/class-csdw-settings.php:529
+msgid "Donation product"
+msgstr "寄付用の商品"
+
+#. translators: %s: edit link.
+#: includes/admin/class-csdw-settings.php:533
+msgid "Donations are processed through a hidden product (%s). You can set its tax class there if your donations are taxable."
+msgstr "寄付は非表示の商品（%s）で処理されます。寄付が課税対象の場合は、そこで税クラスを設定できます。"
+
+#: includes/admin/class-csdw-settings.php:547
+msgid "Illustrations"
+msgstr "イラスト"
+
+#: includes/admin/class-csdw-settings.php:549
+msgid "Animated illustrations that change with the amount donated, or your own GIFs and images. Available in Pro."
+msgstr "寄付金額に応じて変わるアニメーションイラスト、または自分の GIF や画像。Pro で利用できます。"
+
+#: includes/admin/class-csdw-settings.php:553
+msgid "Amount ranges"
+msgstr "金額の範囲"
+
+#: includes/admin/class-csdw-settings.php:559
+msgid "Above the highest range"
+msgstr "最上位の範囲を超える場合"
+
+#: includes/admin/class-csdw-settings.php:565
+msgid "Caption above the highest range"
+msgstr "最上位の範囲を超える場合のキャプション"
+
+#: includes/admin/class-csdw-settings.php:604
+msgid "Coffee & Snack Donations"
+msgstr "Coffee & Snack Donations"
+
+#. translators: %s: shortcode.
+#: includes/admin/class-csdw-settings.php:610
+msgid "Add the form with the \"Donation form\" block, the Elementor widget or the %s shortcode."
+msgstr "「寄付フォーム」ブロック、Elementor ウィジェット、またはショートコード %s でフォームを追加できます。"
+
+#: includes/admin/class-csdw-settings.php:618 includes/class-csdw-plugin.php:115
+msgid "Get Pro"
+msgstr "Pro を入手"
+
+#: includes/admin/class-csdw-settings.php:620 includes/class-csdw-plugin.php:117
+msgid "Buy me a coffee"
+msgstr "コーヒーをおごる"
+
+#: includes/admin/class-csdw-settings.php:624
+msgid "Donation settings sections"
+msgstr "寄付設定のセクション"
+
+#: includes/admin/class-csdw-settings.php:629 includes/admin/class-csdw-settings.php:633
+msgid "Live preview"
+msgstr "ライブプレビュー"
+
+#: includes/admin/class-csdw-settings.php:639
+msgid "Updates as you edit. Changes apply to your site after you save."
+msgstr "編集すると更新されます。変更は保存後にサイトへ反映されます。"
+
+#: includes/class-csdw-cart.php:43
+msgid "Your session expired. Please try again."
+msgstr "セッションの有効期限が切れました。もう一度お試しください。"
+
+#: includes/class-csdw-cart.php:119 includes/class-csdw-cart.php:123
+msgid "Recurring donations are not available right now."
+msgstr "現在、定期寄付はご利用いただけません。"
+
+#: includes/class-csdw-cart.php:128
+msgid "The cart is not available right now."
+msgstr "現在カートをご利用いただけません。"
+
+#: includes/class-csdw-cart.php:153
+msgid "Sorry, we could not add your donation. Please try again."
+msgstr "申し訳ありません。寄付を追加できませんでした。もう一度お試しください。"
+
+#: includes/class-csdw-cart.php:209 includes/class-csdw-thankyou.php:294 templates/emails/donation-receipt.php:83
+msgid "Your message"
+msgstr "あなたのメッセージ"
+
+#: includes/class-csdw-donation-product.php:102
+msgid "Monthly donation"
+msgstr "毎月の寄付"
+
+#: includes/class-csdw-donation-product.php:103
+msgid "Yearly donation"
+msgstr "毎年の寄付"
+
+#: includes/class-csdw-donation-product.php:181
+msgid "Please use the donation form to choose an amount."
+msgstr "寄付フォームから金額を選んでください。"
+
+#: includes/class-csdw-donation-product.php:213
+msgid "This hidden product is used by Coffee & Snack Donations to process every donation. Its price is set by the donor, so please don't delete it."
+msgstr "この非表示の商品は Coffee & Snack Donations がすべての寄付の処理に使用します。価格は寄付者が決めるため、削除しないでください。"
+
+#: includes/class-csdw-donation-product.php:215
+msgid "Donation settings"
+msgstr "寄付の設定"
+
+#. translators: 1: site title, 2: formatted amount, 3: donor name.
+#: includes/class-csdw-emails.php:87
+msgid "[%1$s] New donation of %2$s from %3$s"
+msgstr "[%1$s] %3$s さんから %2$s の新しい寄付"
+
+#: includes/class-csdw-form.php:89
+msgid "Coffee"
+msgstr "コーヒー"
+
+#: includes/class-csdw-form.php:90
+msgid "Snack"
+msgstr "おやつ"
+
+#: includes/class-csdw-form.php:91
+msgid "Heart"
+msgstr "ハート"
+
+#: includes/class-csdw-form.php:92
+msgid "No icon"
+msgstr "アイコンなし"
+
+#: includes/class-csdw-form.php:95
+msgid "Filled"
+msgstr "塗りつぶし"
+
+#: includes/class-csdw-form.php:96
+msgid "Outline"
+msgstr "枠線"
+
+#: includes/class-csdw-form.php:97
+msgid "Soft"
+msgstr "ソフト"
+
+#: includes/class-csdw-form.php:100
+msgid "Rounded"
+msgstr "角丸"
+
+#: includes/class-csdw-form.php:101
+msgid "Pill"
+msgstr "ピル型"
+
+#: includes/class-csdw-form.php:102
+msgid "Square"
+msgstr "四角"
+
+#: includes/class-csdw-form.php:105
+msgid "Small"
+msgstr "小"
+
+#: includes/class-csdw-form.php:106
+msgid "Medium"
+msgstr "中"
+
+#: includes/class-csdw-form.php:107
+msgid "Large"
+msgstr "大"
+
+#: includes/class-csdw-order.php:242 includes/class-csdw-order.php:246 includes/class-csdw-order.php:262 includes/functions.php:27 templates/myaccount/donations.php:39
+msgid "Donation"
+msgid_plural "Donations"
+msgstr[0] "寄付"
+
+#: includes/class-csdw-order.php:275
+msgid "Donation order"
+msgstr "寄付の注文"
+
+#: includes/class-csdw-order.php:278
+msgid "Donor message:"
+msgstr "寄付者のメッセージ:"
+
+#: includes/class-csdw-plugin.php:99
+msgid "Settings"
+msgstr "設定"
+
+#: includes/class-csdw-plugin.php:125
+msgid "Coffee & Snack Donations for WooCommerce needs WooCommerce to be installed and active."
+msgstr "Coffee & Snack Donations for WooCommerce を使うには WooCommerce のインストールと有効化が必要です。"
+
+#: includes/class-csdw-thankyou.php:54
+msgid "Here is a summary of your donation."
+msgstr "寄付の概要は以下のとおりです。"
+
+#: includes/class-csdw-thankyou.php:68 includes/class-csdw-thankyou.php:164
+msgid "Donation received"
+msgstr "寄付を受け付けました"
+
+#: includes/class-csdw-thankyou.php:152
+msgid "Donation details"
+msgstr "寄付の詳細"
+
+#: includes/emails/class-csdw-email-donation-receipt.php:21
+msgid "Donation receipt"
+msgstr "寄付の領収書"
+
+#: includes/emails/class-csdw-email-donation-receipt.php:22
+msgid "Sent to donors when their donation is paid, including each recurring payment. Replaces the regular processing and completed order emails for donation orders."
+msgstr "寄付の支払いが完了したとき（定期寄付の各回を含む）に寄付者へ送信されます。寄付の注文では、通常の「処理中」「完了」メールの代わりに送られます。"
+
+#: includes/emails/class-csdw-email-donation-receipt.php:48
+msgid "Thank you for your donation, {first_name}!"
+msgstr "{first_name} さん、ご寄付ありがとうございます！"
+
+#: includes/emails/class-csdw-email-donation-receipt.php:57
+msgid "Thank you for your support"
+msgstr "ご支援ありがとうございます"
+
+#: includes/functions.php:25
+msgid "Donate"
+msgstr "寄付する"
+
+#: includes/functions.php:28
+msgid "Support my work"
+msgstr "活動を応援する"
+
+#: includes/functions.php:29
+msgid "If you enjoy my work, a small donation keeps it going. Thank you!"
+msgstr "活動を気に入っていただけたら、少額の寄付が続ける力になります。ありがとうございます！"
+
+#: includes/functions.php:30
+msgid "Leave a message (optional)"
+msgstr "メッセージ（任意）"
+
+#: includes/functions.php:41 templates/myaccount/donations.php:101
+msgid "One-time"
+msgstr "1回のみ"
+
+#: includes/functions.php:44
+msgid "Thank you so much for your support! Your donation really makes a difference."
+msgstr "ご支援本当にありがとうございます！あなたの寄付が大きな力になります。"
+
+#: includes/functions.php:119
+msgid "Please choose or enter a donation amount."
+msgstr "寄付金額を選択または入力してください。"
+
+#. translators: %s: minimum amount with currency.
+#: includes/functions.php:124
+msgid "The minimum donation is %s."
+msgstr "最低寄付額は %s です。"
+
+#. translators: %s: maximum amount with currency.
+#: includes/functions.php:129
+msgid "The maximum donation is %s."
+msgstr "最高寄付額は %s です。"
+
+#: includes/functions.php:135
+msgid "Please choose one of the listed amounts."
+msgstr "表示されている金額から選んでください。"
+
+#: includes/functions.php:235
+msgid "per month"
+msgstr "/月"
+
+#: includes/functions.php:237
+msgid "per year"
+msgstr "/年"
+
+#: includes/integrations/class-csdw-elementor-widget.php:33
+msgid "Donation form"
+msgstr "寄付フォーム"
+
+#: includes/integrations/class-csdw-elementor-widget.php:88 includes/integrations/class-csdw-elementor-widget.php:98 blocks/donation-form/index.js:18 blocks/donation-form/index.js:26
+msgid "Use global setting"
+msgstr "全体設定を使う"
+
+#: includes/integrations/class-csdw-elementor-widget.php:96
+msgid "Leave empty to use the default from WooCommerce › Settings › Donations."
+msgstr "空欄の場合は WooCommerce › 設定 › 寄付 の初期値を使います。"
+
+#: includes/integrations/class-csdw-elementor-widget.php:99 blocks/donation-form/index.js:27
+msgid "Show"
+msgstr "表示"
+
+#: includes/integrations/class-csdw-elementor-widget.php:100 blocks/donation-form/index.js:28
+msgid "Hide"
+msgstr "非表示"
+
+#: includes/integrations/class-csdw-elementor-widget.php:106 blocks/donation-form/index.js:97
+msgid "Content"
+msgstr "コンテンツ"
+
+#: includes/integrations/class-csdw-elementor-widget.php:148 blocks/donation-form/index.js:106
+msgid "Message field"
+msgstr "メッセージ欄"
+
+#: includes/integrations/class-csdw-elementor-widget.php:158 blocks/donation-form/index.js:108
+msgid "Monthly / yearly options"
+msgstr "毎月・毎年の選択肢"
+
+#: includes/integrations/class-csdw-elementor-widget.php:170
+msgid "Form"
+msgstr "フォーム"
+
+#: templates/donation-form.php:64
+msgid "How often"
+msgstr "頻度"
+
+#: templates/donation-form.php:79
+msgid "Donation amount"
+msgstr "寄付金額"
+
+#: templates/emails/donation-receipt.php:33
+msgid "Recurring donation (renewal)"
+msgstr "定期寄付（更新）"
+
+#: templates/emails/donation-receipt.php:35
+msgid "Recurring donation"
+msgstr "定期寄付"
+
+#: templates/emails/donation-receipt.php:37
+msgid "One-time donation"
+msgstr "単発の寄付"
+
+#. translators: %s: donor first name.
+#: templates/emails/donation-receipt.php:53 templates/emails/plain/donation-receipt.php:31
+msgid "Hi %s,"
+msgstr "%s さん、こんにちは。"
+
+#: templates/emails/donation-receipt.php:55
+msgid "Hi there,"
+msgstr "こんにちは。"
+
+#: templates/emails/donation-receipt.php:59
+msgid "We received your donation of"
+msgstr "以下の金額のご寄付を受け付けました"
+
+#: templates/emails/donation-receipt.php:96
+msgid "Receipt number"
+msgstr "領収書番号"
+
+#: templates/emails/donation-receipt.php:100 templates/myaccount/donations.php:88 templates/myaccount/donations.php:105
+msgid "Date"
+msgstr "日付"
+
+#: templates/emails/donation-receipt.php:104 templates/myaccount/donations.php:90 templates/myaccount/donations.php:112
+msgid "Type"
+msgstr "種類"
+
+#: templates/emails/donation-receipt.php:109
+msgid "Payment method"
+msgstr "支払い方法"
+
+#: templates/emails/donation-receipt.php:114
+msgid "Total"
+msgstr "合計"
+
+#: templates/emails/donation-receipt.php:125
+msgid "Manage your donations"
+msgstr "寄付を管理する"
+
+#: templates/emails/donation-receipt.php:125
+msgid "View your donations"
+msgstr "寄付を見る"
+
+#. translators: %s: donation amount.
+#: templates/emails/plain/donation-receipt.php:35
+msgid "We received your donation of %s"
+msgstr "%s のご寄付を受け付けました"
+
+#: templates/emails/plain/donation-receipt.php:44
+msgid "Your message:"
+msgstr "あなたのメッセージ:"
+
+#. translators: %s: order number.
+#: templates/emails/plain/donation-receipt.php:50
+msgid "Receipt number: #%s"
+msgstr "領収書番号: #%s"
+
+#. translators: %s: date.
+#: templates/emails/plain/donation-receipt.php:52
+msgid "Date: %s"
+msgstr "日付: %s"
+
+#. translators: %s: payment method.
+#: templates/emails/plain/donation-receipt.php:55
+msgid "Payment method: %s"
+msgstr "支払い方法: %s"
+
+#. translators: %s: total.
+#: templates/emails/plain/donation-receipt.php:58
+msgid "Total: %s"
+msgstr "合計: %s"
+
+#. translators: %s: URL.
+#: templates/emails/plain/donation-receipt.php:63
+msgid "See all your donations: %s"
+msgstr "すべての寄付を見る: %s"
+
+#: templates/myaccount/donations.php:35
+msgid "Donated in total"
+msgstr "寄付の合計"
+
+#: templates/myaccount/donations.php:44
+msgid "Active recurring donations"
+msgstr "有効な定期寄付"
+
+#: templates/myaccount/donations.php:55 templates/myaccount/donations.php:64 templates/myaccount/donations.php:89 templates/myaccount/donations.php:111
+msgid "Amount"
+msgstr "金額"
+
+#: templates/myaccount/donations.php:56 templates/myaccount/donations.php:65 templates/myaccount/donations.php:91 templates/myaccount/donations.php:113
+msgid "Status"
+msgstr "ステータス"
+
+#: templates/myaccount/donations.php:57 templates/myaccount/donations.php:66
+msgid "Next payment"
+msgstr "次回の支払い"
+
+#: templates/myaccount/donations.php:58 templates/myaccount/donations.php:92
+msgid "Actions"
+msgstr "操作"
+
+#: templates/myaccount/donations.php:73
+msgid "Manage"
+msgstr "管理"
+
+#: templates/myaccount/donations.php:83
+msgid "Donation history"
+msgstr "寄付履歴"
+
+#: templates/myaccount/donations.php:100
+msgid "Recurring"
+msgstr "定期"
+
+#: templates/myaccount/donations.php:115
+msgid "View"
+msgstr "表示"
+
+#: templates/myaccount/donations.php:125
+msgid "Previous"
+msgstr "前へ"
+
+#: templates/myaccount/donations.php:128
+msgid "Next"
+msgstr "次へ"
+
+#: templates/myaccount/donations.php:134
+msgid "You haven't made any donations yet."
+msgstr "まだ寄付はありません。"
+
+#. translators: %s: donor first name.
+#: templates/thankyou.php:31
+msgid "Thank you, %s!"
+msgstr "%s さん、ありがとうございます！"
+
+#: templates/thankyou.php:33
+msgid "Thank you!"
+msgstr "ありがとうございます！"
+
+#: blocks/donation-form/index.js:61
+msgid "Accent"
+msgstr "アクセント"
+
+#: blocks/donation-form/index.js:62
+msgid "Button text"
+msgstr "ボタンのテキスト"
+
+#: blocks/donation-form/index.js:63
+msgid "Text"
+msgstr "テキスト"
+
+#: blocks/donation-form/index.js:64
+msgid "Background"
+msgstr "背景"
+
+#: blocks/donation-form/index.js:78
+msgid "Colors"
+msgstr "色"
+
+#: blocks/donation-form/index.js:98
+msgid "Leave a field empty to use the default from WooCommerce › Settings › Donations."
+msgstr "空欄の項目は WooCommerce › 設定 › 寄付 の初期値を使います。"
+
+#: blocks/donation-form/index.js:102
+msgid "Comma separated, e.g. 3, 5, 10"
+msgstr "カンマ区切り（例: 3, 5, 10）"
+
+#: blocks/donation-form/index.js:112
+msgid "Buttons"
+msgstr "ボタン"
+
+#: blocks/donation-form/index.js:113
+msgid "Style"
+msgstr "スタイル"
+
+#: blocks/donation-form/index.js:114
+msgid "Shape"
+msgstr "形"
+
+#: blocks/donation-form/index.js:115
+msgid "Size"
+msgstr "サイズ"
+
+#: blocks/donation-form/block.json
+msgctxt "block title"
+msgid "Donation form"
+msgstr "寄付フォーム"
+
+#: blocks/donation-form/block.json
+msgctxt "block description"
+msgid "Let visitors buy you a coffee or a snack with preset or custom amounts."
+msgstr "訪問者がプリセット金額または自由金額でコーヒーやおやつをごちそうできます。"
+
+#: blocks/donation-form/block.json
+msgctxt "block keyword"
+msgid "donation"
+msgstr "寄付"
+
+#: blocks/donation-form/block.json
+msgctxt "block keyword"
+msgid "donate"
+msgstr "寄付する"
+
+#: blocks/donation-form/block.json
+msgctxt "block keyword"
+msgid "coffee"
+msgstr "コーヒー"
+
+#: blocks/donation-form/block.json
+msgctxt "block keyword"
+msgid "tip"
+msgstr "チップ"
+
+#: blocks/donation-form/block.json
+msgctxt "block keyword"
+msgid "support"
+msgstr "応援"
