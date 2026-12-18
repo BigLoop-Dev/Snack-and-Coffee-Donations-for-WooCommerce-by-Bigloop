@@ -10,15 +10,7 @@
 	var config = window.csdwAdmin || {};
 	var STORAGE_KEY = 'csdwSettingsSection';
 
-	var ICONS = {
-		csdw_amounts_section: '💰',
-		csdw_form_section: '🧾',
-		csdw_design_section: '🎨',
-		csdwp_section: '✨',
-		csdw_recurring_section: '🔁',
-		csdw_after_section: '🎉',
-		csdw_product_section: '📦',
-	};
+	var ICONS = config.icons || {};
 
 	function slug( text ) {
 		return String( text ).toLowerCase().replace( /[^a-z0-9]+/g, '-' ).replace( /^-|-$/g, '' );
@@ -60,7 +52,7 @@
 			var title = c.querySelector( 'h2' ).textContent.trim();
 			var id = c.getAttribute( 'data-section' ) || findSectionId( c ) || slug( title );
 			c.id = 'csdw-section-' + slug( id );
-			var icon = ICONS[ id ] || '•';
+			var icon = ICONS[ id ] || '';
 			c.querySelector( 'h2' ).insertAdjacentHTML( 'afterbegin', '<span class="csdw-card__icon" aria-hidden="true">' + icon + '</span>' );
 
 			// Section with no fields (e.g. the product note) stays a slim info card.
@@ -291,11 +283,11 @@
 			return;
 		}
 		var group = document.createElement( 'optgroup' );
-		group.label = '👑 ' + ( config.proLabel || 'Pro' );
+		group.label = config.proLabel || 'Pro';
 		config.proIcons.forEach( function ( label ) {
 			var option = document.createElement( 'option' );
 			option.disabled = true;
-			option.textContent = label + ' 👑';
+			option.textContent = label + ' (' + ( config.proLabel || 'Pro' ) + ')';
 			group.appendChild( option );
 		} );
 		select.appendChild( group );
@@ -311,7 +303,7 @@
 			link.target = '_blank';
 			link.rel = 'noopener noreferrer';
 			link.className = 'csdw-pro-badge';
-			link.textContent = '👑 ' + ( config.proLabel || 'Pro' );
+			link.innerHTML = ( ICONS.crown || '' ) + ( config.proLabel || 'Pro' );
 			hint.appendChild( link );
 			hint.appendChild( document.createTextNode( ' ' + ( config.proIcons.slice( 1, 7 ).join( ', ' ) ) ) );
 			select.parentNode.appendChild( hint );
@@ -325,9 +317,6 @@
 		}
 		var main = root.querySelector( '.csdw-admin__main' );
 		var nav = root.querySelector( '.csdw-admin__nav' );
-		if ( ! config.isPro ) {
-			ICONS.csdwp_section = '👑';
-		}
 		var cards = buildCards( main, nav );
 
 		var saved = '';

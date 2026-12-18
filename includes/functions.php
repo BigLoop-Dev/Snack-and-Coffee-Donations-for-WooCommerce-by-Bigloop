@@ -298,6 +298,59 @@ function csdw_get_template( $name, $args = array() ) {
 }
 
 /**
+ * Built-in SVG icon for the form header and thank-you card.
+ *
+ * @param string $key coffee, snack or heart.
+ * @return string Markup, or an empty string for "none".
+ */
+function csdw_icon_svg( $key ) {
+	$svgs = array(
+		'coffee' => '<path d="M12 22h22v10a10 10 0 0 1-10 10h-2a10 10 0 0 1-10-10Z" fill="#f4f0ec" stroke="#3b2418" stroke-width="2.5" stroke-linejoin="round"/><path d="M34 25h3a5 5 0 0 1 0 10h-3" fill="none" stroke="#3b2418" stroke-width="2.5"/><ellipse cx="23" cy="23" rx="10" ry="2.2" fill="#6f4e37"/><path d="M18 8c-2 2.5 2 4 0 6.5M24 6c-2 2.5 2 4 0 6.5M30 8c-2 2.5 2 4 0 6.5" fill="none" stroke="#c9b8a8" stroke-width="2.2" stroke-linecap="round"/><ellipse cx="24" cy="44" rx="14" ry="1.8" fill="#000" opacity="0.08"/>',
+		'snack'  => '<circle cx="24" cy="24" r="17" fill="#e0a96d" stroke="#8a5a2b" stroke-width="2.5"/><circle cx="17" cy="18" r="2.6" fill="#5b3a1e"/><circle cx="28" cy="15" r="2.2" fill="#5b3a1e"/><circle cx="31" cy="27" r="2.6" fill="#5b3a1e"/><circle cx="20" cy="30" r="2.2" fill="#5b3a1e"/><circle cx="24" cy="22" r="1.6" fill="#5b3a1e"/>',
+		'heart'  => '<path d="M24 41S7 31 7 18.5A9.5 9.5 0 0 1 24 13a9.5 9.5 0 0 1 17 5.5C41 31 24 41 24 41Z" fill="#e63946" stroke="#a3141a" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 17a4 4 0 0 1 4-3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>',
+	);
+	if ( ! isset( $svgs[ $key ] ) ) {
+		return '';
+	}
+	return '<span class="csdw-icon-art csdw-icon-art--' . esc_attr( $key ) . '"><svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">' . $svgs[ $key ] . '</svg></span>';
+}
+
+/**
+ * Whether the Pro add-on is active.
+ *
+ * @return bool
+ */
+function csdw_is_pro() {
+	return defined( 'CSDWP_VERSION' ) || class_exists( 'CSDWP_Pro' );
+}
+
+/**
+ * Small line icon for the admin screens.
+ *
+ * @param string $name Icon name.
+ * @return string SVG markup.
+ */
+function csdw_admin_icon( $name ) {
+	$paths = array(
+		'coffee'   => '<path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v3M10 2v3M14 2v3"/>',
+		'coins'    => '<circle cx="8" cy="8" r="6"/><path d="M18.1 10.4A6 6 0 1 1 10.3 18"/><path d="M7 6h1v4"/><path d="m16.7 13.9.7.7-2.8 2.8"/>',
+		'receipt'  => '<path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+		'palette'  => '<path d="M12 22a10 10 0 1 1 10-10c0 2.8-2.2 4-4 4h-2a2 2 0 0 0-1.5 3.3A1.6 1.6 0 0 1 12 22Z"/><circle cx="7.5" cy="10.5" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/>',
+		'sparkles' => '<path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9Z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8Z"/>',
+		'repeat'   => '<path d="m17 2 4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="m7 22-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/>',
+		'heart'    => '<path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 12 5a5.5 5.5 0 0 0-10 3.5c0 2.3 1.5 4 3 5.5l7 7Z"/>',
+		'package'  => '<path d="M21 8 12 3 3 8v8l9 5 9-5Z"/><path d="m3 8 9 5 9-5"/><path d="M12 13v8"/>',
+		'crown'    => '<path d="M2 7l5 5 5-8 5 8 5-5-2 12H4Z" fill="currentColor" stroke-linejoin="round"/>',
+		'image'    => '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/>',
+		'external' => '<path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>',
+	);
+	if ( ! isset( $paths[ $name ] ) ) {
+		return '';
+	}
+	return '<svg class="csdw-icon csdw-icon--' . esc_attr( $name ) . '" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' . $paths[ $name ] . '</svg>';
+}
+
+/**
  * Markup allowed for illustrations (emoji or inline SVG) in the form and thank-you card.
  *
  * @return array

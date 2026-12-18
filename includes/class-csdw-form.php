@@ -226,19 +226,12 @@ class CSDW_Form {
 			$classes = array_merge( $classes, array_map( 'sanitize_html_class', explode( ' ', (string) $args['class'] ) ) );
 		}
 
-		$icons     = array(
-			'coffee' => '☕',
-			'snack'  => '🍪',
-			'heart'  => '❤️',
-			'none'   => '',
-		);
-		$emoji     = isset( $icons[ $s['icon'] ] ) ? $icons[ $s['icon'] ] : '';
-		$icon_html = '' !== $emoji ? '<span class="csdw-emoji">' . esc_html( $emoji ) . '</span>' : '';
+		$icon_html = csdw_icon_svg( $s['icon'] );
 
 		/**
 		 * Filter the illustration shown in the form header.
 		 *
-		 * @param string $icon_html HTML (an emoji by default).
+		 * @param string $icon_html HTML (an SVG icon by default).
 		 * @param string $icon      Icon key chosen for this form.
 		 * @param array  $settings  Resolved form settings.
 		 */

@@ -111,10 +111,10 @@ final class CSDW_Plugin {
 		if ( plugin_basename( CSDW_FILE ) !== $file ) {
 			return $links;
 		}
-		if ( ! class_exists( 'CSDWP_Pro' ) ) {
-			$links[] = '<a href="' . esc_url( CSDW_PRO_URL ) . '" target="_blank" rel="noopener noreferrer"><strong>✨ ' . esc_html__( 'Get Pro', 'coffee-snack-donations' ) . '</strong></a>';
+		if ( ! csdw_is_pro() ) {
+			$links[] = '<a href="' . esc_url( CSDW_PRO_URL ) . '" target="_blank" rel="noopener noreferrer"><strong>' . esc_html__( 'Get Pro', 'coffee-snack-donations' ) . '</strong></a>';
 		}
-		$links[] = '<a href="' . esc_url( CSDW_SUPPORT_URL ) . '" target="_blank" rel="noopener noreferrer">☕ ' . esc_html__( 'Buy me a coffee', 'coffee-snack-donations' ) . '</a>';
+		$links[] = '<a href="' . esc_url( CSDW_SUPPORT_URL ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Buy me a coffee', 'coffee-snack-donations' ) . '</a>';
 		return $links;
 	}
 

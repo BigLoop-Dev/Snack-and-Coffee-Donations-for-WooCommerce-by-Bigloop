@@ -341,3 +341,18 @@
 	color: #8a2424;
 	font-size: 0.95em;
 }
+
+/* Built-in SVG icons */
+.csdw-icon-art {
+	display: inline-block;
+	width: 1em;
+	height: 1em;
+	line-height: 0;
+	vertical-align: middle;
+}
+
+.csdw-icon-art svg {
+	display: block;
+	width: 100%;
+	height: 100%;
+}

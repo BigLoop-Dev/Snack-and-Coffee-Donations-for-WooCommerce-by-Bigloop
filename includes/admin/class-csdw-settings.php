@@ -53,7 +53,7 @@ class CSDW_Settings {
 			array(
 				'ajaxUrl'  => admin_url( 'admin-ajax.php' ),
 				'nonce'    => wp_create_nonce( 'csdw_preview' ),
-				'isPro'    => class_exists( 'CSDWP_Pro' ),
+				'isPro'    => csdw_is_pro(),
 				'proUrl'   => CSDW_PRO_URL,
 				'proIcons' => array(
 					__( 'Changes with the amount', 'coffee-snack-donations' ),
@@ -66,6 +66,16 @@ class CSDW_Settings {
 					__( 'Your own image or GIF', 'coffee-snack-donations' ),
 				),
 				'proLabel' => __( 'Pro', 'coffee-snack-donations' ),
+				'icons'    => array(
+					'csdw_amounts_section'   => csdw_admin_icon( 'coins' ),
+					'csdw_form_section'      => csdw_admin_icon( 'receipt' ),
+					'csdw_design_section'    => csdw_admin_icon( 'palette' ),
+					'csdwp_section'          => csdw_admin_icon( csdw_is_pro() ? 'sparkles' : 'crown' ),
+					'csdw_recurring_section' => csdw_admin_icon( 'repeat' ),
+					'csdw_after_section'     => csdw_admin_icon( 'heart' ),
+					'csdw_product_section'   => csdw_admin_icon( 'package' ),
+					'crown'                  => csdw_admin_icon( 'crown' ),
+				),
 			)
 		);
 	}
@@ -76,7 +86,7 @@ class CSDW_Settings {
 	 * @return string
 	 */
 	public static function pro_badge() {
-		return '<a class="csdw-pro-badge" href="' . esc_url( CSDW_PRO_URL ) . '" target="_blank" rel="noopener noreferrer" title="' . esc_attr__( 'Available in Pro', 'coffee-snack-donations' ) . '">👑 ' . esc_html__( 'Pro', 'coffee-snack-donations' ) . '</a>';
+		return '<a class="csdw-pro-badge" href="' . esc_url( CSDW_PRO_URL ) . '" target="_blank" rel="noopener noreferrer" title="' . esc_attr__( 'Available in Pro', 'coffee-snack-donations' ) . '">' . csdw_admin_icon( 'crown' ) . esc_html__( 'Pro', 'coffee-snack-donations' ) . '</a>';
 	}
 
 	/**
@@ -86,11 +96,11 @@ class CSDW_Settings {
 	 */
 	public static function render_locked_field( $field ) {
 		$art = array(
-			'coffee' => '☕ ' . __( 'Steaming coffee', 'coffee-snack-donations' ),
-			'bagel'  => '🥯 ' . __( 'Bagel being bitten', 'coffee-snack-donations' ),
-			'burger' => '🍔 ' . __( 'Burger', 'coffee-snack-donations' ),
-			'pizza'  => '🍕 ' . __( 'Pizza', 'coffee-snack-donations' ),
-			'car'    => '🏎️ ' . __( 'Red sports car', 'coffee-snack-donations' ),
+			'coffee' => __( 'Steaming coffee', 'coffee-snack-donations' ),
+			'bagel'  => __( 'Bagel being bitten', 'coffee-snack-donations' ),
+			'burger' => __( 'Burger', 'coffee-snack-donations' ),
+			'pizza'  => __( 'Pizza', 'coffee-snack-donations' ),
+			'car'    => __( 'Red sports car', 'coffee-snack-donations' ),
 		);
 		?>
 		<tr valign="top" class="csdw-locked">
@@ -126,13 +136,13 @@ class CSDW_Settings {
 						</table>
 						<p class="csdw-locked__actions">
 							<button type="button" class="button" disabled><?php esc_html_e( 'Add range', 'coffee-snack-donations' ); ?></button>
-							<button type="button" class="button" disabled>🖼️ <?php esc_html_e( 'Upload GIF or image', 'coffee-snack-donations' ); ?></button>
+							<button type="button" class="button" disabled><?php echo csdw_admin_icon( 'image' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static SVG. ?> <?php esc_html_e( 'Upload GIF or image', 'coffee-snack-donations' ); ?></button>
 						</p>
 						<div class="csdw-locked__overlay">
-							<span class="csdw-locked__crown" aria-hidden="true">👑</span>
+							<span class="csdw-locked__crown" aria-hidden="true"><?php echo csdw_admin_icon( 'crown' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static SVG. ?></span>
 							<strong><?php esc_html_e( 'Make every amount a little celebration', 'coffee-snack-donations' ); ?></strong>
 							<span><?php esc_html_e( 'Steaming coffee, a bitten bagel, a donut, burger, pizza and a red sports car, animated and picked by the amount. Or upload your own GIFs.', 'coffee-snack-donations' ); ?></span>
-							<a class="csdw-locked__cta" href="<?php echo esc_url( CSDW_PRO_URL ); ?>" target="_blank" rel="noopener noreferrer">👑 <?php esc_html_e( 'Unlock with Pro', 'coffee-snack-donations' ); ?></a>
+							<a class="csdw-locked__cta" href="<?php echo esc_url( CSDW_PRO_URL ); ?>" target="_blank" rel="noopener noreferrer"><?php echo csdw_admin_icon( 'crown' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static SVG. ?> <?php esc_html_e( 'Unlock with Pro', 'coffee-snack-donations' ); ?></a>
 						</div>
 					</div>
 				<?php elseif ( 'top' === $field['mock'] ) : ?>
@@ -531,7 +541,7 @@ class CSDW_Settings {
 			);
 		}
 
-		if ( ! class_exists( 'CSDWP_Pro' ) ) {
+		if ( ! csdw_is_pro() ) {
 			$teaser = array(
 				array(
 					'title' => __( 'Illustrations', 'coffee-snack-donations' ),
@@ -584,17 +594,14 @@ class CSDW_Settings {
 	 * Output the tab.
 	 */
 	public static function output() {
-		$is_pro = class_exists( 'CSDWP_Pro' );
+		$is_pro = csdw_is_pro();
 		?>
 		<div class="csdw-admin">
 			<div class="csdw-admin__hero">
-				<span class="csdw-admin__logo" aria-hidden="true">☕</span>
+				<span class="csdw-admin__logo" aria-hidden="true"><?php echo csdw_admin_icon( 'coffee' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static SVG. ?></span>
 				<div class="csdw-admin__hero-text">
 					<h1 class="csdw-admin__title">
 						<?php esc_html_e( 'Coffee & Snack Donations', 'coffee-snack-donations' ); ?>
-						<?php if ( $is_pro ) : ?>
-							<span class="csdw-admin__badge"><?php esc_html_e( 'Pro', 'coffee-snack-donations' ); ?></span>
-						<?php endif; ?>
 					</h1>
 					<p class="csdw-admin__subtitle">
 						<?php
@@ -608,9 +615,9 @@ class CSDW_Settings {
 				</div>
 				<div class="csdw-admin__actions">
 					<?php if ( ! $is_pro ) : ?>
-						<a class="csdw-admin__pill csdw-admin__pill--pro" href="<?php echo esc_url( CSDW_PRO_URL ); ?>" target="_blank" rel="noopener noreferrer">✨ <?php esc_html_e( 'Get Pro', 'coffee-snack-donations' ); ?></a>
+						<a class="csdw-admin__pill csdw-admin__pill--pro" href="<?php echo esc_url( CSDW_PRO_URL ); ?>" target="_blank" rel="noopener noreferrer"><?php echo csdw_admin_icon( 'crown' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static SVG. ?> <?php esc_html_e( 'Get Pro', 'coffee-snack-donations' ); ?></a>
 					<?php endif; ?>
-					<a class="csdw-admin__pill" href="<?php echo esc_url( CSDW_SUPPORT_URL ); ?>" target="_blank" rel="noopener noreferrer">☕ <?php esc_html_e( 'Buy me a coffee', 'coffee-snack-donations' ); ?></a>
+					<a class="csdw-admin__pill" href="<?php echo esc_url( CSDW_SUPPORT_URL ); ?>" target="_blank" rel="noopener noreferrer"><?php echo csdw_admin_icon( 'coffee' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static SVG. ?> <?php esc_html_e( 'Buy me a coffee', 'coffee-snack-donations' ); ?></a>
 					<span class="csdw-admin__version">v<?php echo esc_html( CSDW_VERSION ); ?></span>
 				</div>
 			</div>

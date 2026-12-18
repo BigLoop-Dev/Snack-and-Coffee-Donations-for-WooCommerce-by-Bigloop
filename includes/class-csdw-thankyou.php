@@ -223,13 +223,12 @@ class CSDW_Thankyou {
 			self::enqueue_confetti( $order );
 		}
 
-		$icon      = self::icon();
-		$icon_html = '' !== $icon ? '<span class="csdw-emoji">' . esc_html( $icon ) . '</span>' : '';
+		$icon_html = csdw_icon_svg( (string) csdw_get_option( 'csdw_icon' ) );
 
 		/**
 		 * Filter the illustration shown at the top of the thank-you card.
 		 *
-		 * @param string   $icon_html HTML (an emoji by default).
+		 * @param string   $icon_html HTML (an SVG icon by default).
 		 * @param WC_Order $order     Donation order.
 		 */
 		$icon_html = (string) apply_filters( 'csdw_thankyou_icon_html', $icon_html, $order );
