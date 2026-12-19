@@ -74,6 +74,7 @@ class CSDW_Settings {
 					'csdw_recurring_section' => csdw_admin_icon( 'repeat' ),
 					'csdw_after_section'     => csdw_admin_icon( 'heart' ),
 					'csdw_product_section'   => csdw_admin_icon( 'package' ),
+					'csdwp_license_section'  => csdw_admin_icon( 'key' ),
 					'crown'                  => csdw_admin_icon( 'crown' ),
 				),
 			)

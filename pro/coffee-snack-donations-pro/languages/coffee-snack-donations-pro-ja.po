@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Coffee & Snack Donations Pro 0.1.0\n"
+"Project-Id-Version: Coffee & Snack Donations Pro 0.2.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-18T20:54:41+00:00\n"
 "PO-Revision-Date: 2026-12-18 12:00+0000\n"
@@ -19,24 +19,28 @@ msgstr ""
 msgid "Coffee & Snack Donations Pro"
 msgstr "Coffee & Snack Donations Pro"
 
-#. Plugin URI of the plugin
-#: coffee-snack-donations-pro.php
-msgid "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
-msgstr "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
-
 #. Description of the plugin
 #: coffee-snack-donations-pro.php
-msgid "Animated illustrations for Coffee & Snack Donations: steaming coffee, a bagel being bitten, donut, burger, pizza and a red sports car, chosen by donation amount."
-msgstr "Coffee & Snack Donations 用のアニメーションイラスト。湯気の立つコーヒー、かじられるベーグル、ドーナツ、ハンバーガー、ピザ、赤いスポーツカーを寄付金額に応じて表示します。"
+msgid ""
+"Animated illustrations for Coffee & Snack Donations: steaming coffee, a "
+"bagel being bitten, donut, burger, pizza and a red sports car, chosen by "
+"donation amount."
+msgstr ""
+"Coffee & Snack Donations "
+"用のアニメーションイラスト。湯気の立つコーヒー、かじられるベーグル、ドーナツ、ハンバーガー、ピザ、赤いスポーツカーを寄付金額に応じて表示します。"
 
 #. Author of the plugin
 #: coffee-snack-donations-pro.php
 msgid "Bigloop"
 msgstr "Bigloop"
 
-#: coffee-snack-donations-pro.php:32
-msgid "Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for WooCommerce plugin to be active."
-msgstr "Coffee & Snack Donations Pro を使うには、無料の Coffee & Snack Donations for WooCommerce プラグインを有効化する必要があります。"
+#: coffee-snack-donations-pro.php:51
+msgid ""
+"Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for "
+"WooCommerce plugin to be active."
+msgstr ""
+"Coffee & Snack Donations Pro を使うには、無料の Coffee & Snack Donations for "
+"WooCommerce プラグインを有効化する必要があります。"
 
 #: includes/class-csdwp-illustrations.php:26
 msgid "Steaming coffee"
@@ -79,8 +83,14 @@ msgid "Illustrations"
 msgstr "イラスト"
 
 #: includes/class-csdwp-pro.php:221
-msgid "Set \"Icon\" in Form design to \"Changes with the amount\" to show a different animated illustration for each amount range. Donations above your highest range show the top illustration. Pick \"Your own image\" to upload a GIF, PNG or JPG instead."
-msgstr "「フォームのデザイン」のアイコンを「金額に応じて変わる」に設定すると、金額の範囲ごとに異なるアニメーションイラストが表示されます。最上位の範囲を超える寄付には最上位のイラストが表示されます。「自分の画像」を選ぶと GIF・PNG・JPG をアップロードできます。"
+msgid ""
+"Set \"Icon\" in Form design to \"Changes with the amount\" to show a "
+"different animated illustration for each amount range. Donations above your "
+"highest range show the top illustration. Pick \"Your own image\" to upload a"
+" GIF, PNG or JPG instead."
+msgstr ""
+"「フォームのデザイン」のアイコンを「金額に応じて変わる」に設定すると、金額の範囲ごとに異なるアニメーションイラストが表示されます。最上位の範囲を超える寄付には最上位のイラストが表示されます。「自分の画像」を選ぶと"
+" GIF・PNG・JPG をアップロードできます。"
 
 #: includes/class-csdwp-pro.php:225
 msgid "Amount ranges"
@@ -120,6 +130,7 @@ msgstr "範囲を削除"
 
 #. translators: %s: currency symbol.
 #: includes/class-csdwp-pro.php:362
+#, php-format
 msgid "Up to (%s)"
 msgstr "上限（%s）"
 
@@ -136,25 +147,162 @@ msgid "Add range"
 msgstr "範囲を追加"
 
 #: includes/class-csdwp-pro.php:373
-msgid "Each range starts just above the previous one. Example: up to 10 = coffee, up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
+msgid ""
+"Each range starts just above the previous one. Example: up to 10 = coffee, "
+"up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
 msgstr "各範囲は前の範囲のすぐ上から始まります。例: 10 まで＝コーヒー、15 まで＝ベーグル、25 まで＝ハンバーガー、50 まで＝ピザ。"
 
-#: includes/class-csdwp-tiers.php:26
+#: includes/class-csdwp-tiers.php:26 includes/class-csdwp-tiers.php:59
 msgid "That's a coffee!"
 msgstr "コーヒー1杯分！"
 
-#: includes/class-csdwp-tiers.php:31
+#: includes/class-csdwp-tiers.php:31 includes/class-csdwp-tiers.php:60
 msgid "That's a bagel!"
 msgstr "ベーグル1個分！"
 
-#: includes/class-csdwp-tiers.php:36
+#: includes/class-csdwp-tiers.php:36 includes/class-csdwp-tiers.php:61
 msgid "That's a burger!"
 msgstr "ハンバーガー1個分！"
 
-#: includes/class-csdwp-tiers.php:41
+#: includes/class-csdwp-tiers.php:41 includes/class-csdwp-tiers.php:62
 msgid "That's a whole pizza!"
 msgstr "ピザ1枚分！"
 
-#: includes/class-csdwp-tiers.php:46
+#: includes/class-csdwp-tiers.php:46 includes/class-csdwp-tiers.php:63
 msgid "Whoa, that's a sports car!"
 msgstr "わお、スポーツカー級！"
+
+#. Plugin URI of the plugin
+#: coffee-snack-donations-pro.php
+msgid "https://bigloop.dev/donations-pro"
+msgstr "https://bigloop.dev/donations-pro"
+
+#. Author URI of the plugin
+#: coffee-snack-donations-pro.php
+msgid "https://bigloop.dev/"
+msgstr "https://bigloop.dev/"
+
+#: includes/class-csdwp-license.php:133 includes/class-csdwp-license.php:145
+msgid "License"
+msgstr "ライセンス"
+
+#: includes/class-csdwp-license.php:147
+msgid ""
+"Activate your license key to get Pro updates and support. Pro features keep "
+"working without an active license."
+msgstr ""
+"Pro のアップデートとサポートを受けるには、ライセンスキーを有効化してください。有効なライセンスがなくても Pro の機能はそのまま使えます。"
+
+#: includes/class-csdwp-license.php:151
+msgid "License key"
+msgstr "ライセンスキー"
+
+#: includes/class-csdwp-license.php:170
+msgid "Active"
+msgstr "有効"
+
+#: includes/class-csdwp-license.php:171
+msgid "Payment problem: renew soon to keep updates"
+msgstr "支払いに問題があります。アップデートを継続するには早めに更新してください"
+
+#: includes/class-csdwp-license.php:172
+msgid "Expired: renew to get updates and support"
+msgstr "期限切れ: アップデートとサポートを受けるには更新してください"
+
+#: includes/class-csdwp-license.php:173
+msgid "Suspended"
+msgstr "一時停止中"
+
+#: includes/class-csdwp-license.php:174
+msgid "Revoked"
+msgstr "取り消し済み"
+
+#: includes/class-csdwp-license.php:175
+msgid "Disabled"
+msgstr "無効"
+
+#: includes/class-csdwp-license.php:176
+msgid "Not activated"
+msgstr "未有効化"
+
+#: includes/class-csdwp-license.php:193
+msgid "This copy of Pro is not connected to a licensing server."
+msgstr "この Pro はライセンスサーバーに接続されていません。"
+
+#. translators: %s: last four characters of the license key.
+#: includes/class-csdwp-license.php:206
+#, php-format
+msgid "Key ending in %s"
+msgstr "末尾が %s のキー"
+
+#. translators: %s: plan name.
+#: includes/class-csdwp-license.php:214
+#, php-format
+msgid "Plan: %s"
+msgstr "プラン: %s"
+
+#. translators: %s: date.
+#: includes/class-csdwp-license.php:220
+#, php-format
+msgid "Renews or expires on %s"
+msgstr "%s に更新または期限切れ"
+
+#. translators: 1: sites in use, 2: site limit.
+#: includes/class-csdwp-license.php:226
+#, php-format
+msgid "Sites: %1$s of %2$s"
+msgstr "サイト: %1$s / %2$s"
+
+#: includes/class-csdwp-license.php:232
+msgid "Check now"
+msgstr "今すぐ確認"
+
+#: includes/class-csdwp-license.php:233
+msgid "Deactivate on this site"
+msgstr "このサイトで無効化"
+
+#: includes/class-csdwp-license.php:237
+msgid "Activate"
+msgstr "有効化"
+
+#: includes/class-csdwp-license.php:239
+msgid "Leave the field empty to activate the key you used before."
+msgstr "以前使ったキーを有効化するには、空欄のままにしてください。"
+
+#. translators: %s: link to the customer account.
+#: includes/class-csdwp-license.php:249
+#, php-format
+msgid "Find your key and downloads in %s."
+msgstr "キーとダウンロードは%sにあります。"
+
+#: includes/class-csdwp-license.php:250
+msgid "your Bigloop account"
+msgstr "Bigloop アカウント"
+
+#: includes/class-csdwp-license.php:278
+msgid "License activated. Pro updates are on."
+msgstr "ライセンスを有効化しました。Pro のアップデートが有効になりました。"
+
+#: includes/class-csdwp-license.php:281
+msgid "License deactivated on this site."
+msgstr "このサイトでライセンスを無効化しました。"
+
+#: includes/class-csdwp-license.php:285
+msgid "License checked."
+msgstr "ライセンスを確認しました。"
+
+#: includes/lib/class-license-client.php:119
+msgid "Enter your license key."
+msgstr "ライセンスキーを入力してください。"
+
+#: includes/lib/class-license-client.php:373
+msgid "Renew your license to install this update."
+msgstr "このアップデートをインストールするにはライセンスを更新してください。"
+
+#: includes/lib/class-license-client.php:434
+msgid "No changelog was provided for this version."
+msgstr "このバージョンの変更履歴はありません。"
+
+#: includes/lib/class-license-client.php:462
+msgid "Your license does not include this update. Renew it in your account."
+msgstr "ご利用のライセンスにはこのアップデートが含まれていません。アカウントで更新してください。"
