@@ -26,7 +26,10 @@ define( 'CSDWP_URL', plugin_dir_url( __FILE__ ) );
 add_action(
 	'init',
 	static function () {
-		load_plugin_textdomain( 'coffee-snack-donations-pro', false, dirname( plugin_basename( CSDWP_FILE ) ) . '/languages' );
+		// Bundled translations, used only when WordPress.org has no language pack for the site language.
+		if ( function_exists( 'csdw_load_bundled_translations' ) ) {
+			csdw_load_bundled_translations( 'coffee-snack-donations-pro', CSDWP_PATH . 'languages' );
+		}
 	},
 	0
 );

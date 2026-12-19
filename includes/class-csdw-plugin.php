@@ -48,10 +48,11 @@ final class CSDW_Plugin {
 	}
 
 	/**
-	 * Load the plugin's translations.
+	 * Load the bundled translations when WordPress has no language pack for the site language.
+	 * Language packs from WordPress.org load automatically and take priority.
 	 */
 	public function load_textdomain() {
-		load_plugin_textdomain( 'coffee-snack-donations', false, dirname( plugin_basename( CSDW_FILE ) ) . '/languages' );
+		csdw_load_bundled_translations( 'coffee-snack-donations', CSDW_PATH . 'languages' );
 	}
 
 	/**

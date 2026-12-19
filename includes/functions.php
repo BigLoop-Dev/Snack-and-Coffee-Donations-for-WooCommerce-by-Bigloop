@@ -344,6 +344,22 @@ function csdw_icon_svg( $key ) {
 }
 
 /**
+ * Load a plugin's bundled .mo file unless a WordPress.org language pack exists.
+ *
+ * @param string $domain Text domain.
+ * @param string $dir    Folder with the bundled {domain}-{locale}.mo files.
+ * @return bool Whether bundled translations were loaded.
+ */
+function csdw_load_bundled_translations( $domain, $dir ) {
+	$locale = apply_filters( 'plugin_locale', determine_locale(), $domain ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- core hook.
+	if ( 'en_US' === $locale || is_readable( WP_LANG_DIR . '/plugins/' . $domain . '-' . $locale . '.mo' ) ) {
+		return false;
+	}
+	$mofile = trailingslashit( $dir ) . $domain . '-' . $locale . '.mo';
+	return is_readable( $mofile ) && load_textdomain( $domain, $mofile, $locale );
+}
+
+/**
  * Whether the Pro add-on is active.
  *
  * @return bool
