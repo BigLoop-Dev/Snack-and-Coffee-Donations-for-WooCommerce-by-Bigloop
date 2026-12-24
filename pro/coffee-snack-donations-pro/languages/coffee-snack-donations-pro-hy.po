@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Coffee & Snack Donations Pro 0.1.0\n"
+"Project-Id-Version: Coffee & Snack Donations Pro 0.2.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-18T20:54:41+00:00\n"
 "PO-Revision-Date: 2026-12-18 12:00+0000\n"
@@ -19,24 +19,29 @@ msgstr ""
 msgid "Coffee & Snack Donations Pro"
 msgstr "Coffee & Snack Donations Pro"
 
-#. Plugin URI of the plugin
-#: coffee-snack-donations-pro.php
-msgid "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
-msgstr "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
-
 #. Description of the plugin
 #: coffee-snack-donations-pro.php
-msgid "Animated illustrations for Coffee & Snack Donations: steaming coffee, a bagel being bitten, donut, burger, pizza and a red sports car, chosen by donation amount."
-msgstr "Անիմացիոն նկարազարդումներ Coffee & Snack Donations-ի համար՝ գոլորշիացող սուրճ, կծվող բագել, պոնչիկ, բուրգեր, պիցցա և կարմիր սպորտային մեքենա՝ ընտրված ըստ նվիրատվության գումարի։"
+msgid ""
+"Animated illustrations for Coffee & Snack Donations: steaming coffee, a "
+"bagel being bitten, donut, burger, pizza and a red sports car, chosen by "
+"donation amount."
+msgstr ""
+"Անիմացիոն նկարազարդումներ Coffee & Snack Donations-ի համար՝ գոլորշիացող "
+"սուրճ, կծվող բագել, պոնչիկ, բուրգեր, պիցցա և կարմիր սպորտային մեքենա՝ "
+"ընտրված ըստ նվիրատվության գումարի։"
 
 #. Author of the plugin
 #: coffee-snack-donations-pro.php
 msgid "Bigloop"
 msgstr "Bigloop"
 
-#: coffee-snack-donations-pro.php:32
-msgid "Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for WooCommerce plugin to be active."
-msgstr "Coffee & Snack Donations Pro-ի համար անհրաժեշտ է, որ անվճար Coffee & Snack Donations for WooCommerce պլագինն ակտիվ լինի։"
+#: coffee-snack-donations-pro.php:51
+msgid ""
+"Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for "
+"WooCommerce plugin to be active."
+msgstr ""
+"Coffee & Snack Donations Pro-ի համար անհրաժեշտ է, որ անվճար Coffee & Snack "
+"Donations for WooCommerce պլագինն ակտիվ լինի։"
 
 #: includes/class-csdwp-illustrations.php:26
 msgid "Steaming coffee"
@@ -79,8 +84,17 @@ msgid "Illustrations"
 msgstr "Նկարազարդումներ"
 
 #: includes/class-csdwp-pro.php:221
-msgid "Set \"Icon\" in Form design to \"Changes with the amount\" to show a different animated illustration for each amount range. Donations above your highest range show the top illustration. Pick \"Your own image\" to upload a GIF, PNG or JPG instead."
-msgstr "«Ձևի դիզայն» բաժնում «Պատկերակ»-ը դրեք «Փոխվում է ըստ գումարի»՝ յուրաքանչյուր գումարի միջակայքի համար տարբեր անիմացիոն նկարազարդում ցուցադրելու համար։ Ամենաբարձր միջակայքից մեծ նվիրատվությունները ցուցադրում են վերին նկարազարդումը։ Ընտրեք «Ձեր սեփական պատկերը»՝ GIF, PNG կամ JPG վերբեռնելու համար։"
+msgid ""
+"Set \"Icon\" in Form design to \"Changes with the amount\" to show a "
+"different animated illustration for each amount range. Donations above your "
+"highest range show the top illustration. Pick \"Your own image\" to upload a"
+" GIF, PNG or JPG instead."
+msgstr ""
+"«Ձևի դիզայն» բաժնում «Պատկերակ»-ը դրեք «Փոխվում է ըստ գումարի»՝ "
+"յուրաքանչյուր գումարի միջակայքի համար տարբեր անիմացիոն նկարազարդում "
+"ցուցադրելու համար։ Ամենաբարձր միջակայքից մեծ նվիրատվությունները ցուցադրում "
+"են վերին նկարազարդումը։ Ընտրեք «Ձեր սեփական պատկերը»՝ GIF, PNG կամ JPG "
+"վերբեռնելու համար։"
 
 #: includes/class-csdwp-pro.php:225
 msgid "Amount ranges"
@@ -112,7 +126,9 @@ msgstr "Հեռացնել"
 
 #: includes/class-csdwp-pro.php:305
 msgid "Used when \"Above the highest range\" is set to \"Your own image\"."
-msgstr "Օգտագործվում է, երբ «Ամենաբարձր միջակայքից վեր»-ը դրված է «Ձեր սեփական պատկերը»։"
+msgstr ""
+"Օգտագործվում է, երբ «Ամենաբարձր միջակայքից վեր»-ը դրված է «Ձեր սեփական "
+"պատկերը»։"
 
 #: includes/class-csdwp-pro.php:329
 msgid "Remove range"
@@ -120,6 +136,7 @@ msgstr "Հեռացնել միջակայքը"
 
 #. translators: %s: currency symbol.
 #: includes/class-csdwp-pro.php:362
+#, php-format
 msgid "Up to (%s)"
 msgstr "Մինչև (%s)"
 
@@ -136,25 +153,166 @@ msgid "Add range"
 msgstr "Ավելացնել միջակայք"
 
 #: includes/class-csdwp-pro.php:373
-msgid "Each range starts just above the previous one. Example: up to 10 = coffee, up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
-msgstr "Յուրաքանչյուր միջակայք սկսվում է նախորդից անմիջապես վեր։ Օրինակ՝ մինչև 10 = սուրճ, մինչև 15 = բագել, մինչև 25 = բուրգեր, մինչև 50 = պիցցա։"
+msgid ""
+"Each range starts just above the previous one. Example: up to 10 = coffee, "
+"up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
+msgstr ""
+"Յուրաքանչյուր միջակայք սկսվում է նախորդից անմիջապես վեր։ Օրինակ՝ մինչև 10 = "
+"սուրճ, մինչև 15 = բագել, մինչև 25 = բուրգեր, մինչև 50 = պիցցա։"
 
-#: includes/class-csdwp-tiers.php:26
+#: includes/class-csdwp-tiers.php:26 includes/class-csdwp-tiers.php:59
 msgid "That's a coffee!"
 msgstr "Սա մի սուրճ է։"
 
-#: includes/class-csdwp-tiers.php:31
+#: includes/class-csdwp-tiers.php:31 includes/class-csdwp-tiers.php:60
 msgid "That's a bagel!"
 msgstr "Սա մի բագել է։"
 
-#: includes/class-csdwp-tiers.php:36
+#: includes/class-csdwp-tiers.php:36 includes/class-csdwp-tiers.php:61
 msgid "That's a burger!"
 msgstr "Սա մի բուրգեր է։"
 
-#: includes/class-csdwp-tiers.php:41
+#: includes/class-csdwp-tiers.php:41 includes/class-csdwp-tiers.php:62
 msgid "That's a whole pizza!"
 msgstr "Սա մի ամբողջ պիցցա է։"
 
-#: includes/class-csdwp-tiers.php:46
+#: includes/class-csdwp-tiers.php:46 includes/class-csdwp-tiers.php:63
 msgid "Whoa, that's a sports car!"
 msgstr "Վա՜յ, սա սպորտային մեքենա է։"
+
+#. Plugin URI of the plugin
+#: coffee-snack-donations-pro.php
+msgid "https://bigloop.dev/donations-pro"
+msgstr "https://bigloop.dev/donations-pro"
+
+#. Author URI of the plugin
+#: coffee-snack-donations-pro.php
+msgid "https://bigloop.dev/"
+msgstr "https://bigloop.dev/"
+
+#: includes/class-csdwp-license.php:133 includes/class-csdwp-license.php:145
+msgid "License"
+msgstr "Լիցենզիա"
+
+#: includes/class-csdwp-license.php:147
+msgid ""
+"Activate your license key to get Pro updates and support. Pro features keep "
+"working without an active license."
+msgstr ""
+"Ակտիվացրեք ձեր լիցենզիայի բանալին՝ Pro-ի թարմացումներ և աջակցություն "
+"ստանալու համար։ Pro հնարավորությունները աշխատում են նաև առանց ակտիվ "
+"լիցենզիայի։"
+
+#: includes/class-csdwp-license.php:151
+msgid "License key"
+msgstr "Լիցենզիայի բանալի"
+
+#: includes/class-csdwp-license.php:170
+msgid "Active"
+msgstr "Ակտիվ"
+
+#: includes/class-csdwp-license.php:171
+msgid "Payment problem: renew soon to keep updates"
+msgstr "Վճարման խնդիր․ շուտով երկարացրեք՝ թարմացումները պահպանելու համար"
+
+#: includes/class-csdwp-license.php:172
+msgid "Expired: renew to get updates and support"
+msgstr "Ժամկետանց է․ երկարացրեք՝ թարմացումներ և աջակցություն ստանալու համար"
+
+#: includes/class-csdwp-license.php:173
+msgid "Suspended"
+msgstr "Կասեցված է"
+
+#: includes/class-csdwp-license.php:174
+msgid "Revoked"
+msgstr "Չեղարկված է"
+
+#: includes/class-csdwp-license.php:175
+msgid "Disabled"
+msgstr "Անջատված է"
+
+#: includes/class-csdwp-license.php:176
+msgid "Not activated"
+msgstr "Ակտիվացված չէ"
+
+#: includes/class-csdwp-license.php:193
+msgid "This copy of Pro is not connected to a licensing server."
+msgstr "Pro-ի այս օրինակը միացված չէ լիցենզիաների սերվերին։"
+
+#. translators: %s: last four characters of the license key.
+#: includes/class-csdwp-license.php:206
+#, php-format
+msgid "Key ending in %s"
+msgstr "%s-ով ավարտվող բանալի"
+
+#. translators: %s: plan name.
+#: includes/class-csdwp-license.php:214
+#, php-format
+msgid "Plan: %s"
+msgstr "Պլան՝ %s"
+
+#. translators: %s: date.
+#: includes/class-csdwp-license.php:220
+#, php-format
+msgid "Renews or expires on %s"
+msgstr "Երկարաձգվում կամ ավարտվում է %s"
+
+#. translators: 1: sites in use, 2: site limit.
+#: includes/class-csdwp-license.php:226
+#, php-format
+msgid "Sites: %1$s of %2$s"
+msgstr "Կայքեր՝ %1$s / %2$s"
+
+#: includes/class-csdwp-license.php:232
+msgid "Check now"
+msgstr "Ստուգել հիմա"
+
+#: includes/class-csdwp-license.php:233
+msgid "Deactivate on this site"
+msgstr "Ապաակտիվացնել այս կայքում"
+
+#: includes/class-csdwp-license.php:237
+msgid "Activate"
+msgstr "Ակտիվացնել"
+
+#: includes/class-csdwp-license.php:239
+msgid "Leave the field empty to activate the key you used before."
+msgstr "Թողեք դաշտը դատարկ՝ նախկինում օգտագործված բանալին ակտիվացնելու համար։"
+
+#. translators: %s: link to the customer account.
+#: includes/class-csdwp-license.php:249
+#, php-format
+msgid "Find your key and downloads in %s."
+msgstr "Ձեր բանալին և ներբեռնումները կգտնեք այստեղ՝ %s։"
+
+#: includes/class-csdwp-license.php:250
+msgid "your Bigloop account"
+msgstr "ձեր Bigloop հաշիվը"
+
+#: includes/class-csdwp-license.php:278
+msgid "License activated. Pro updates are on."
+msgstr "Լիցենզիան ակտիվացված է։ Pro-ի թարմացումները միացված են։"
+
+#: includes/class-csdwp-license.php:281
+msgid "License deactivated on this site."
+msgstr "Լիցենզիան ապաակտիվացված է այս կայքում։"
+
+#: includes/class-csdwp-license.php:285
+msgid "License checked."
+msgstr "Լիցենզիան ստուգված է։"
+
+#: includes/lib/class-license-client.php:119
+msgid "Enter your license key."
+msgstr "Մուտքագրեք ձեր լիցենզիայի բանալին։"
+
+#: includes/lib/class-license-client.php:373
+msgid "Renew your license to install this update."
+msgstr "Երկարացրեք լիցենզիան՝ այս թարմացումը տեղադրելու համար։"
+
+#: includes/lib/class-license-client.php:434
+msgid "No changelog was provided for this version."
+msgstr "Այս տարբերակի փոփոխությունների ցանկ չկա։"
+
+#: includes/lib/class-license-client.php:462
+msgid "Your license does not include this update. Renew it in your account."
+msgstr "Ձեր լիցենզիան չի ներառում այս թարմացումը։ Երկարացրեք այն ձեր հաշվում։"

@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Coffee & Snack Donations Pro 0.1.0\n"
+"Project-Id-Version: Coffee & Snack Donations Pro 0.2.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-18T20:54:41+00:00\n"
 "PO-Revision-Date: 2026-12-18 12:00+0000\n"
@@ -19,24 +19,29 @@ msgstr ""
 msgid "Coffee & Snack Donations Pro"
 msgstr "Coffee & Snack Donations Pro"
 
-#. Plugin URI of the plugin
-#: coffee-snack-donations-pro.php
-msgid "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
-msgstr "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
-
 #. Description of the plugin
 #: coffee-snack-donations-pro.php
-msgid "Animated illustrations for Coffee & Snack Donations: steaming coffee, a bagel being bitten, donut, burger, pizza and a red sports car, chosen by donation amount."
-msgstr "Анимированные иллюстрации для Coffee & Snack Donations: горячий кофе, надкусываемый бублик, пончик, бургер, пицца и красный спорткар — в зависимости от суммы пожертвования."
+msgid ""
+"Animated illustrations for Coffee & Snack Donations: steaming coffee, a "
+"bagel being bitten, donut, burger, pizza and a red sports car, chosen by "
+"donation amount."
+msgstr ""
+"Анимированные иллюстрации для Coffee & Snack Donations: горячий кофе, "
+"надкусываемый бублик, пончик, бургер, пицца и красный спорткар — в "
+"зависимости от суммы пожертвования."
 
 #. Author of the plugin
 #: coffee-snack-donations-pro.php
 msgid "Bigloop"
 msgstr "Bigloop"
 
-#: coffee-snack-donations-pro.php:32
-msgid "Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for WooCommerce plugin to be active."
-msgstr "Для Coffee & Snack Donations Pro нужен активный бесплатный плагин Coffee & Snack Donations for WooCommerce."
+#: coffee-snack-donations-pro.php:51
+msgid ""
+"Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for "
+"WooCommerce plugin to be active."
+msgstr ""
+"Для Coffee & Snack Donations Pro нужен активный бесплатный плагин Coffee & "
+"Snack Donations for WooCommerce."
 
 #: includes/class-csdwp-illustrations.php:26
 msgid "Steaming coffee"
@@ -79,8 +84,17 @@ msgid "Illustrations"
 msgstr "Иллюстрации"
 
 #: includes/class-csdwp-pro.php:221
-msgid "Set \"Icon\" in Form design to \"Changes with the amount\" to show a different animated illustration for each amount range. Donations above your highest range show the top illustration. Pick \"Your own image\" to upload a GIF, PNG or JPG instead."
-msgstr "Выберите «Меняется в зависимости от суммы» в поле «Иконка» (Оформление формы), чтобы для каждого диапазона сумм показывалась своя анимированная иллюстрация. Для пожертвований выше самого высокого диапазона показывается верхняя иллюстрация. Выберите «Своё изображение», чтобы загрузить GIF, PNG или JPG."
+msgid ""
+"Set \"Icon\" in Form design to \"Changes with the amount\" to show a "
+"different animated illustration for each amount range. Donations above your "
+"highest range show the top illustration. Pick \"Your own image\" to upload a"
+" GIF, PNG or JPG instead."
+msgstr ""
+"Выберите «Меняется в зависимости от суммы» в поле «Иконка» (Оформление "
+"формы), чтобы для каждого диапазона сумм показывалась своя анимированная "
+"иллюстрация. Для пожертвований выше самого высокого диапазона показывается "
+"верхняя иллюстрация. Выберите «Своё изображение», чтобы загрузить GIF, PNG "
+"или JPG."
 
 #: includes/class-csdwp-pro.php:225
 msgid "Amount ranges"
@@ -112,7 +126,9 @@ msgstr "Удалить"
 
 #: includes/class-csdwp-pro.php:305
 msgid "Used when \"Above the highest range\" is set to \"Your own image\"."
-msgstr "Используется, если в поле «Выше самого высокого диапазона» выбрано «Своё изображение»."
+msgstr ""
+"Используется, если в поле «Выше самого высокого диапазона» выбрано «Своё "
+"изображение»."
 
 #: includes/class-csdwp-pro.php:329
 msgid "Remove range"
@@ -120,6 +136,7 @@ msgstr "Удалить диапазон"
 
 #. translators: %s: currency symbol.
 #: includes/class-csdwp-pro.php:362
+#, php-format
 msgid "Up to (%s)"
 msgstr "До (%s)"
 
@@ -136,25 +153,168 @@ msgid "Add range"
 msgstr "Добавить диапазон"
 
 #: includes/class-csdwp-pro.php:373
-msgid "Each range starts just above the previous one. Example: up to 10 = coffee, up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
-msgstr "Каждый диапазон начинается сразу после предыдущего. Пример: до 10 — кофе, до 15 — бублик, до 25 — бургер, до 50 — пицца."
+msgid ""
+"Each range starts just above the previous one. Example: up to 10 = coffee, "
+"up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
+msgstr ""
+"Каждый диапазон начинается сразу после предыдущего. Пример: до 10 — кофе, до"
+" 15 — бублик, до 25 — бургер, до 50 — пицца."
 
-#: includes/class-csdwp-tiers.php:26
+#: includes/class-csdwp-tiers.php:26 includes/class-csdwp-tiers.php:59
 msgid "That's a coffee!"
 msgstr "Это чашка кофе!"
 
-#: includes/class-csdwp-tiers.php:31
+#: includes/class-csdwp-tiers.php:31 includes/class-csdwp-tiers.php:60
 msgid "That's a bagel!"
 msgstr "Это бублик!"
 
-#: includes/class-csdwp-tiers.php:36
+#: includes/class-csdwp-tiers.php:36 includes/class-csdwp-tiers.php:61
 msgid "That's a burger!"
 msgstr "Это бургер!"
 
-#: includes/class-csdwp-tiers.php:41
+#: includes/class-csdwp-tiers.php:41 includes/class-csdwp-tiers.php:62
 msgid "That's a whole pizza!"
 msgstr "Это целая пицца!"
 
-#: includes/class-csdwp-tiers.php:46
+#: includes/class-csdwp-tiers.php:46 includes/class-csdwp-tiers.php:63
 msgid "Whoa, that's a sports car!"
 msgstr "Ого, это же спорткар!"
+
+#. Plugin URI of the plugin
+#: coffee-snack-donations-pro.php
+msgid "https://bigloop.dev/donations-pro"
+msgstr "https://bigloop.dev/donations-pro"
+
+#. Author URI of the plugin
+#: coffee-snack-donations-pro.php
+msgid "https://bigloop.dev/"
+msgstr "https://bigloop.dev/"
+
+#: includes/class-csdwp-license.php:133 includes/class-csdwp-license.php:145
+msgid "License"
+msgstr "Лицензия"
+
+#: includes/class-csdwp-license.php:147
+msgid ""
+"Activate your license key to get Pro updates and support. Pro features keep "
+"working without an active license."
+msgstr ""
+"Активируйте лицензионный ключ, чтобы получать обновления и поддержку Pro. "
+"Функции Pro работают и без активной лицензии."
+
+#: includes/class-csdwp-license.php:151
+msgid "License key"
+msgstr "Лицензионный ключ"
+
+#: includes/class-csdwp-license.php:170
+msgid "Active"
+msgstr "Активна"
+
+#: includes/class-csdwp-license.php:171
+msgid "Payment problem: renew soon to keep updates"
+msgstr "Проблема с оплатой: продлите лицензию, чтобы не потерять обновления"
+
+#: includes/class-csdwp-license.php:172
+msgid "Expired: renew to get updates and support"
+msgstr "Истекла: продлите, чтобы получать обновления и поддержку"
+
+#: includes/class-csdwp-license.php:173
+msgid "Suspended"
+msgstr "Приостановлена"
+
+#: includes/class-csdwp-license.php:174
+msgid "Revoked"
+msgstr "Отозвана"
+
+#: includes/class-csdwp-license.php:175
+msgid "Disabled"
+msgstr "Отключена"
+
+#: includes/class-csdwp-license.php:176
+msgid "Not activated"
+msgstr "Не активирована"
+
+#: includes/class-csdwp-license.php:193
+msgid "This copy of Pro is not connected to a licensing server."
+msgstr "Эта копия Pro не подключена к серверу лицензий."
+
+#. translators: %s: last four characters of the license key.
+#: includes/class-csdwp-license.php:206
+#, php-format
+msgid "Key ending in %s"
+msgstr "Ключ, оканчивающийся на %s"
+
+#. translators: %s: plan name.
+#: includes/class-csdwp-license.php:214
+#, php-format
+msgid "Plan: %s"
+msgstr "Тариф: %s"
+
+#. translators: %s: date.
+#: includes/class-csdwp-license.php:220
+#, php-format
+msgid "Renews or expires on %s"
+msgstr "Продлевается или истекает %s"
+
+#. translators: 1: sites in use, 2: site limit.
+#: includes/class-csdwp-license.php:226
+#, php-format
+msgid "Sites: %1$s of %2$s"
+msgstr "Сайты: %1$s из %2$s"
+
+#: includes/class-csdwp-license.php:232
+msgid "Check now"
+msgstr "Проверить сейчас"
+
+#: includes/class-csdwp-license.php:233
+msgid "Deactivate on this site"
+msgstr "Деактивировать на этом сайте"
+
+#: includes/class-csdwp-license.php:237
+msgid "Activate"
+msgstr "Активировать"
+
+#: includes/class-csdwp-license.php:239
+msgid "Leave the field empty to activate the key you used before."
+msgstr ""
+"Оставьте поле пустым, чтобы активировать ключ, который вы использовали "
+"ранее."
+
+#. translators: %s: link to the customer account.
+#: includes/class-csdwp-license.php:249
+#, php-format
+msgid "Find your key and downloads in %s."
+msgstr "Ваш ключ и загрузки находятся в %s."
+
+#: includes/class-csdwp-license.php:250
+msgid "your Bigloop account"
+msgstr "вашем аккаунте Bigloop"
+
+#: includes/class-csdwp-license.php:278
+msgid "License activated. Pro updates are on."
+msgstr "Лицензия активирована. Обновления Pro включены."
+
+#: includes/class-csdwp-license.php:281
+msgid "License deactivated on this site."
+msgstr "Лицензия деактивирована на этом сайте."
+
+#: includes/class-csdwp-license.php:285
+msgid "License checked."
+msgstr "Лицензия проверена."
+
+#: includes/lib/class-license-client.php:119
+msgid "Enter your license key."
+msgstr "Введите лицензионный ключ."
+
+#: includes/lib/class-license-client.php:373
+msgid "Renew your license to install this update."
+msgstr "Продлите лицензию, чтобы установить это обновление."
+
+#: includes/lib/class-license-client.php:434
+msgid "No changelog was provided for this version."
+msgstr "Для этой версии нет списка изменений."
+
+#: includes/lib/class-license-client.php:462
+msgid "Your license does not include this update. Renew it in your account."
+msgstr ""
+"Ваша лицензия не включает это обновление. Продлите её в своём аккаунте."
