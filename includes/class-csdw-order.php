@@ -131,7 +131,7 @@ class CSDW_Order {
 			'<a href="%s"%s>%s</a>',
 			esc_url( $url ),
 			$current ? ' class="current" aria-current="page"' : '',
-			esc_html__( 'Donations', 'coffee-snack-donations' )
+			esc_html__( 'Donations', 'bigloop-coffee-snack-donations-for-woocommerce' )
 		);
 		return $views;
 	}
@@ -212,7 +212,7 @@ class CSDW_Order {
 	 */
 	public static function meta_label( $display_key, $meta ) {
 		if ( 'csdw_donor_message' === $meta->key ) {
-			return __( 'Donor message', 'coffee-snack-donations' );
+			return __( 'Donor message', 'bigloop-coffee-snack-donations-for-woocommerce' );
 		}
 		return $display_key;
 	}
@@ -239,11 +239,11 @@ class CSDW_Order {
 		foreach ( $columns as $key => $label ) {
 			$new[ $key ] = $label;
 			if ( 'order_number' === $key ) {
-				$new['csdw_donation'] = __( 'Donation', 'coffee-snack-donations' );
+				$new['csdw_donation'] = __( 'Donation', 'bigloop-coffee-snack-donations-for-woocommerce' );
 			}
 		}
 		if ( ! isset( $new['csdw_donation'] ) ) {
-			$new['csdw_donation'] = __( 'Donation', 'coffee-snack-donations' );
+			$new['csdw_donation'] = __( 'Donation', 'bigloop-coffee-snack-donations-for-woocommerce' );
 		}
 		return $new;
 	}
@@ -259,7 +259,7 @@ class CSDW_Order {
 			return;
 		}
 		if ( csdw_is_donation_order( $order ) ) {
-			echo '<span class="dashicons dashicons-coffee" aria-hidden="true"></span><span class="screen-reader-text">' . esc_html__( 'Donation', 'coffee-snack-donations' ) . '</span>';
+			echo '<span class="dashicons dashicons-coffee" aria-hidden="true"></span><span class="screen-reader-text">' . esc_html__( 'Donation', 'bigloop-coffee-snack-donations-for-woocommerce' ) . '</span>';
 		}
 	}
 
@@ -272,10 +272,10 @@ class CSDW_Order {
 		if ( ! csdw_is_donation_order( $order ) ) {
 			return;
 		}
-		echo '<p class="form-field form-field-wide"><strong>' . esc_html__( 'Donation order', 'coffee-snack-donations' ) . '</strong></p>';
+		echo '<p class="form-field form-field-wide"><strong>' . esc_html__( 'Donation order', 'bigloop-coffee-snack-donations-for-woocommerce' ) . '</strong></p>';
 		$message = $order->get_meta( '_csdw_donor_message' );
 		if ( $message ) {
-			echo '<p class="form-field form-field-wide"><strong>' . esc_html__( 'Donor message:', 'coffee-snack-donations' ) . '</strong><br>' . wp_kses_post( nl2br( esc_html( $message ) ) ) . '</p>';
+			echo '<p class="form-field form-field-wide"><strong>' . esc_html__( 'Donor message:', 'bigloop-coffee-snack-donations-for-woocommerce' ) . '</strong><br>' . wp_kses_post( nl2br( esc_html( $message ) ) ) . '</p>';
 		}
 	}
 }

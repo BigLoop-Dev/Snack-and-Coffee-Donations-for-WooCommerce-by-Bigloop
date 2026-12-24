@@ -9,6 +9,14 @@
 
 defined( 'WP_UNINSTALL_PLUGIN' ) || exit;
 
+// Keep the shared settings and donation products if another copy of the plugin is still active
+// (for example the old "coffee-snack-donations" folder next to the WordPress.org version).
+foreach ( (array) get_option( 'active_plugins', array() ) as $csdw_active_plugin ) {
+	if ( WP_UNINSTALL_PLUGIN !== $csdw_active_plugin && preg_match( '#/(bigloop-coffee-snack-donations-for-woocommerce|coffee-snack-donations)\.php$#', $csdw_active_plugin ) ) {
+		return;
+	}
+}
+
 $csdw_product_ids   = array( (int) get_option( 'csdw_product_id', 0 ) );
 $csdw_subscriptions = get_option( 'csdw_subscription_product_ids', array() );
 if ( is_array( $csdw_subscriptions ) ) {

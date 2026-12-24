@@ -37,8 +37,8 @@ jobs:
       - name: Build zip
         run: |
           mkdir -p build
-          git archive --format=zip --prefix=coffee-snack-donations/ -o build/coffee-snack-donations.zip HEAD
+          git archive --format=zip --prefix=bigloop-coffee-snack-donations-for-woocommerce/ -o build/bigloop-coffee-snack-donations-for-woocommerce.zip HEAD
       - uses: actions/upload-artifact@v4
         with:
-          name: coffee-snack-donations
-          path: build/coffee-snack-donations.zip
+          name: bigloop-coffee-snack-donations-for-woocommerce
+          path: build/bigloop-coffee-snack-donations-for-woocommerce.zip

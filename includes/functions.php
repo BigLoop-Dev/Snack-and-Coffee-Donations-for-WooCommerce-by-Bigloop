@@ -17,17 +17,17 @@ function csdw_default_options() {
 		'csdw_preset_amounts'     => '3, 5, 10, 25',
 		'csdw_default_amount'     => '5',
 		'csdw_allow_custom'       => 'yes',
-		'csdw_custom_label'       => __( 'Custom amount', 'coffee-snack-donations' ),
+		'csdw_custom_label'       => __( 'Custom amount', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 		'csdw_min_amount'         => '1',
 		'csdw_max_amount'         => '',
 		'csdw_enable_message'     => 'yes',
 		'csdw_message_max_length' => '500',
-		'csdw_button_label'       => __( 'Donate', 'coffee-snack-donations' ),
+		'csdw_button_label'       => __( 'Donate', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 		'csdw_after_add'          => 'checkout',
-		'csdw_donation_title'     => __( 'Donation', 'coffee-snack-donations' ),
-		'csdw_form_title'         => __( 'Support my work', 'coffee-snack-donations' ),
-		'csdw_form_description'   => __( 'If you enjoy my work, a small donation keeps it going. Thank you!', 'coffee-snack-donations' ),
-		'csdw_message_label'      => __( 'Leave a message (optional)', 'coffee-snack-donations' ),
+		'csdw_donation_title'     => __( 'Donation', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+		'csdw_form_title'         => __( 'Support my work', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+		'csdw_form_description'   => __( 'If you enjoy my work, a small donation keeps it going. Thank you!', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+		'csdw_message_label'      => __( 'Leave a message (optional)', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 		'csdw_icon'               => 'coffee',
 		'csdw_accent_color'       => '#6f4e37',
 		'csdw_accent_text_color'  => '#ffffff',
@@ -38,12 +38,12 @@ function csdw_default_options() {
 		'csdw_button_size'        => 'medium',
 		'csdw_recurring_enabled'  => 'yes',
 		'csdw_recurring_periods'  => array( 'month' ),
-		'csdw_onetime_label'      => __( 'One-time', 'coffee-snack-donations' ),
-		'csdw_monthly_label'      => __( 'Monthly', 'coffee-snack-donations' ),
-		'csdw_yearly_label'       => __( 'Yearly', 'coffee-snack-donations' ),
-		'csdw_thankyou_message'   => __( 'Thank you so much for your support! Your donation really makes a difference.', 'coffee-snack-donations' ),
+		'csdw_onetime_label'      => __( 'One-time', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+		'csdw_monthly_label'      => __( 'Monthly', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+		'csdw_yearly_label'       => __( 'Yearly', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+		'csdw_thankyou_message'   => __( 'Thank you so much for your support! Your donation really makes a difference.', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 		'csdw_myaccount_enabled'  => 'yes',
-		'csdw_myaccount_label'    => __( 'Donations', 'coffee-snack-donations' ),
+		'csdw_myaccount_label'    => __( 'Donations', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 		'csdw_hide_from_orders'   => 'yes',
 		'csdw_confetti'           => 'yes',
 	);
@@ -144,23 +144,23 @@ function csdw_validate_amount( $amount, $presets = null ) {
 	$max = csdw_get_option( 'csdw_max_amount' );
 
 	if ( $amount <= 0 ) {
-		return new WP_Error( 'csdw_invalid', __( 'Please choose or enter a donation amount.', 'coffee-snack-donations' ) );
+		return new WP_Error( 'csdw_invalid', __( 'Please choose or enter a donation amount.', 'bigloop-coffee-snack-donations-for-woocommerce' ) );
 	}
 
 	if ( $min > 0 && $amount < $min ) {
 		/* translators: %s: minimum amount with currency. */
-		return new WP_Error( 'csdw_too_low', sprintf( __( 'The minimum donation is %s.', 'coffee-snack-donations' ), wp_strip_all_tags( wc_price( $min ) ) ) );
+		return new WP_Error( 'csdw_too_low', sprintf( __( 'The minimum donation is %s.', 'bigloop-coffee-snack-donations-for-woocommerce' ), wp_strip_all_tags( wc_price( $min ) ) ) );
 	}
 
 	if ( '' !== $max && (float) $max > 0 && $amount > (float) $max ) {
 		/* translators: %s: maximum amount with currency. */
-		return new WP_Error( 'csdw_too_high', sprintf( __( 'The maximum donation is %s.', 'coffee-snack-donations' ), wp_strip_all_tags( wc_price( (float) $max ) ) ) );
+		return new WP_Error( 'csdw_too_high', sprintf( __( 'The maximum donation is %s.', 'bigloop-coffee-snack-donations-for-woocommerce' ), wp_strip_all_tags( wc_price( (float) $max ) ) ) );
 	}
 
 	$presets   = is_array( $presets ) ? $presets : csdw_get_preset_amounts();
 	$is_preset = in_array( $amount, $presets, false ); // phpcs:ignore WordPress.PHP.StrictInArray.FoundNonStrictFalse -- float comparison.
 	if ( ! $is_preset && 'yes' !== csdw_get_option( 'csdw_allow_custom' ) ) {
-		return new WP_Error( 'csdw_custom_disabled', __( 'Please choose one of the listed amounts.', 'coffee-snack-donations' ) );
+		return new WP_Error( 'csdw_custom_disabled', __( 'Please choose one of the listed amounts.', 'bigloop-coffee-snack-donations-for-woocommerce' ) );
 	}
 
 	return true;
@@ -260,9 +260,9 @@ function csdw_get_recurring_periods() {
 function csdw_period_suffix( $period ) {
 	switch ( $period ) {
 		case 'month':
-			return __( 'per month', 'coffee-snack-donations' );
+			return __( 'per month', 'bigloop-coffee-snack-donations-for-woocommerce' );
 		case 'year':
-			return __( 'per year', 'coffee-snack-donations' );
+			return __( 'per year', 'bigloop-coffee-snack-donations-for-woocommerce' );
 		default:
 			return '';
 	}
@@ -333,7 +333,7 @@ function csdw_get_template( $name, $args = array() ) {
  */
 function csdw_icon_svg( $key ) {
 	$svgs = array(
-		'coffee' => '<path d="M12 22h22v10a10 10 0 0 1-10 10h-2a10 10 0 0 1-10-10Z" fill="#f4f0ec" stroke="#3b2418" stroke-width="2.5" stroke-linejoin="round"/><path d="M34 25h3a5 5 0 0 1 0 10h-3" fill="none" stroke="#3b2418" stroke-width="2.5"/><ellipse cx="23" cy="23" rx="10" ry="2.2" fill="#6f4e37"/><path d="M18 8c-2 2.5 2 4 0 6.5M24 6c-2 2.5 2 4 0 6.5M30 8c-2 2.5 2 4 0 6.5" fill="none" stroke="#c9b8a8" stroke-width="2.2" stroke-linecap="round"/><ellipse cx="24" cy="44" rx="14" ry="1.8" fill="#000" opacity="0.08"/>',
+		'coffee' => '<path d="M12 22h22v10a10 10 0 0 1-10 10h-2a10 10 0 0 1-10-10Z" fill="#f4f0ec" stroke="#3b2418" stroke-width="2.5" stroke-linejoin="round"/><path d="M34 25h3a5 5 0 0 1 0 10h-3" fill="none" stroke="#3b2418" stroke-width="2.5"/><ellipse cx="23" cy="22" rx="11" ry="2.6" fill="#6f4e37" stroke="#3b2418" stroke-width="2.5"/><path d="M18 8c-2 2.5 2 4 0 6.5M24 6c-2 2.5 2 4 0 6.5M30 8c-2 2.5 2 4 0 6.5" fill="none" stroke="#c9b8a8" stroke-width="2.2" stroke-linecap="round"/><ellipse cx="24" cy="44" rx="14" ry="1.8" fill="#000" opacity="0.08"/>',
 		'snack'  => '<circle cx="24" cy="24" r="17" fill="#e0a96d" stroke="#8a5a2b" stroke-width="2.5"/><circle cx="17" cy="18" r="2.6" fill="#5b3a1e"/><circle cx="28" cy="15" r="2.2" fill="#5b3a1e"/><circle cx="31" cy="27" r="2.6" fill="#5b3a1e"/><circle cx="20" cy="30" r="2.2" fill="#5b3a1e"/><circle cx="24" cy="22" r="1.6" fill="#5b3a1e"/>',
 		'heart'  => '<path d="M24 41S7 31 7 18.5A9.5 9.5 0 0 1 24 13a9.5 9.5 0 0 1 17 5.5C41 31 24 41 24 41Z" fill="#e63946" stroke="#a3141a" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 17a4 4 0 0 1 4-3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>',
 	);

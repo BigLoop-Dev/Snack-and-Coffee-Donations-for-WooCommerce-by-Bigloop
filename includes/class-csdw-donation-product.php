@@ -99,8 +99,8 @@ class CSDW_Donation_Product {
 		}
 
 		$labels = array(
-			'month' => __( 'Monthly donation', 'coffee-snack-donations' ),
-			'year'  => __( 'Yearly donation', 'coffee-snack-donations' ),
+			'month' => __( 'Monthly donation', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+			'year'  => __( 'Yearly donation', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 		);
 
 		$product = new WC_Product_Subscription();
@@ -178,7 +178,7 @@ class CSDW_Donation_Product {
 	 */
 	public static function block_direct_add( $passed, $product_id ) {
 		if ( csdw_is_donation_product( $product_id ) ) {
-			wc_add_notice( __( 'Please use the donation form to choose an amount.', 'coffee-snack-donations' ), 'error' );
+			wc_add_notice( __( 'Please use the donation form to choose an amount.', 'bigloop-coffee-snack-donations-for-woocommerce' ), 'error' );
 			return false;
 		}
 		return $passed;
@@ -210,9 +210,9 @@ class CSDW_Donation_Product {
 		$url = admin_url( 'admin.php?page=wc-settings&tab=csdw_donations' );
 		printf(
 			'<div class="notice notice-info"><p>%s <a href="%s">%s</a></p></div>',
-			esc_html__( 'This hidden product is used by Coffee & Snack Donations to process every donation. Its price is set by the donor, so please don\'t delete it.', 'coffee-snack-donations' ),
+			esc_html__( 'This hidden product is used by Coffee & Snack Donations to process every donation. Its price is set by the donor, so please don\'t delete it.', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 			esc_url( $url ),
-			esc_html__( 'Donation settings', 'coffee-snack-donations' )
+			esc_html__( 'Donation settings', 'bigloop-coffee-snack-donations-for-woocommerce' )
 		);
 	}
 }

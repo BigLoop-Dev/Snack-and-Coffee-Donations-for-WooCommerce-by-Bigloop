@@ -86,25 +86,25 @@ class CSDW_Form {
 	private static function default_choices() {
 		return array(
 			'icon'         => array(
-				'coffee' => __( 'Coffee', 'coffee-snack-donations' ),
-				'snack'  => __( 'Snack', 'coffee-snack-donations' ),
-				'heart'  => __( 'Heart', 'coffee-snack-donations' ),
-				'none'   => __( 'No icon', 'coffee-snack-donations' ),
+				'coffee' => __( 'Coffee', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+				'snack'  => __( 'Snack', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+				'heart'  => __( 'Heart', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+				'none'   => __( 'No icon', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 			),
 			'button_style' => array(
-				'filled'  => __( 'Filled', 'coffee-snack-donations' ),
-				'outline' => __( 'Outline', 'coffee-snack-donations' ),
-				'soft'    => __( 'Soft', 'coffee-snack-donations' ),
+				'filled'  => __( 'Filled', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+				'outline' => __( 'Outline', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+				'soft'    => __( 'Soft', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 			),
 			'button_shape' => array(
-				'rounded' => __( 'Rounded', 'coffee-snack-donations' ),
-				'pill'    => __( 'Pill', 'coffee-snack-donations' ),
-				'square'  => __( 'Square', 'coffee-snack-donations' ),
+				'rounded' => __( 'Rounded', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+				'pill'    => __( 'Pill', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+				'square'  => __( 'Square', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 			),
 			'button_size'  => array(
-				'small'  => __( 'Small', 'coffee-snack-donations' ),
-				'medium' => __( 'Medium', 'coffee-snack-donations' ),
-				'large'  => __( 'Large', 'coffee-snack-donations' ),
+				'small'  => __( 'Small', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+				'medium' => __( 'Medium', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+				'large'  => __( 'Large', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 			),
 		);
 	}

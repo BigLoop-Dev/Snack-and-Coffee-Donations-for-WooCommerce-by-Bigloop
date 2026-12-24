@@ -18,8 +18,8 @@ class CSDW_Email_Donation_Receipt extends WC_Email {
 	public function __construct() {
 		$this->id             = 'csdw_donation_receipt';
 		$this->customer_email = true;
-		$this->title          = __( 'Donation receipt', 'coffee-snack-donations' );
-		$this->description    = __( 'Sent to donors when their donation is paid, including each recurring payment. Replaces the regular processing and completed order emails for donation orders.', 'coffee-snack-donations' );
+		$this->title          = __( 'Donation receipt', 'bigloop-coffee-snack-donations-for-woocommerce' );
+		$this->description    = __( 'Sent to donors when their donation is paid, including each recurring payment. Replaces the regular processing and completed order emails for donation orders.', 'bigloop-coffee-snack-donations-for-woocommerce' );
 		$this->template_html  = 'emails/donation-receipt.php';
 		$this->template_plain = 'emails/plain/donation-receipt.php';
 		$this->template_base  = CSDW_PATH . 'templates/';
@@ -45,7 +45,7 @@ class CSDW_Email_Donation_Receipt extends WC_Email {
 	 * @return string
 	 */
 	public function get_default_subject() {
-		return __( 'Thank you for your donation, {first_name}!', 'coffee-snack-donations' );
+		return __( 'Thank you for your donation, {first_name}!', 'bigloop-coffee-snack-donations-for-woocommerce' );
 	}
 
 	/**
@@ -54,7 +54,7 @@ class CSDW_Email_Donation_Receipt extends WC_Email {
 	 * @return string
 	 */
 	public function get_default_heading() {
-		return __( 'Thank you for your support', 'coffee-snack-donations' );
+		return __( 'Thank you for your support', 'bigloop-coffee-snack-donations-for-woocommerce' );
 	}
 
 	/**

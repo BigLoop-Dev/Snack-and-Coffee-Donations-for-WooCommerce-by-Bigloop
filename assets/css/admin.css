@@ -304,7 +304,7 @@
 .csdw-admin select,
 .csdw-admin textarea {
 	width: 100%;
-	max-width: 440px;
+	max-width: min(440px, 100%);
 	min-height: 38px;
 	padding: 6px 12px;
 	border: 1px solid #d9d4ce;

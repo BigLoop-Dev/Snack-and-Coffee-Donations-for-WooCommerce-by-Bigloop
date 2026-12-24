@@ -36,7 +36,6 @@ final class CSDW_Plugin {
 	 */
 	private function __construct() {
 		// Bundled translations (Spanish, Armenian, Japanese, Russian). Language packs from WordPress.org take priority.
-		add_action( 'init', array( $this, 'load_textdomain' ), 0 );
 
 		if ( ! class_exists( 'WooCommerce' ) ) {
 			add_action( 'admin_notices', array( $this, 'missing_woocommerce_notice' ) );
@@ -47,13 +46,6 @@ final class CSDW_Plugin {
 		add_action( 'init', array( $this, 'load' ), 0 );
 	}
 
-	/**
-	 * Load the bundled translations when WordPress has no language pack for the site language.
-	 * Language packs from WordPress.org load automatically and take priority.
-	 */
-	public function load_textdomain() {
-		csdw_load_bundled_translations( 'coffee-snack-donations', CSDW_PATH . 'languages' );
-	}
 
 	/**
 	 * Load and start the plugin's components.
@@ -107,12 +99,12 @@ final class CSDW_Plugin {
 	 */
 	public function action_links( $links ) {
 		$url = admin_url( 'admin.php?page=wc-settings&tab=csdw_donations' );
-		array_unshift( $links, '<a href="' . esc_url( $url ) . '">' . esc_html__( 'Settings', 'coffee-snack-donations' ) . '</a>' );
+		array_unshift( $links, '<a href="' . esc_url( $url ) . '">' . esc_html__( 'Settings', 'bigloop-coffee-snack-donations-for-woocommerce' ) . '</a>' );
 		return $links;
 	}
 
 	/**
-	 * Add "Get Pro" and "Buy me a coffee" links under the plugin description.
+	 * Add "Get Pro" and "Support us" links under the plugin description.
 	 *
 	 * @param string[] $links Links.
 	 * @param string   $file  Plugin file.
@@ -123,9 +115,9 @@ final class CSDW_Plugin {
 			return $links;
 		}
 		if ( ! csdw_is_pro() ) {
-			$links[] = '<a href="' . esc_url( CSDW_PRO_URL ) . '" target="_blank" rel="noopener noreferrer"><strong>' . esc_html__( 'Get Pro', 'coffee-snack-donations' ) . '</strong></a>';
+			$links[] = '<a href="' . esc_url( CSDW_PRO_URL ) . '" target="_blank" rel="noopener noreferrer"><strong>' . esc_html__( 'Get Pro', 'bigloop-coffee-snack-donations-for-woocommerce' ) . '</strong></a>';
 		}
-		$links[] = '<a href="' . esc_url( CSDW_SUPPORT_URL ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Buy me a coffee', 'coffee-snack-donations' ) . '</a>';
+		$links[] = '<a href="' . esc_url( CSDW_SUPPORT_URL ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Support us', 'bigloop-coffee-snack-donations-for-woocommerce' ) . '</a>';
 		return $links;
 	}
 
@@ -133,6 +125,6 @@ final class CSDW_Plugin {
 	 * Notice shown when WooCommerce is not active.
 	 */
 	public function missing_woocommerce_notice() {
-		echo '<div class="notice notice-error"><p>' . esc_html__( 'Coffee & Snack Donations for WooCommerce needs WooCommerce to be installed and active.', 'coffee-snack-donations' ) . '</p></div>';
+		echo '<div class="notice notice-error"><p>' . esc_html__( 'Coffee & Snack Donations for WooCommerce needs WooCommerce to be installed and active.', 'bigloop-coffee-snack-donations-for-woocommerce' ) . '</p></div>';
 	}
 }

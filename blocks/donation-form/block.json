@@ -8,7 +8,7 @@
 	"icon": "coffee",
 	"description": "Let visitors buy you a coffee or a snack with preset or custom amounts.",
 	"keywords": [ "donation", "donate", "coffee", "tip", "support" ],
-	"textdomain": "coffee-snack-donations",
+	"textdomain": "bigloop-coffee-snack-donations-for-woocommerce",
 	"supports": {
 		"html": false,
 		"align": [ "wide", "full", "left", "center", "right" ],

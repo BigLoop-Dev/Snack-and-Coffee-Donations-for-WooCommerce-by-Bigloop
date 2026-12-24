@@ -28,9 +28,9 @@ $csdw_suffix = csdw_period_suffix( $period );
 		<?php
 		if ( '' !== $name ) {
 			/* translators: %s: donor first name. */
-			echo esc_html( sprintf( __( 'Thank you, %s!', 'coffee-snack-donations' ), $name ) );
+			echo esc_html( sprintf( __( 'Thank you, %s!', 'bigloop-coffee-snack-donations-for-woocommerce' ), $name ) );
 		} else {
-			esc_html_e( 'Thank you!', 'coffee-snack-donations' );
+			esc_html_e( 'Thank you!', 'bigloop-coffee-snack-donations-for-woocommerce' );
 		}
 		?>
 	</h2>

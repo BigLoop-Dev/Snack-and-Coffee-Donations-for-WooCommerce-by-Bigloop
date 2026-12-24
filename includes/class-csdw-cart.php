@@ -40,7 +40,7 @@ class CSDW_Cart {
 		}
 
 		if ( ! wp_verify_nonce( sanitize_key( wp_unslash( $_POST['csdw_donate_nonce'] ) ), 'csdw_donate' ) ) {
-			self::$error = __( 'Your session expired. Please try again.', 'coffee-snack-donations' );
+			self::$error = __( 'Your session expired. Please try again.', 'bigloop-coffee-snack-donations-for-woocommerce' );
 			return;
 		}
 
@@ -116,16 +116,16 @@ class CSDW_Cart {
 			$product_id = CSDW_Donation_Product::ensure_product();
 		} else {
 			if ( ! isset( csdw_get_recurring_periods()[ $period ] ) ) {
-				return new WP_Error( 'csdw_invalid_period', __( 'Recurring donations are not available right now.', 'coffee-snack-donations' ) );
+				return new WP_Error( 'csdw_invalid_period', __( 'Recurring donations are not available right now.', 'bigloop-coffee-snack-donations-for-woocommerce' ) );
 			}
 			$product_id = CSDW_Donation_Product::ensure_subscription_product( $period );
 			if ( ! $product_id ) {
-				return new WP_Error( 'csdw_invalid_period', __( 'Recurring donations are not available right now.', 'coffee-snack-donations' ) );
+				return new WP_Error( 'csdw_invalid_period', __( 'Recurring donations are not available right now.', 'bigloop-coffee-snack-donations-for-woocommerce' ) );
 			}
 		}
 
 		if ( ! WC()->cart ) {
-			return new WP_Error( 'csdw_no_cart', __( 'The cart is not available right now.', 'coffee-snack-donations' ) );
+			return new WP_Error( 'csdw_no_cart', __( 'The cart is not available right now.', 'bigloop-coffee-snack-donations-for-woocommerce' ) );
 		}
 
 		self::remove_existing_donations();
@@ -150,7 +150,7 @@ class CSDW_Cart {
 		$key = WC()->cart->add_to_cart( $product_id, 1, 0, array(), $item_data );
 
 		if ( ! $key ) {
-			return new WP_Error( 'csdw_add_failed', __( 'Sorry, we could not add your donation. Please try again.', 'coffee-snack-donations' ) );
+			return new WP_Error( 'csdw_add_failed', __( 'Sorry, we could not add your donation. Please try again.', 'bigloop-coffee-snack-donations-for-woocommerce' ) );
 		}
 
 		return $key;
@@ -206,7 +206,7 @@ class CSDW_Cart {
 	public static function display_item_data( $data, $item ) {
 		if ( ! empty( $item['csdw_donation']['message'] ) ) {
 			$data[] = array(
-				'key'   => __( 'Your message', 'coffee-snack-donations' ),
+				'key'   => __( 'Your message', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 				'value' => wp_kses_post( wpautop( $item['csdw_donation']['message'] ) ),
 			);
 		}

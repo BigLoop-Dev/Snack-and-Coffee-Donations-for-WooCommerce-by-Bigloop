@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       Coffee & Snack Donations for WooCommerce
+ * Plugin Name:       Bigloop Coffee & Snack Donations for WooCommerce
  * Plugin URI:        https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop
  * Description:       Let supporters buy you a coffee or a snack through WooCommerce: preset and custom amounts, one-time or recurring, with a dedicated Donations area in My Account.
  * Version:           0.1.0
@@ -10,8 +10,7 @@
  * Author:            Bigloop
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       coffee-snack-donations
- * Domain Path:       /languages
+ * Text Domain:       bigloop-coffee-snack-donations-for-woocommerce
  * WC requires at least: 8.0
  * WC tested up to:   11.4
  *

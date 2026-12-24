@@ -274,42 +274,6 @@
 		}, true );
 	}
 
-	/**
-	 * Free version: list the Pro icons in the Icon select, locked, with a crown.
-	 */
-	function addLockedIcons() {
-		var select = document.getElementById( 'csdw_icon' );
-		if ( ! select || config.isPro || ! config.proIcons ) {
-			return;
-		}
-		var group = document.createElement( 'optgroup' );
-		group.label = config.proLabel || 'Pro';
-		config.proIcons.forEach( function ( label ) {
-			var option = document.createElement( 'option' );
-			option.disabled = true;
-			option.textContent = label + ' (' + ( config.proLabel || 'Pro' ) + ')';
-			group.appendChild( option );
-		} );
-		select.appendChild( group );
-
-		var row = select.closest( 'tr' );
-		var th = row ? row.querySelector( 'th' ) : null;
-		if ( th && config.proUrl ) {
-			var hint = document.createElement( 'p' );
-			hint.className = 'description';
-			hint.innerHTML = '';
-			var link = document.createElement( 'a' );
-			link.href = config.proUrl;
-			link.target = '_blank';
-			link.rel = 'noopener noreferrer';
-			link.className = 'csdw-pro-badge';
-			link.innerHTML = ( ICONS.crown || '' ) + ( config.proLabel || 'Pro' );
-			hint.appendChild( link );
-			hint.appendChild( document.createTextNode( ' ' + ( config.proIcons.slice( 1, 7 ).join( ', ' ) ) ) );
-			select.parentNode.appendChild( hint );
-		}
-	}
-
 	function init() {
 		var root = document.querySelector( '.csdw-admin' );
 		if ( ! root ) {
@@ -343,7 +307,6 @@
 			initPreview( form );
 		}
 
-		addLockedIcons();
 
 		document.body.classList.add( 'csdw-ready' );
 	}

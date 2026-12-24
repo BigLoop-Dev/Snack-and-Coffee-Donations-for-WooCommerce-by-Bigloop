@@ -28,11 +28,11 @@ echo "=================================================\n\n";
 
 if ( $order->get_billing_first_name() ) {
 	/* translators: %s: donor first name. */
-	echo esc_html( sprintf( __( 'Hi %s,', 'coffee-snack-donations' ), $order->get_billing_first_name() ) ) . "\n\n";
+	echo esc_html( sprintf( __( 'Hi %s,', 'bigloop-coffee-snack-donations-for-woocommerce' ), $order->get_billing_first_name() ) ) . "\n\n";
 }
 
 /* translators: %s: donation amount. */
-echo esc_html( sprintf( __( 'We received your donation of %s', 'coffee-snack-donations' ), $csdw_amount ) );
+echo esc_html( sprintf( __( 'We received your donation of %s', 'bigloop-coffee-snack-donations-for-woocommerce' ), $csdw_amount ) );
 echo '' !== $csdw_suffix ? ' ' . esc_html( $csdw_suffix ) : '';
 echo ".\n\n";
 
@@ -41,26 +41,26 @@ if ( '' !== $thankyou ) {
 }
 
 if ( '' !== $message ) {
-	echo esc_html__( 'Your message:', 'coffee-snack-donations' ) . "\n";
+	echo esc_html__( 'Your message:', 'bigloop-coffee-snack-donations-for-woocommerce' ) . "\n";
 	echo '"' . esc_html( $message ) . "\"\n\n";
 }
 
 echo "----------\n";
 /* translators: %s: order number. */
-echo esc_html( sprintf( __( 'Receipt number: #%s', 'coffee-snack-donations' ), $order->get_order_number() ) ) . "\n";
+echo esc_html( sprintf( __( 'Receipt number: #%s', 'bigloop-coffee-snack-donations-for-woocommerce' ), $order->get_order_number() ) ) . "\n";
 /* translators: %s: date. */
-echo esc_html( sprintf( __( 'Date: %s', 'coffee-snack-donations' ), wc_format_datetime( $csdw_date ) ) ) . "\n";
+echo esc_html( sprintf( __( 'Date: %s', 'bigloop-coffee-snack-donations-for-woocommerce' ), wc_format_datetime( $csdw_date ) ) ) . "\n";
 if ( $order->get_payment_method_title() ) {
 	/* translators: %s: payment method. */
-	echo esc_html( sprintf( __( 'Payment method: %s', 'coffee-snack-donations' ), $order->get_payment_method_title() ) ) . "\n";
+	echo esc_html( sprintf( __( 'Payment method: %s', 'bigloop-coffee-snack-donations-for-woocommerce' ), $order->get_payment_method_title() ) ) . "\n";
 }
 /* translators: %s: total. */
-echo esc_html( sprintf( __( 'Total: %s', 'coffee-snack-donations' ), $csdw_amount ) ) . "\n";
+echo esc_html( sprintf( __( 'Total: %s', 'bigloop-coffee-snack-donations-for-woocommerce' ), $csdw_amount ) ) . "\n";
 echo "----------\n\n";
 
 if ( $order->get_customer_id() ) {
 	/* translators: %s: URL. */
-	echo esc_html( sprintf( __( 'See all your donations: %s', 'coffee-snack-donations' ), $account_url ) ) . "\n\n";
+	echo esc_html( sprintf( __( 'See all your donations: %s', 'bigloop-coffee-snack-donations-for-woocommerce' ), $account_url ) ) . "\n\n";
 }
 
 if ( $additional_content ) {

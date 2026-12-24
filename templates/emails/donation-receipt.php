@@ -30,11 +30,11 @@ $csdw_name   = $order->get_billing_first_name();
 $csdw_date   = $order->get_date_paid() ? $order->get_date_paid() : $order->get_date_created();
 
 if ( $is_renewal ) {
-	$csdw_type = __( 'Recurring donation (renewal)', 'coffee-snack-donations' );
+	$csdw_type = __( 'Recurring donation (renewal)', 'bigloop-coffee-snack-donations-for-woocommerce' );
 } elseif ( '' !== $csdw_suffix ) {
-	$csdw_type = __( 'Recurring donation', 'coffee-snack-donations' );
+	$csdw_type = __( 'Recurring donation', 'bigloop-coffee-snack-donations-for-woocommerce' );
 } else {
-	$csdw_type = __( 'One-time donation', 'coffee-snack-donations' );
+	$csdw_type = __( 'One-time donation', 'bigloop-coffee-snack-donations-for-woocommerce' );
 }
 
 do_action( 'woocommerce_email_header', $email_heading, $email ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WooCommerce core hook.
@@ -50,13 +50,13 @@ do_action( 'woocommerce_email_header', $email_heading, $email ); // phpcs:ignore
 				<?php
 				if ( '' !== $csdw_name ) {
 					/* translators: %s: donor first name. */
-					echo esc_html( sprintf( __( 'Hi %s,', 'coffee-snack-donations' ), $csdw_name ) );
+					echo esc_html( sprintf( __( 'Hi %s,', 'bigloop-coffee-snack-donations-for-woocommerce' ), $csdw_name ) );
 				} else {
-					esc_html_e( 'Hi there,', 'coffee-snack-donations' );
+					esc_html_e( 'Hi there,', 'bigloop-coffee-snack-donations-for-woocommerce' );
 				}
 				?>
 			</p>
-			<p style="margin:0;font-size:15px;"><?php esc_html_e( 'We received your donation of', 'coffee-snack-donations' ); ?></p>
+			<p style="margin:0;font-size:15px;"><?php esc_html_e( 'We received your donation of', 'bigloop-coffee-snack-donations-for-woocommerce' ); ?></p>
 			<p style="margin:8px 0 0;font-size:40px;font-weight:700;line-height:1.1;color:<?php echo esc_attr( $csdw_accent ); ?>;">
 				<?php echo wp_kses_post( wc_price( $order->get_total(), array( 'currency' => $order->get_currency() ) ) ); ?>
 			</p>
@@ -80,7 +80,7 @@ do_action( 'woocommerce_email_header', $email_heading, $email ); // phpcs:ignore
 				<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
 					<tr>
 						<td style="border-left:4px solid <?php echo esc_attr( $csdw_accent ); ?>;background:#f8f5f2;padding:14px 18px;border-radius:4px;">
-							<p style="margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:0.05em;color:#777;"><?php esc_html_e( 'Your message', 'coffee-snack-donations' ); ?></p>
+							<p style="margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:0.05em;color:#777;"><?php esc_html_e( 'Your message', 'bigloop-coffee-snack-donations-for-woocommerce' ); ?></p>
 							<div style="font-style:italic;font-size:15px;line-height:1.5;"><?php echo wp_kses_post( wpautop( esc_html( $message ) ) ); ?></div>
 						</td>
 					</tr>
@@ -93,25 +93,25 @@ do_action( 'woocommerce_email_header', $email_heading, $email ); // phpcs:ignore
 		<td style="padding:0 0 24px;">
 			<table role="presentation" width="100%" cellpadding="10" cellspacing="0" border="0" style="border-collapse:collapse;border:1px solid #e5e5e5;border-radius:6px;font-size:14px;">
 				<tr>
-					<th align="left" style="border-bottom:1px solid #e5e5e5;color:#777;font-weight:normal;"><?php esc_html_e( 'Receipt number', 'coffee-snack-donations' ); ?></th>
+					<th align="left" style="border-bottom:1px solid #e5e5e5;color:#777;font-weight:normal;"><?php esc_html_e( 'Receipt number', 'bigloop-coffee-snack-donations-for-woocommerce' ); ?></th>
 					<td align="right" style="border-bottom:1px solid #e5e5e5;">#<?php echo esc_html( $order->get_order_number() ); ?></td>
 				</tr>
 				<tr>
-					<th align="left" style="border-bottom:1px solid #e5e5e5;color:#777;font-weight:normal;"><?php esc_html_e( 'Date', 'coffee-snack-donations' ); ?></th>
+					<th align="left" style="border-bottom:1px solid #e5e5e5;color:#777;font-weight:normal;"><?php esc_html_e( 'Date', 'bigloop-coffee-snack-donations-for-woocommerce' ); ?></th>
 					<td align="right" style="border-bottom:1px solid #e5e5e5;"><?php echo esc_html( wc_format_datetime( $csdw_date ) ); ?></td>
 				</tr>
 				<tr>
-					<th align="left" style="border-bottom:1px solid #e5e5e5;color:#777;font-weight:normal;"><?php esc_html_e( 'Type', 'coffee-snack-donations' ); ?></th>
+					<th align="left" style="border-bottom:1px solid #e5e5e5;color:#777;font-weight:normal;"><?php esc_html_e( 'Type', 'bigloop-coffee-snack-donations-for-woocommerce' ); ?></th>
 					<td align="right" style="border-bottom:1px solid #e5e5e5;"><?php echo esc_html( $csdw_type ); ?></td>
 				</tr>
 				<?php if ( $order->get_payment_method_title() ) : ?>
 					<tr>
-						<th align="left" style="border-bottom:1px solid #e5e5e5;color:#777;font-weight:normal;"><?php esc_html_e( 'Payment method', 'coffee-snack-donations' ); ?></th>
+						<th align="left" style="border-bottom:1px solid #e5e5e5;color:#777;font-weight:normal;"><?php esc_html_e( 'Payment method', 'bigloop-coffee-snack-donations-for-woocommerce' ); ?></th>
 						<td align="right" style="border-bottom:1px solid #e5e5e5;"><?php echo esc_html( $order->get_payment_method_title() ); ?></td>
 					</tr>
 				<?php endif; ?>
 				<tr>
-					<th align="left" style="font-weight:700;"><?php esc_html_e( 'Total', 'coffee-snack-donations' ); ?></th>
+					<th align="left" style="font-weight:700;"><?php esc_html_e( 'Total', 'bigloop-coffee-snack-donations-for-woocommerce' ); ?></th>
 					<td align="right" style="font-weight:700;"><?php echo wp_kses_post( $order->get_formatted_order_total() ); ?></td>
 				</tr>
 			</table>
@@ -122,7 +122,7 @@ do_action( 'woocommerce_email_header', $email_heading, $email ); // phpcs:ignore
 		<tr>
 			<td align="center" style="padding:0 0 24px;">
 				<a href="<?php echo esc_url( $account_url ); ?>" style="display:inline-block;padding:12px 28px;border-radius:999px;background:<?php echo esc_attr( $csdw_accent ); ?>;color:#ffffff;font-weight:700;text-decoration:none;">
-					<?php echo esc_html( '' !== $csdw_suffix || $is_renewal ? __( 'Manage your donations', 'coffee-snack-donations' ) : __( 'View your donations', 'coffee-snack-donations' ) ); ?>
+					<?php echo esc_html( '' !== $csdw_suffix || $is_renewal ? __( 'Manage your donations', 'bigloop-coffee-snack-donations-for-woocommerce' ) : __( 'View your donations', 'bigloop-coffee-snack-donations-for-woocommerce' ) ); ?>
 				</a>
 			</td>
 		</tr>

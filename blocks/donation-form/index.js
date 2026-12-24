@@ -15,7 +15,7 @@
 	var defaults = ( window.csdwBlockDefaults || {} );
 
 	function choice( list ) {
-		var options = [ { label: __( 'Use global setting', 'coffee-snack-donations' ), value: '' } ];
+		var options = [ { label: __( 'Use global setting', 'bigloop-coffee-snack-donations-for-woocommerce' ), value: '' } ];
 		Object.keys( list || {} ).forEach( function ( key ) {
 			options.push( { label: list[ key ], value: key } );
 		} );
@@ -23,9 +23,9 @@
 	}
 
 	var yesNo = [
-		{ label: __( 'Use global setting', 'coffee-snack-donations' ), value: '' },
-		{ label: __( 'Show', 'coffee-snack-donations' ), value: 'yes' },
-		{ label: __( 'Hide', 'coffee-snack-donations' ), value: 'no' },
+		{ label: __( 'Use global setting', 'bigloop-coffee-snack-donations-for-woocommerce' ), value: '' },
+		{ label: __( 'Show', 'bigloop-coffee-snack-donations-for-woocommerce' ), value: 'yes' },
+		{ label: __( 'Hide', 'bigloop-coffee-snack-donations-for-woocommerce' ), value: 'no' },
 	];
 
 	function text( props, key, label, help, multiline ) {
@@ -58,10 +58,10 @@
 
 	function colors( props ) {
 		var settings = [
-			[ 'accentColor', __( 'Accent', 'coffee-snack-donations' ) ],
-			[ 'accentTextColor', __( 'Button text', 'coffee-snack-donations' ) ],
-			[ 'textColor', __( 'Text', 'coffee-snack-donations' ) ],
-			[ 'backgroundColor', __( 'Background', 'coffee-snack-donations' ) ],
+			[ 'accentColor', __( 'Accent', 'bigloop-coffee-snack-donations-for-woocommerce' ) ],
+			[ 'accentTextColor', __( 'Button text', 'bigloop-coffee-snack-donations-for-woocommerce' ) ],
+			[ 'textColor', __( 'Text', 'bigloop-coffee-snack-donations-for-woocommerce' ) ],
+			[ 'backgroundColor', __( 'Background', 'bigloop-coffee-snack-donations-for-woocommerce' ) ],
 		].map( function ( pair ) {
 			return {
 				label: pair[ 1 ],
@@ -75,7 +75,7 @@
 		} );
 
 		return el( be.PanelColorSettings, {
-			title: __( 'Colors', 'coffee-snack-donations' ),
+			title: __( 'Colors', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 			initialOpen: false,
 			colorSettings: settings,
 		} );
@@ -94,25 +94,25 @@
 					null,
 					el(
 						c.PanelBody,
-						{ title: __( 'Content', 'coffee-snack-donations' ), initialOpen: true },
-						el( 'p', { className: 'components-base-control__help' }, __( 'Leave a field empty to use the default from WooCommerce › Settings › Donations.', 'coffee-snack-donations' ) ),
-						text( props, 'title', __( 'Title', 'coffee-snack-donations' ) ),
-						text( props, 'description', __( 'Description', 'coffee-snack-donations' ), '', true ),
-						select( props, 'icon', __( 'Icon', 'coffee-snack-donations' ), choice( choices.icon ) ),
-						text( props, 'amounts', __( 'Preset amounts', 'coffee-snack-donations' ), __( 'Comma separated, e.g. 3, 5, 10', 'coffee-snack-donations' ) ),
-						text( props, 'defaultAmount', __( 'Selected by default', 'coffee-snack-donations' ) ),
-						text( props, 'customLabel', __( 'Custom amount button text', 'coffee-snack-donations' ) ),
-						text( props, 'buttonLabel', __( 'Donate button text', 'coffee-snack-donations' ) ),
-						select( props, 'showMessage', __( 'Message field', 'coffee-snack-donations' ), yesNo ),
-						text( props, 'messageLabel', __( 'Message field label', 'coffee-snack-donations' ) ),
-						select( props, 'showRecurring', __( 'Monthly / yearly options', 'coffee-snack-donations' ), yesNo )
+						{ title: __( 'Content', 'bigloop-coffee-snack-donations-for-woocommerce' ), initialOpen: true },
+						el( 'p', { className: 'components-base-control__help' }, __( 'Leave a field empty to use the default from WooCommerce › Settings › Donations.', 'bigloop-coffee-snack-donations-for-woocommerce' ) ),
+						text( props, 'title', __( 'Title', 'bigloop-coffee-snack-donations-for-woocommerce' ) ),
+						text( props, 'description', __( 'Description', 'bigloop-coffee-snack-donations-for-woocommerce' ), '', true ),
+						select( props, 'icon', __( 'Icon', 'bigloop-coffee-snack-donations-for-woocommerce' ), choice( choices.icon ) ),
+						text( props, 'amounts', __( 'Preset amounts', 'bigloop-coffee-snack-donations-for-woocommerce' ), __( 'Comma separated, e.g. 3, 5, 10', 'bigloop-coffee-snack-donations-for-woocommerce' ) ),
+						text( props, 'defaultAmount', __( 'Selected by default', 'bigloop-coffee-snack-donations-for-woocommerce' ) ),
+						text( props, 'customLabel', __( 'Custom amount button text', 'bigloop-coffee-snack-donations-for-woocommerce' ) ),
+						text( props, 'buttonLabel', __( 'Donate button text', 'bigloop-coffee-snack-donations-for-woocommerce' ) ),
+						select( props, 'showMessage', __( 'Message field', 'bigloop-coffee-snack-donations-for-woocommerce' ), yesNo ),
+						text( props, 'messageLabel', __( 'Message field label', 'bigloop-coffee-snack-donations-for-woocommerce' ) ),
+						select( props, 'showRecurring', __( 'Monthly / yearly options', 'bigloop-coffee-snack-donations-for-woocommerce' ), yesNo )
 					),
 					el(
 						c.PanelBody,
-						{ title: __( 'Buttons', 'coffee-snack-donations' ), initialOpen: false },
-						select( props, 'buttonStyle', __( 'Style', 'coffee-snack-donations' ), choice( choices.button_style ) ),
-						select( props, 'buttonShape', __( 'Shape', 'coffee-snack-donations' ), choice( choices.button_shape ) ),
-						select( props, 'buttonSize', __( 'Size', 'coffee-snack-donations' ), choice( choices.button_size ) )
+						{ title: __( 'Buttons', 'bigloop-coffee-snack-donations-for-woocommerce' ), initialOpen: false },
+						select( props, 'buttonStyle', __( 'Style', 'bigloop-coffee-snack-donations-for-woocommerce' ), choice( choices.button_style ) ),
+						select( props, 'buttonShape', __( 'Shape', 'bigloop-coffee-snack-donations-for-woocommerce' ), choice( choices.button_shape ) ),
+						select( props, 'buttonSize', __( 'Size', 'bigloop-coffee-snack-donations-for-woocommerce' ), choice( choices.button_size ) )
 					),
 					colors( props )
 				),

@@ -61,7 +61,7 @@ $csdw_config   = array(
 
 	<?php if ( ! empty( $periods ) ) : ?>
 		<fieldset class="csdw-form__periods">
-			<legend class="screen-reader-text"><?php esc_html_e( 'How often', 'coffee-snack-donations' ); ?></legend>
+			<legend class="screen-reader-text"><?php esc_html_e( 'How often', 'bigloop-coffee-snack-donations-for-woocommerce' ); ?></legend>
 			<label class="csdw-period">
 				<input type="radio" name="csdw_period" value="once" checked />
 				<span><?php echo esc_html( $onetime_label ); ?></span>
@@ -76,7 +76,7 @@ $csdw_config   = array(
 	<?php endif; ?>
 
 	<fieldset class="csdw-form__amounts">
-		<legend class="screen-reader-text"><?php esc_html_e( 'Donation amount', 'coffee-snack-donations' ); ?></legend>
+		<legend class="screen-reader-text"><?php esc_html_e( 'Donation amount', 'bigloop-coffee-snack-donations-for-woocommerce' ); ?></legend>
 
 		<?php foreach ( $amounts as $csdw_amount ) : ?>
 			<label class="csdw-amount">

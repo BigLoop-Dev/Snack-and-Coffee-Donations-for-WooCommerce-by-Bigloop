@@ -84,7 +84,7 @@ class CSDW_Emails {
 	public static function admin_subject( $subject, $order = null ) {
 		if ( $order instanceof WC_Order && csdw_is_donation_order( $order ) ) {
 			/* translators: 1: site title, 2: formatted amount, 3: donor name. */
-			return wp_strip_all_tags( sprintf( __( '[%1$s] New donation of %2$s from %3$s', 'coffee-snack-donations' ), wp_specialchars_decode( get_bloginfo( 'name' ), ENT_QUOTES ), html_entity_decode( wp_strip_all_tags( wc_price( $order->get_total(), array( 'currency' => $order->get_currency() ) ) ), ENT_QUOTES, 'UTF-8' ), $order->get_formatted_billing_full_name() ) );
+			return wp_strip_all_tags( sprintf( __( '[%1$s] New donation of %2$s from %3$s', 'bigloop-coffee-snack-donations-for-woocommerce' ), wp_specialchars_decode( get_bloginfo( 'name' ), ENT_QUOTES ), html_entity_decode( wp_strip_all_tags( wc_price( $order->get_total(), array( 'currency' => $order->get_currency() ) ) ), ENT_QUOTES, 'UTF-8' ), $order->get_formatted_billing_full_name() ) );
 		}
 		return $subject;
 	}

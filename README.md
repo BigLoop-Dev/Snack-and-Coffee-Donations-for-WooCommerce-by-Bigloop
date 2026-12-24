@@ -1,4 +1,4 @@
-# Coffee & Snack Donations for WooCommerce
+# Bigloop Coffee & Snack Donations for WooCommerce
 
 Let supporters buy you a coffee or a snack through WooCommerce. By Bigloop.
 
@@ -37,6 +37,8 @@ composer lint:fix    # auto-fix what can be fixed
 ```
 
 Every push runs the checks in GitHub Actions and builds an installable zip, available under the workflow run's **Artifacts**.
+
+WordPress.org slug and text domain: `bigloop-coffee-snack-donations-for-woocommerce`. The `translations/` folder keeps the Spanish, Armenian, Japanese and Russian .po files for importing into translate.wordpress.org; it is not shipped in the zip.
 
 Templates can be overridden by copying files from `templates/` to `yourtheme/coffee-snack-donations/`.
 

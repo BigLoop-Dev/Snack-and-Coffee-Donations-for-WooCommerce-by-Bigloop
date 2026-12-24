@@ -12,7 +12,7 @@
 	<config name="testVersion" value="7.4-"/>
 	<config name="minimum_wp_version" value="6.4"/>
 	<rule ref="WordPress.WP.I18n">
-		<properties><property name="text_domain" type="array"><element value="coffee-snack-donations"/></property></properties>
+		<properties><property name="text_domain" type="array"><element value="bigloop-coffee-snack-donations-for-woocommerce"/></property></properties>
 	</rule>
 	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
 		<properties><property name="prefixes" type="array"><element value="csdw"/></property></properties>

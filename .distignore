@@ -11,3 +11,5 @@ vendor
 node_modules
 README.md
 pro
+.wordpress-org
+translations

@@ -30,7 +30,7 @@ class CSDW_Elementor_Widget extends Widget_Base {
 	 * @return string
 	 */
 	public function get_title() {
-		return __( 'Donation form', 'coffee-snack-donations' );
+		return __( 'Donation form', 'bigloop-coffee-snack-donations-for-woocommerce' );
 	}
 
 	/**
@@ -85,7 +85,7 @@ class CSDW_Elementor_Widget extends Widget_Base {
 	 * @return array<string,string>
 	 */
 	private function with_global( $items ) {
-		return array_merge( array( '' => __( 'Use global setting', 'coffee-snack-donations' ) ), $items );
+		return array_merge( array( '' => __( 'Use global setting', 'bigloop-coffee-snack-donations-for-woocommerce' ) ), $items );
 	}
 
 	/**
@@ -93,29 +93,29 @@ class CSDW_Elementor_Widget extends Widget_Base {
 	 */
 	protected function register_controls() {
 		$choices = CSDW_Form::choices();
-		$global  = __( 'Leave empty to use the default from WooCommerce › Settings › Donations.', 'coffee-snack-donations' );
+		$global  = __( 'Leave empty to use the default from WooCommerce › Settings › Donations.', 'bigloop-coffee-snack-donations-for-woocommerce' );
 		$yes_no  = array(
-			''    => __( 'Use global setting', 'coffee-snack-donations' ),
-			'yes' => __( 'Show', 'coffee-snack-donations' ),
-			'no'  => __( 'Hide', 'coffee-snack-donations' ),
+			''    => __( 'Use global setting', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+			'yes' => __( 'Show', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+			'no'  => __( 'Hide', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 		);
 
 		$this->start_controls_section(
 			'section_content',
 			array(
-				'label' => __( 'Content', 'coffee-snack-donations' ),
+				'label' => __( 'Content', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 				'tab'   => Controls_Manager::TAB_CONTENT,
 			)
 		);
 
 		$texts = array(
-			'title'          => array( __( 'Title', 'coffee-snack-donations' ), Controls_Manager::TEXT ),
-			'description'    => array( __( 'Description', 'coffee-snack-donations' ), Controls_Manager::TEXTAREA ),
-			'amounts'        => array( __( 'Preset amounts', 'coffee-snack-donations' ), Controls_Manager::TEXT ),
-			'default_amount' => array( __( 'Selected by default', 'coffee-snack-donations' ), Controls_Manager::TEXT ),
-			'custom_label'   => array( __( 'Custom amount button text', 'coffee-snack-donations' ), Controls_Manager::TEXT ),
-			'button_label'   => array( __( 'Donate button text', 'coffee-snack-donations' ), Controls_Manager::TEXT ),
-			'message_label'  => array( __( 'Message field label', 'coffee-snack-donations' ), Controls_Manager::TEXT ),
+			'title'          => array( __( 'Title', 'bigloop-coffee-snack-donations-for-woocommerce' ), Controls_Manager::TEXT ),
+			'description'    => array( __( 'Description', 'bigloop-coffee-snack-donations-for-woocommerce' ), Controls_Manager::TEXTAREA ),
+			'amounts'        => array( __( 'Preset amounts', 'bigloop-coffee-snack-donations-for-woocommerce' ), Controls_Manager::TEXT ),
+			'default_amount' => array( __( 'Selected by default', 'bigloop-coffee-snack-donations-for-woocommerce' ), Controls_Manager::TEXT ),
+			'custom_label'   => array( __( 'Custom amount button text', 'bigloop-coffee-snack-donations-for-woocommerce' ), Controls_Manager::TEXT ),
+			'button_label'   => array( __( 'Donate button text', 'bigloop-coffee-snack-donations-for-woocommerce' ), Controls_Manager::TEXT ),
+			'message_label'  => array( __( 'Message field label', 'bigloop-coffee-snack-donations-for-woocommerce' ), Controls_Manager::TEXT ),
 		);
 
 		foreach ( $texts as $key => $config ) {
@@ -135,7 +135,7 @@ class CSDW_Elementor_Widget extends Widget_Base {
 		$this->add_control(
 			'icon',
 			array(
-				'label'   => __( 'Icon', 'coffee-snack-donations' ),
+				'label'   => __( 'Icon', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 				'type'    => Controls_Manager::SELECT,
 				'options' => $this->with_global( $choices['icon'] ),
 				'default' => '',
@@ -145,7 +145,7 @@ class CSDW_Elementor_Widget extends Widget_Base {
 		$this->add_control(
 			'show_message',
 			array(
-				'label'   => __( 'Message field', 'coffee-snack-donations' ),
+				'label'   => __( 'Message field', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 				'type'    => Controls_Manager::SELECT,
 				'options' => $yes_no,
 				'default' => '',
@@ -155,7 +155,7 @@ class CSDW_Elementor_Widget extends Widget_Base {
 		$this->add_control(
 			'show_recurring',
 			array(
-				'label'   => __( 'Monthly / yearly options', 'coffee-snack-donations' ),
+				'label'   => __( 'Monthly / yearly options', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 				'type'    => Controls_Manager::SELECT,
 				'options' => $yes_no,
 				'default' => '',
@@ -167,15 +167,15 @@ class CSDW_Elementor_Widget extends Widget_Base {
 		$this->start_controls_section(
 			'section_style',
 			array(
-				'label' => __( 'Form', 'coffee-snack-donations' ),
+				'label' => __( 'Form', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 				'tab'   => Controls_Manager::TAB_STYLE,
 			)
 		);
 
 		$selects = array(
-			'button_style' => __( 'Button style', 'coffee-snack-donations' ),
-			'button_shape' => __( 'Button shape', 'coffee-snack-donations' ),
-			'button_size'  => __( 'Button size', 'coffee-snack-donations' ),
+			'button_style' => __( 'Button style', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+			'button_shape' => __( 'Button shape', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+			'button_size'  => __( 'Button size', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 		);
 		foreach ( $selects as $key => $label ) {
 			$this->add_control(
@@ -190,10 +190,10 @@ class CSDW_Elementor_Widget extends Widget_Base {
 		}
 
 		$colors = array(
-			'accent_color'      => __( 'Accent color', 'coffee-snack-donations' ),
-			'accent_text_color' => __( 'Button text color', 'coffee-snack-donations' ),
-			'text_color'        => __( 'Text color', 'coffee-snack-donations' ),
-			'background_color'  => __( 'Background color', 'coffee-snack-donations' ),
+			'accent_color'      => __( 'Accent color', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+			'accent_text_color' => __( 'Button text color', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+			'text_color'        => __( 'Text color', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+			'background_color'  => __( 'Background color', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 		);
 		foreach ( $colors as $key => $label ) {
 			$this->add_control(

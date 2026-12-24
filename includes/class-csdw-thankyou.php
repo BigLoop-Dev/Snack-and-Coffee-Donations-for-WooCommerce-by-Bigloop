@@ -51,7 +51,7 @@ class CSDW_Thankyou {
 	 */
 	public static function received_text( $text, $order = null ) {
 		if ( $order && csdw_is_donation_order( $order ) ) {
-			return __( 'Here is a summary of your donation.', 'coffee-snack-donations' );
+			return __( 'Here is a summary of your donation.', 'bigloop-coffee-snack-donations-for-woocommerce' );
 		}
 		return $text;
 	}
@@ -65,7 +65,7 @@ class CSDW_Thankyou {
 	 */
 	public static function received_title( $title, $order = null ) {
 		if ( $order instanceof WC_Order && csdw_is_donation_order( $order ) && ! $order->has_status( array( 'failed', 'cancelled', 'refunded' ) ) ) {
-			return __( 'Donation received', 'coffee-snack-donations' );
+			return __( 'Donation received', 'bigloop-coffee-snack-donations-for-woocommerce' );
 		}
 		return $title;
 	}
@@ -149,7 +149,7 @@ class CSDW_Thankyou {
 		if ( ! $order || ! csdw_is_donation_order( $order ) ) {
 			return $block_content;
 		}
-		return str_replace( '>Order details<', '>' . esc_html__( 'Donation details', 'coffee-snack-donations' ) . '<', $block_content );
+		return str_replace( '>Order details<', '>' . esc_html__( 'Donation details', 'bigloop-coffee-snack-donations-for-woocommerce' ) . '<', $block_content );
 	}
 
 	/**
@@ -161,7 +161,7 @@ class CSDW_Thankyou {
 	public static function page_title( $title ) {
 		$order = wc_get_order( absint( get_query_var( 'order-received' ) ) );
 		if ( $order && csdw_is_donation_order( $order ) && self::can_view( $order ) ) {
-			return __( 'Donation received', 'coffee-snack-donations' );
+			return __( 'Donation received', 'bigloop-coffee-snack-donations-for-woocommerce' );
 		}
 		return $title;
 	}
@@ -291,7 +291,7 @@ class CSDW_Thankyou {
 			return;
 		}
 		wp_enqueue_style( 'csdw-form' );
-		echo '<h2>' . esc_html__( 'Your message', 'coffee-snack-donations' ) . '</h2>';
+		echo '<h2>' . esc_html__( 'Your message', 'bigloop-coffee-snack-donations-for-woocommerce' ) . '</h2>';
 		echo '<blockquote class="csdw-quote">' . wp_kses_post( wpautop( esc_html( $message ) ) ) . '</blockquote>';
 	}
 
