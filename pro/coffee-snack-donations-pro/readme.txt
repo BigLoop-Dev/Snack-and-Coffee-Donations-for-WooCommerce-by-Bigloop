@@ -5,7 +5,7 @@ Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 0.2.0
+Stable tag: 0.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,6 +25,10 @@ Requires the free Coffee & Snack Donations for WooCommerce plugin.
 4. Set up your amount ranges in WooCommerce > Settings > Donations > Illustrations.
 
 == Changelog ==
+
+= 0.2.1 =
+* New languages: German, French and Hindi, next to Spanish, Armenian, Japanese and Russian.
+* Pro now also brings the translations of the free plugin, so the form, emails and settings follow your site language.
 
 = 0.2.0 =
 * License key activation and automatic updates from bigloop.dev (WooCommerce > Settings > Donations > License).

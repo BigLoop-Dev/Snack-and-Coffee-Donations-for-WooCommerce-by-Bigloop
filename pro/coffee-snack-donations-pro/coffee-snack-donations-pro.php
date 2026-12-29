@@ -3,7 +3,7 @@
  * Plugin Name:       Coffee & Snack Donations Pro
  * Plugin URI:        https://bigloop.dev/donations-pro
  * Description:       Animated illustrations for Coffee & Snack Donations: steaming coffee, a bagel being bitten, donut, burger, pizza and a red sports car, chosen by donation amount.
- * Version:           0.2.0
+ * Version:           0.2.1
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -20,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'CSDWP_VERSION', '0.2.0' );
+define( 'CSDWP_VERSION', '0.2.1' );
 define( 'CSDWP_FILE', __FILE__ );
 define( 'CSDWP_PATH', plugin_dir_path( __FILE__ ) );
 define( 'CSDWP_URL', plugin_dir_url( __FILE__ ) );
@@ -31,9 +31,25 @@ add_action(
 		// Bundled translations, used only when WordPress.org has no language pack for the site language.
 		if ( function_exists( 'csdw_load_bundled_translations' ) ) {
 			csdw_load_bundled_translations( 'coffee-snack-donations-pro', CSDWP_PATH . 'languages' );
+			// The free plugin has no language files of its own, so Pro brings them for sites that use it.
+			csdw_load_bundled_translations( 'bigloop-coffee-snack-donations-for-woocommerce', CSDWP_PATH . 'languages' );
 		}
 	},
 	0
+);
+
+// Block editor strings of the free plugin, unless a WordPress.org language pack has them.
+add_filter(
+	'load_script_translation_file',
+	static function ( $file, $handle, $domain ) {
+		if ( 'bigloop-coffee-snack-donations-for-woocommerce' !== $domain || ( $file && is_readable( $file ) ) ) {
+			return $file;
+		}
+		$bundled = CSDWP_PATH . 'languages/' . $domain . '-' . determine_locale() . '-' . md5( 'blocks/donation-form/index.js' ) . '.json';
+		return is_readable( $bundled ) ? $bundled : $file;
+	},
+	10,
+	3
 );
 
 // License key and updates. Loaded on its own so updates keep working while the free plugin is off.

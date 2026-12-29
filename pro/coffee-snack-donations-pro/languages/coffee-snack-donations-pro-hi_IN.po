@@ -1,0 +1,290 @@
+# Copyright (C) 2026 Bigloop
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Coffee & Snack Donations Pro 0.2.0\n"
+"Report-Msgid-Bugs-To: https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop/issues\n"
+"POT-Creation-Date: 2026-12-19T01:45:08+00:00\n"
+"PO-Revision-Date: 2026-12-29 12:00+0000\n"
+"Last-Translator: Bigloop\n"
+"Language-Team: Hindi\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: coffee-snack-donations-pro\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: coffee-snack-donations-pro.php
+msgid "Coffee & Snack Donations Pro"
+msgstr "Coffee & Snack Donations Pro"
+
+#. Plugin URI of the plugin
+#: coffee-snack-donations-pro.php
+msgid "https://bigloop.dev/donations-pro"
+msgstr "https://bigloop.dev/donations-pro"
+
+#. Description of the plugin
+#: coffee-snack-donations-pro.php
+msgid "Animated illustrations for Coffee & Snack Donations: steaming coffee, a bagel being bitten, donut, burger, pizza and a red sports car, chosen by donation amount."
+msgstr "Coffee & Snack Donations के लिए एनिमेटेड चित्र: भाप उठती कॉफ़ी, खाया जाता बेगल, डोनट, बर्गर, पिज़्ज़ा और लाल स्पोर्ट्स कार, दान की राशि के अनुसार।"
+
+#. Author of the plugin
+#: coffee-snack-donations-pro.php
+msgid "Bigloop"
+msgstr "Bigloop"
+
+#. Author URI of the plugin
+#: coffee-snack-donations-pro.php
+msgid "https://bigloop.dev/"
+msgstr "https://bigloop.dev/"
+
+#: coffee-snack-donations-pro.php:51
+msgid "Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for WooCommerce plugin to be active."
+msgstr "Coffee & Snack Donations Pro के लिए मुफ़्त Coffee & Snack Donations for WooCommerce प्लगइन का सक्रिय होना ज़रूरी है।"
+
+#: includes/class-csdwp-illustrations.php:26
+msgid "Steaming coffee"
+msgstr "भाप उठती कॉफ़ी"
+
+#: includes/class-csdwp-illustrations.php:30
+msgid "Bagel being bitten"
+msgstr "खाया जाता बेगल"
+
+#: includes/class-csdwp-illustrations.php:34
+msgid "Donut"
+msgstr "डोनट"
+
+#: includes/class-csdwp-illustrations.php:38
+msgid "Burger"
+msgstr "बर्गर"
+
+#: includes/class-csdwp-illustrations.php:42
+msgid "Pizza"
+msgstr "पिज़्ज़ा"
+
+#: includes/class-csdwp-illustrations.php:46
+msgid "Red sports car"
+msgstr "लाल स्पोर्ट्स कार"
+
+#: includes/class-csdwp-license.php:133 includes/class-csdwp-license.php:145
+msgid "License"
+msgstr "लाइसेंस"
+
+#: includes/class-csdwp-license.php:147
+msgid "Activate your license key to get Pro updates and support. Pro features keep working without an active license."
+msgstr "Pro के अपडेट और सहायता पाने के लिए अपनी लाइसेंस कुंजी सक्रिय करें। Pro की सुविधाएँ सक्रिय लाइसेंस के बिना भी चलती रहती हैं।"
+
+#: includes/class-csdwp-license.php:151
+msgid "License key"
+msgstr "लाइसेंस कुंजी"
+
+#: includes/class-csdwp-license.php:170
+msgid "Active"
+msgstr "सक्रिय"
+
+#: includes/class-csdwp-license.php:171
+msgid "Payment problem: renew soon to keep updates"
+msgstr "भुगतान में समस्या: अपडेट जारी रखने के लिए जल्द नवीनीकरण करें"
+
+#: includes/class-csdwp-license.php:172
+msgid "Expired: renew to get updates and support"
+msgstr "समय-सीमा समाप्त: अपडेट और सहायता पाने के लिए नवीनीकरण करें"
+
+#: includes/class-csdwp-license.php:173
+msgid "Suspended"
+msgstr "निलंबित"
+
+#: includes/class-csdwp-license.php:174
+msgid "Revoked"
+msgstr "रद्द"
+
+#: includes/class-csdwp-license.php:175
+msgid "Disabled"
+msgstr "अक्षम"
+
+#: includes/class-csdwp-license.php:176
+msgid "Not activated"
+msgstr "सक्रिय नहीं"
+
+#: includes/class-csdwp-license.php:193
+msgid "This copy of Pro is not connected to a licensing server."
+msgstr "Pro की यह कॉपी किसी लाइसेंस सर्वर से जुड़ी नहीं है।"
+
+#. translators: %s: last four characters of the license key.
+#: includes/class-csdwp-license.php:206
+#, php-format
+msgid "Key ending in %s"
+msgstr "कुंजी के अंतिम अक्षर %s"
+
+#. translators: %s: plan name.
+#: includes/class-csdwp-license.php:214
+#, php-format
+msgid "Plan: %s"
+msgstr "प्लान: %s"
+
+#. translators: %s: date.
+#: includes/class-csdwp-license.php:220
+#, php-format
+msgid "Renews or expires on %s"
+msgstr "नवीनीकरण या समाप्ति की तारीख: %s"
+
+#. translators: 1: sites in use, 2: site limit.
+#: includes/class-csdwp-license.php:226
+#, php-format
+msgid "Sites: %1$s of %2$s"
+msgstr "साइटें: %2$s में से %1$s"
+
+#: includes/class-csdwp-license.php:232
+msgid "Check now"
+msgstr "अभी जाँचें"
+
+#: includes/class-csdwp-license.php:233
+msgid "Deactivate on this site"
+msgstr "इस साइट पर निष्क्रिय करें"
+
+#: includes/class-csdwp-license.php:237
+msgid "Activate"
+msgstr "सक्रिय करें"
+
+#: includes/class-csdwp-license.php:239
+msgid "Leave the field empty to activate the key you used before."
+msgstr "पहले इस्तेमाल की गई कुंजी सक्रिय करने के लिए फ़ील्ड खाली छोड़ें।"
+
+#. translators: %s: link to the customer account.
+#: includes/class-csdwp-license.php:249
+#, php-format
+msgid "Find your key and downloads in %s."
+msgstr "अपनी कुंजी और डाउनलोड यहाँ पाएँ: %s."
+
+#: includes/class-csdwp-license.php:250
+msgid "your Bigloop account"
+msgstr "आपका Bigloop खाता"
+
+#: includes/class-csdwp-license.php:278
+msgid "License activated. Pro updates are on."
+msgstr "लाइसेंस सक्रिय हो गया। Pro के अपडेट चालू हैं।"
+
+#: includes/class-csdwp-license.php:281
+msgid "License deactivated on this site."
+msgstr "इस साइट पर लाइसेंस निष्क्रिय कर दिया गया।"
+
+#: includes/class-csdwp-license.php:285
+msgid "License checked."
+msgstr "लाइसेंस की जाँच हो गई।"
+
+#: includes/class-csdwp-pro.php:77
+msgid "Choose an image or GIF"
+msgstr "इमेज या GIF चुनें"
+
+#: includes/class-csdwp-pro.php:78
+msgid "Use this image"
+msgstr "यह इमेज इस्तेमाल करें"
+
+#: includes/class-csdwp-pro.php:106
+msgid "Changes with the amount"
+msgstr "राशि के साथ बदलता है"
+
+#: includes/class-csdwp-pro.php:219
+msgid "Illustrations"
+msgstr "चित्र"
+
+#: includes/class-csdwp-pro.php:221
+msgid "Set \"Icon\" in Form design to \"Changes with the amount\" to show a different animated illustration for each amount range. Donations above your highest range show the top illustration. Pick \"Your own image\" to upload a GIF, PNG or JPG instead."
+msgstr "हर राशि सीमा के लिए अलग एनिमेटेड चित्र दिखाने के लिए \"फ़ॉर्म का डिज़ाइन\" में \"आइकन\" को \"राशि के साथ बदलता है\" पर सेट करें। आपकी सबसे ऊँची सीमा से ऊपर के दान पर सबसे ऊपर वाला चित्र दिखता है। इसके बजाय GIF, PNG या JPG अपलोड करने के लिए \"आपकी अपनी इमेज\" चुनें।"
+
+#: includes/class-csdwp-pro.php:225
+msgid "Amount ranges"
+msgstr "राशि सीमाएँ"
+
+#: includes/class-csdwp-pro.php:230
+msgid "Above the highest range"
+msgstr "सबसे ऊँची सीमा से ऊपर"
+
+#: includes/class-csdwp-pro.php:238
+msgid "Image above the highest range"
+msgstr "सबसे ऊँची सीमा से ऊपर की इमेज"
+
+#: includes/class-csdwp-pro.php:243
+msgid "Caption above the highest range"
+msgstr "सबसे ऊँची सीमा से ऊपर का कैप्शन"
+
+#: includes/class-csdwp-pro.php:273
+msgid "Your own image (GIF, PNG, JPG)"
+msgstr "आपकी अपनी इमेज (GIF, PNG, JPG)"
+
+#: includes/class-csdwp-pro.php:289
+msgid "Choose image"
+msgstr "इमेज चुनें"
+
+#: includes/class-csdwp-pro.php:290 includes/class-csdwp-pro.php:367
+msgid "Remove"
+msgstr "हटाएँ"
+
+#: includes/class-csdwp-pro.php:305
+msgid "Used when \"Above the highest range\" is set to \"Your own image\"."
+msgstr "इसका इस्तेमाल तब होता है जब \"सबसे ऊँची सीमा से ऊपर\" को \"आपकी अपनी इमेज\" पर सेट किया गया हो।"
+
+#: includes/class-csdwp-pro.php:329
+msgid "Remove range"
+msgstr "सीमा हटाएँ"
+
+#. translators: %s: currency symbol.
+#: includes/class-csdwp-pro.php:362
+#, php-format
+msgid "Up to (%s)"
+msgstr "इस राशि तक (%s)"
+
+#: includes/class-csdwp-pro.php:365
+msgid "Illustration"
+msgstr "चित्र"
+
+#: includes/class-csdwp-pro.php:366
+msgid "Caption"
+msgstr "कैप्शन"
+
+#: includes/class-csdwp-pro.php:372
+msgid "Add range"
+msgstr "सीमा जोड़ें"
+
+#: includes/class-csdwp-pro.php:373
+msgid "Each range starts just above the previous one. Example: up to 10 = coffee, up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
+msgstr "हर सीमा पिछली सीमा के ठीक ऊपर से शुरू होती है। उदाहरण: 10 तक = कॉफ़ी, 15 तक = बेगल, 25 तक = बर्गर, 50 तक = पिज़्ज़ा।"
+
+#: includes/class-csdwp-tiers.php:26 includes/class-csdwp-tiers.php:59
+msgid "That's a coffee!"
+msgstr "यह तो एक कॉफ़ी है!"
+
+#: includes/class-csdwp-tiers.php:31 includes/class-csdwp-tiers.php:60
+msgid "That's a bagel!"
+msgstr "यह तो एक बेगल है!"
+
+#: includes/class-csdwp-tiers.php:36 includes/class-csdwp-tiers.php:61
+msgid "That's a burger!"
+msgstr "यह तो एक बर्गर है!"
+
+#: includes/class-csdwp-tiers.php:41 includes/class-csdwp-tiers.php:62
+msgid "That's a whole pizza!"
+msgstr "यह तो पूरा पिज़्ज़ा है!"
+
+#: includes/class-csdwp-tiers.php:46 includes/class-csdwp-tiers.php:63
+msgid "Whoa, that's a sports car!"
+msgstr "वाह, यह तो एक स्पोर्ट्स कार है!"
+
+#: includes/lib/class-license-client.php:119
+msgid "Enter your license key."
+msgstr "अपनी लाइसेंस कुंजी लिखें।"
+
+#: includes/lib/class-license-client.php:373
+msgid "Renew your license to install this update."
+msgstr "यह अपडेट इंस्टॉल करने के लिए अपने लाइसेंस का नवीनीकरण करें।"
+
+#: includes/lib/class-license-client.php:434
+msgid "No changelog was provided for this version."
+msgstr "इस संस्करण के लिए बदलावों की सूची नहीं दी गई है।"
+
+#: includes/lib/class-license-client.php:462
+msgid "Your license does not include this update. Renew it in your account."
+msgstr "आपके लाइसेंस में यह अपडेट शामिल नहीं है। अपने खाते में इसका नवीनीकरण करें।"

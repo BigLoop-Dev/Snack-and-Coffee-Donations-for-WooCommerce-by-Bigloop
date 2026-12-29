@@ -1,0 +1,290 @@
+# Copyright (C) 2026 Bigloop
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Coffee & Snack Donations Pro 0.2.0\n"
+"Report-Msgid-Bugs-To: https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop/issues\n"
+"POT-Creation-Date: 2026-12-19T01:45:08+00:00\n"
+"PO-Revision-Date: 2026-12-29 12:00+0000\n"
+"Last-Translator: Bigloop\n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: coffee-snack-donations-pro\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: coffee-snack-donations-pro.php
+msgid "Coffee & Snack Donations Pro"
+msgstr "Coffee & Snack Donations Pro"
+
+#. Plugin URI of the plugin
+#: coffee-snack-donations-pro.php
+msgid "https://bigloop.dev/donations-pro"
+msgstr "https://bigloop.dev/donations-pro"
+
+#. Description of the plugin
+#: coffee-snack-donations-pro.php
+msgid "Animated illustrations for Coffee & Snack Donations: steaming coffee, a bagel being bitten, donut, burger, pizza and a red sports car, chosen by donation amount."
+msgstr "Animierte Illustrationen für Coffee & Snack Donations: dampfender Kaffee, ein angebissener Bagel, Donut, Burger, Pizza und ein roter Sportwagen, passend zum Spendenbetrag."
+
+#. Author of the plugin
+#: coffee-snack-donations-pro.php
+msgid "Bigloop"
+msgstr "Bigloop"
+
+#. Author URI of the plugin
+#: coffee-snack-donations-pro.php
+msgid "https://bigloop.dev/"
+msgstr "https://bigloop.dev/"
+
+#: coffee-snack-donations-pro.php:51
+msgid "Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for WooCommerce plugin to be active."
+msgstr "Coffee & Snack Donations Pro benötigt das aktivierte kostenlose Plugin Coffee & Snack Donations for WooCommerce."
+
+#: includes/class-csdwp-illustrations.php:26
+msgid "Steaming coffee"
+msgstr "Dampfender Kaffee"
+
+#: includes/class-csdwp-illustrations.php:30
+msgid "Bagel being bitten"
+msgstr "Bagel, von dem abgebissen wird"
+
+#: includes/class-csdwp-illustrations.php:34
+msgid "Donut"
+msgstr "Donut"
+
+#: includes/class-csdwp-illustrations.php:38
+msgid "Burger"
+msgstr "Burger"
+
+#: includes/class-csdwp-illustrations.php:42
+msgid "Pizza"
+msgstr "Pizza"
+
+#: includes/class-csdwp-illustrations.php:46
+msgid "Red sports car"
+msgstr "Roter Sportwagen"
+
+#: includes/class-csdwp-license.php:133 includes/class-csdwp-license.php:145
+msgid "License"
+msgstr "Lizenz"
+
+#: includes/class-csdwp-license.php:147
+msgid "Activate your license key to get Pro updates and support. Pro features keep working without an active license."
+msgstr "Aktiviere deinen Lizenzschlüssel, um Pro-Updates und Support zu erhalten. Die Pro-Funktionen laufen auch ohne aktive Lizenz weiter."
+
+#: includes/class-csdwp-license.php:151
+msgid "License key"
+msgstr "Lizenzschlüssel"
+
+#: includes/class-csdwp-license.php:170
+msgid "Active"
+msgstr "Aktiv"
+
+#: includes/class-csdwp-license.php:171
+msgid "Payment problem: renew soon to keep updates"
+msgstr "Zahlungsproblem: Verlängere bald, um weiterhin Updates zu erhalten"
+
+#: includes/class-csdwp-license.php:172
+msgid "Expired: renew to get updates and support"
+msgstr "Abgelaufen: Verlängere, um Updates und Support zu erhalten"
+
+#: includes/class-csdwp-license.php:173
+msgid "Suspended"
+msgstr "Gesperrt"
+
+#: includes/class-csdwp-license.php:174
+msgid "Revoked"
+msgstr "Widerrufen"
+
+#: includes/class-csdwp-license.php:175
+msgid "Disabled"
+msgstr "Deaktiviert"
+
+#: includes/class-csdwp-license.php:176
+msgid "Not activated"
+msgstr "Nicht aktiviert"
+
+#: includes/class-csdwp-license.php:193
+msgid "This copy of Pro is not connected to a licensing server."
+msgstr "Diese Pro-Kopie ist mit keinem Lizenzserver verbunden."
+
+#. translators: %s: last four characters of the license key.
+#: includes/class-csdwp-license.php:206
+#, php-format
+msgid "Key ending in %s"
+msgstr "Schlüssel endet auf %s"
+
+#. translators: %s: plan name.
+#: includes/class-csdwp-license.php:214
+#, php-format
+msgid "Plan: %s"
+msgstr "Tarif: %s"
+
+#. translators: %s: date.
+#: includes/class-csdwp-license.php:220
+#, php-format
+msgid "Renews or expires on %s"
+msgstr "Verlängert sich oder läuft ab am %s"
+
+#. translators: 1: sites in use, 2: site limit.
+#: includes/class-csdwp-license.php:226
+#, php-format
+msgid "Sites: %1$s of %2$s"
+msgstr "Websites: %1$s von %2$s"
+
+#: includes/class-csdwp-license.php:232
+msgid "Check now"
+msgstr "Jetzt prüfen"
+
+#: includes/class-csdwp-license.php:233
+msgid "Deactivate on this site"
+msgstr "Auf dieser Website deaktivieren"
+
+#: includes/class-csdwp-license.php:237
+msgid "Activate"
+msgstr "Aktivieren"
+
+#: includes/class-csdwp-license.php:239
+msgid "Leave the field empty to activate the key you used before."
+msgstr "Lass das Feld leer, um den zuvor verwendeten Schlüssel zu aktivieren."
+
+#. translators: %s: link to the customer account.
+#: includes/class-csdwp-license.php:249
+#, php-format
+msgid "Find your key and downloads in %s."
+msgstr "Deinen Schlüssel und deine Downloads findest du hier: %s."
+
+#: includes/class-csdwp-license.php:250
+msgid "your Bigloop account"
+msgstr "dein Bigloop-Konto"
+
+#: includes/class-csdwp-license.php:278
+msgid "License activated. Pro updates are on."
+msgstr "Lizenz aktiviert. Pro-Updates sind eingeschaltet."
+
+#: includes/class-csdwp-license.php:281
+msgid "License deactivated on this site."
+msgstr "Lizenz auf dieser Website deaktiviert."
+
+#: includes/class-csdwp-license.php:285
+msgid "License checked."
+msgstr "Lizenz geprüft."
+
+#: includes/class-csdwp-pro.php:77
+msgid "Choose an image or GIF"
+msgstr "Bild oder GIF auswählen"
+
+#: includes/class-csdwp-pro.php:78
+msgid "Use this image"
+msgstr "Dieses Bild verwenden"
+
+#: includes/class-csdwp-pro.php:106
+msgid "Changes with the amount"
+msgstr "Ändert sich mit dem Betrag"
+
+#: includes/class-csdwp-pro.php:219
+msgid "Illustrations"
+msgstr "Illustrationen"
+
+#: includes/class-csdwp-pro.php:221
+msgid "Set \"Icon\" in Form design to \"Changes with the amount\" to show a different animated illustration for each amount range. Donations above your highest range show the top illustration. Pick \"Your own image\" to upload a GIF, PNG or JPG instead."
+msgstr "Stelle „Icon“ im Formulardesign auf „Ändert sich mit dem Betrag“, um für jeden Betragsbereich eine andere animierte Illustration zu zeigen. Spenden über deinem höchsten Bereich zeigen die oberste Illustration. Wähle „Eigenes Bild“, um stattdessen ein GIF, PNG oder JPG hochzuladen."
+
+#: includes/class-csdwp-pro.php:225
+msgid "Amount ranges"
+msgstr "Betragsbereiche"
+
+#: includes/class-csdwp-pro.php:230
+msgid "Above the highest range"
+msgstr "Über dem höchsten Bereich"
+
+#: includes/class-csdwp-pro.php:238
+msgid "Image above the highest range"
+msgstr "Bild über dem höchsten Bereich"
+
+#: includes/class-csdwp-pro.php:243
+msgid "Caption above the highest range"
+msgstr "Bildtext über dem höchsten Bereich"
+
+#: includes/class-csdwp-pro.php:273
+msgid "Your own image (GIF, PNG, JPG)"
+msgstr "Eigenes Bild (GIF, PNG, JPG)"
+
+#: includes/class-csdwp-pro.php:289
+msgid "Choose image"
+msgstr "Bild auswählen"
+
+#: includes/class-csdwp-pro.php:290 includes/class-csdwp-pro.php:367
+msgid "Remove"
+msgstr "Entfernen"
+
+#: includes/class-csdwp-pro.php:305
+msgid "Used when \"Above the highest range\" is set to \"Your own image\"."
+msgstr "Wird verwendet, wenn „Über dem höchsten Bereich“ auf „Eigenes Bild“ gesetzt ist."
+
+#: includes/class-csdwp-pro.php:329
+msgid "Remove range"
+msgstr "Bereich entfernen"
+
+#. translators: %s: currency symbol.
+#: includes/class-csdwp-pro.php:362
+#, php-format
+msgid "Up to (%s)"
+msgstr "Bis zu (%s)"
+
+#: includes/class-csdwp-pro.php:365
+msgid "Illustration"
+msgstr "Illustration"
+
+#: includes/class-csdwp-pro.php:366
+msgid "Caption"
+msgstr "Bildtext"
+
+#: includes/class-csdwp-pro.php:372
+msgid "Add range"
+msgstr "Bereich hinzufügen"
+
+#: includes/class-csdwp-pro.php:373
+msgid "Each range starts just above the previous one. Example: up to 10 = coffee, up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
+msgstr "Jeder Bereich beginnt direkt über dem vorherigen. Beispiel: bis 10 = Kaffee, bis 15 = Bagel, bis 25 = Burger, bis 50 = Pizza."
+
+#: includes/class-csdwp-tiers.php:26 includes/class-csdwp-tiers.php:59
+msgid "That's a coffee!"
+msgstr "Das ist ein Kaffee!"
+
+#: includes/class-csdwp-tiers.php:31 includes/class-csdwp-tiers.php:60
+msgid "That's a bagel!"
+msgstr "Das ist ein Bagel!"
+
+#: includes/class-csdwp-tiers.php:36 includes/class-csdwp-tiers.php:61
+msgid "That's a burger!"
+msgstr "Das ist ein Burger!"
+
+#: includes/class-csdwp-tiers.php:41 includes/class-csdwp-tiers.php:62
+msgid "That's a whole pizza!"
+msgstr "Das ist eine ganze Pizza!"
+
+#: includes/class-csdwp-tiers.php:46 includes/class-csdwp-tiers.php:63
+msgid "Whoa, that's a sports car!"
+msgstr "Wow, das ist ein Sportwagen!"
+
+#: includes/lib/class-license-client.php:119
+msgid "Enter your license key."
+msgstr "Gib deinen Lizenzschlüssel ein."
+
+#: includes/lib/class-license-client.php:373
+msgid "Renew your license to install this update."
+msgstr "Verlängere deine Lizenz, um dieses Update zu installieren."
+
+#: includes/lib/class-license-client.php:434
+msgid "No changelog was provided for this version."
+msgstr "Für diese Version wurde kein Änderungsprotokoll bereitgestellt."
+
+#: includes/lib/class-license-client.php:462
+msgid "Your license does not include this update. Renew it in your account."
+msgstr "Deine Lizenz enthält dieses Update nicht. Verlängere sie in deinem Konto."
