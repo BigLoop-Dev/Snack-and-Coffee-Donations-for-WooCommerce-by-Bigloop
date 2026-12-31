@@ -2,10 +2,10 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Coffee & Snack Donations Pro 0.2.0\n"
+"Project-Id-Version: Coffee & Snack Donations Pro 0.3.0\n"
 "Report-Msgid-Bugs-To: https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop/issues\n"
-"POT-Creation-Date: 2026-12-19T01:45:08+00:00\n"
-"PO-Revision-Date: 2026-12-29 12:00+0000\n"
+"POT-Creation-Date: 2026-12-31T04:37:26+00:00\n"
+"PO-Revision-Date: 2026-12-31 12:00+0000\n"
 "Last-Translator: Bigloop\n"
 "Language-Team: Hindi\n"
 "Language: hi_IN\n"
@@ -17,33 +17,514 @@ msgstr ""
 "X-Generator: WP-CLI 2.12.0\n"
 
 #. Plugin Name of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:3
 msgid "Coffee & Snack Donations Pro"
 msgstr "Coffee & Snack Donations Pro"
 
 #. Plugin URI of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:4
 msgid "https://bigloop.dev/donations-pro"
 msgstr "https://bigloop.dev/donations-pro"
 
 #. Description of the plugin
-#: coffee-snack-donations-pro.php
-msgid "Animated illustrations for Coffee & Snack Donations: steaming coffee, a bagel being bitten, donut, burger, pizza and a red sports car, chosen by donation amount."
-msgstr "Coffee & Snack Donations के लिए एनिमेटेड चित्र: भाप उठती कॉफ़ी, खाया जाता बेगल, डोनट, बर्गर, पिज़्ज़ा और लाल स्पोर्ट्स कार, दान की राशि के अनुसार।"
+#: coffee-snack-donations-pro.php:5
+msgid ""
+"Animated illustrations for Coffee & Snack Donations: steaming coffee, a "
+"bagel being bitten, donut, burger, pizza and a red sports car, chosen by "
+"donation amount. Plus donation analytics and follow-up emails for unfinished"
+" donations."
+msgstr ""
+"Coffee & Snack Donations के लिए एनिमेटेड चित्र: भाप उठती कॉफ़ी, कटा हुआ "
+"बेगल, डोनट, बर्गर, पिज़्ज़ा और लाल स्पोर्ट्स कार, दान की राशि के अनुसार। साथ"
+" में दान के आँकड़े और अधूरे दान के लिए रिमाइंडर ईमेल।"
 
 #. Author of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:10
 msgid "Bigloop"
 msgstr "Bigloop"
 
 #. Author URI of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:11
 msgid "https://bigloop.dev/"
 msgstr "https://bigloop.dev/"
 
-#: coffee-snack-donations-pro.php:51
-msgid "Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for WooCommerce plugin to be active."
-msgstr "Coffee & Snack Donations Pro के लिए मुफ़्त Coffee & Snack Donations for WooCommerce प्लगइन का सक्रिय होना ज़रूरी है।"
+#: coffee-snack-donations-pro.php:74
+msgid ""
+"Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for "
+"WooCommerce plugin to be active."
+msgstr ""
+"Coffee & Snack Donations Pro के लिए मुफ़्त Coffee & Snack Donations for "
+"WooCommerce प्लगइन का सक्रिय होना ज़रूरी है।"
+
+#: includes/class-csdwp-analytics.php:42
+#: includes/class-csdwp-analytics.php:201
+msgid "Donation analytics"
+msgstr "दान के आँकड़े"
+
+#: includes/class-csdwp-analytics.php:53
+msgid "Analytics"
+msgstr "आँकड़े"
+
+#: includes/class-csdwp-analytics.php:74
+msgid "Last 7 days"
+msgstr "पिछले 7 दिन"
+
+#: includes/class-csdwp-analytics.php:75
+msgid "Last 30 days"
+msgstr "पिछले 30 दिन"
+
+#: includes/class-csdwp-analytics.php:76
+msgid "Last 90 days"
+msgstr "पिछले 90 दिन"
+
+#: includes/class-csdwp-analytics.php:77
+msgid "Last 12 months"
+msgstr "पिछले 12 महीने"
+
+#: includes/class-csdwp-analytics.php:202
+msgid "Period"
+msgstr "अवधि"
+
+#: includes/class-csdwp-analytics.php:211
+msgid ""
+"Follow-up emails are off, so people who leave the checkout get no reminder."
+msgstr ""
+"रिमाइंडर ईमेल बंद हैं, इसलिए चेकआउट छोड़ने वालों को कोई रिमाइंडर नहीं मिलता।"
+
+#: includes/class-csdwp-analytics.php:212
+msgid "Turn them on in the Follow-ups settings"
+msgstr "इन्हें रिमाइंडर सेटिंग में चालू करें"
+
+#: includes/class-csdwp-analytics.php:219
+msgid "People who added a donation"
+msgstr "दान जोड़ने वाले लोग"
+
+#. translators: %s: number of donations.
+#: includes/class-csdwp-analytics.php:222
+#, php-format
+msgid "%s donation added to the cart"
+msgid_plural "%s donations added to the cart"
+msgstr[0] "%s दान कार्ट में जोड़ा गया"
+msgstr[1] "%s दान कार्ट में जोड़े गए"
+
+#: includes/class-csdwp-analytics.php:225
+msgid "People who donated"
+msgstr "दान करने वाले लोग"
+
+#. translators: %s: percentage.
+#: includes/class-csdwp-analytics.php:228
+#, php-format
+msgid "%s of those who added one"
+msgstr "जोड़ने वालों में से %s"
+
+#: includes/class-csdwp-analytics.php:231
+#: includes/class-csdwp-analytics.php:253
+#: includes/class-csdwp-analytics.php:355
+#: includes/class-csdwp-analytics.php:412
+msgid "Donated"
+msgstr "दान किया गया"
+
+#: includes/class-csdwp-analytics.php:233
+msgid "First payments only, without renewals"
+msgstr "केवल पहले भुगतान, नवीनीकरण के बिना"
+
+#: includes/class-csdwp-analytics.php:236
+msgid "Won back by follow-ups"
+msgstr "रिमाइंडर से वापस मिला"
+
+#. translators: 1: number of donations won back, 2: number of people reminded.
+#: includes/class-csdwp-analytics.php:239
+#, php-format
+msgid "%1$s of %2$s reminded donations"
+msgstr "रिमाइंडर वाले %2$s में से %1$s दान"
+
+#: includes/class-csdwp-analytics.php:246
+msgid "Where people stop"
+msgstr "लोग कहाँ रुकते हैं"
+
+#: includes/class-csdwp-analytics.php:250
+#: includes/class-csdwp-analytics.php:387
+#: includes/class-csdwp-analytics.php:412
+#: includes/class-csdwp-analytics.php:473
+msgid "Added to cart"
+msgstr "कार्ट में जोड़ा"
+
+#: includes/class-csdwp-analytics.php:251
+#: includes/class-csdwp-analytics.php:473
+msgid "Opened checkout"
+msgstr "चेकआउट खोला"
+
+#: includes/class-csdwp-analytics.php:252
+#: includes/class-csdwp-analytics.php:471
+msgid "Entered email"
+msgstr "ईमेल दर्ज किया"
+
+#: includes/class-csdwp-analytics.php:259
+#: includes/class-csdwp-followups.php:131
+msgid "Follow-up emails"
+msgstr "रिमाइंडर ईमेल"
+
+#: includes/class-csdwp-analytics.php:263
+msgid "Donations reminded"
+msgstr "रिमाइंडर वाले दान"
+
+#: includes/class-csdwp-analytics.php:264
+msgid "Clicked the email"
+msgstr "ईमेल पर क्लिक किया"
+
+#: includes/class-csdwp-analytics.php:265
+msgid "Donated after it"
+msgstr "उसके बाद दान किया"
+
+#. translators: %s: number of emails.
+#: includes/class-csdwp-analytics.php:272
+#: includes/class-csdwp-analytics.php:495
+#, php-format
+msgid "%s email sent"
+msgid_plural "%s emails sent"
+msgstr[0] "%s ईमेल भेजा गया"
+msgstr[1] "%s ईमेल भेजे गए"
+
+#: includes/class-csdwp-analytics.php:279
+msgid "Donations added to the cart"
+msgstr "कार्ट में जोड़े गए दान"
+
+#: includes/class-csdwp-analytics.php:284
+msgid "By amount"
+msgstr "राशि के अनुसार"
+
+#: includes/class-csdwp-analytics.php:289
+msgid "Latest unfinished donations"
+msgstr "हाल के अधूरे दान"
+
+#. translators: %s: date.
+#: includes/class-csdwp-analytics.php:296
+#, php-format
+msgid ""
+"Counting since %s. Everything on this page is about donations first added in"
+" the chosen period."
+msgstr ""
+"गिनती %s से शुरू है। इस पेज की सारी जानकारी चुनी गई अवधि में पहली बार जोड़े "
+"गए दानों की है।"
+
+#: includes/class-csdwp-analytics.php:342
+msgid "No donations were added to a cart in this period yet."
+msgstr "इस अवधि में अभी तक कार्ट में कोई दान नहीं जोड़ा गया।"
+
+#: includes/class-csdwp-analytics.php:356
+msgid "Not finished"
+msgstr "अधूरा"
+
+#: includes/class-csdwp-analytics.php:385
+msgid "Show as a table"
+msgstr "तालिका में दिखाएँ"
+
+#: includes/class-csdwp-analytics.php:387
+msgid "Date"
+msgstr "तारीख"
+
+#: includes/class-csdwp-analytics.php:407
+#: includes/class-csdwp-analytics.php:436
+msgid "Nothing here yet."
+msgstr "अभी यहाँ कुछ नहीं है।"
+
+#: includes/class-csdwp-analytics.php:412
+#: includes/class-csdwp-analytics.php:441
+#: includes/class-csdwp-followups.php:649
+msgid "Amount"
+msgstr "राशि"
+
+#: includes/class-csdwp-analytics.php:412
+msgid "Finished"
+msgstr "पूरे हुए"
+
+#: includes/class-csdwp-analytics.php:441
+#: includes/class-csdwp-followups.php:653
+msgid "Added"
+msgstr "जोड़ा गया"
+
+#: includes/class-csdwp-analytics.php:441
+msgid "How far"
+msgstr "कहाँ तक पहुँचे"
+
+#: includes/class-csdwp-analytics.php:441
+#: includes/class-csdwp-followups.php:645
+msgid "Email"
+msgstr "ईमेल"
+
+#: includes/class-csdwp-analytics.php:441
+msgid "Follow-up"
+msgstr "रिमाइंडर"
+
+#: includes/class-csdwp-analytics.php:465
+msgid "Ordered, waiting for payment"
+msgstr "ऑर्डर हो गया, भुगतान की प्रतीक्षा"
+
+#: includes/class-csdwp-analytics.php:468
+msgid "Removed from cart"
+msgstr "कार्ट से हटाया गया"
+
+#: includes/class-csdwp-analytics.php:484
+msgid "Said no at checkout"
+msgstr "चेकआउट पर मना किया"
+
+#: includes/class-csdwp-analytics.php:485
+msgid "Unsubscribed"
+msgstr "सदस्यता छोड़ी"
+
+#: includes/class-csdwp-analytics.php:486
+msgid "Donated another time"
+msgstr "किसी और समय दान किया"
+
+#: includes/class-csdwp-analytics.php:487
+msgid "Reminded about another donation"
+msgstr "दूसरे दान के लिए रिमाइंडर भेजा गया"
+
+#: includes/class-csdwp-analytics.php:488
+msgid "Could not be sent"
+msgstr "भेजा नहीं जा सका"
+
+#: includes/class-csdwp-analytics.php:499
+msgid "Planned"
+msgstr "निर्धारित"
+
+#: includes/class-csdwp-email-reminder.php:28
+msgid "Donation reminder"
+msgstr "दान का रिमाइंडर"
+
+#: includes/class-csdwp-followups.php:57
+msgid "Your {amount} donation is waiting"
+msgstr "आपका {amount} का दान इंतज़ार कर रहा है"
+
+#: includes/class-csdwp-followups.php:58
+msgid ""
+"You were about to send a donation but didn't finish. If you'd still like to,"
+" it's ready for you and only takes a minute."
+msgstr ""
+"आप दान करने वाले थे, लेकिन वह पूरा नहीं हुआ। अगर आप अब भी चाहें, तो वह तैयार"
+" है और केवल एक मिनट लगेगा।"
+
+#: includes/class-csdwp-followups.php:61
+msgid "Still want to support {site_title}?"
+msgstr "क्या आप अब भी {site_title} का सहयोग करना चाहते हैं?"
+
+#: includes/class-csdwp-followups.php:62
+msgid ""
+"Your donation is still ready if you'd like to finish it. This is the last "
+"reminder we'll send about it."
+msgstr ""
+"अगर आप पूरा करना चाहें, तो आपका दान अब भी तैयार है। इसके बारे में यह हमारा "
+"आख़िरी रिमाइंडर है।"
+
+#: includes/class-csdwp-followups.php:63
+msgid "Finish my donation"
+msgstr "मेरा दान पूरा करें"
+
+#: includes/class-csdwp-followups.php:125
+msgid "Follow-ups"
+msgstr "रिमाइंडर"
+
+#: includes/class-csdwp-followups.php:127
+msgid ""
+"Email a reminder to people who typed their email at checkout but left "
+"without finishing the donation. The button in the email brings their "
+"donation back."
+msgstr ""
+"उन लोगों को रिमाइंडर ईमेल करें जिन्होंने चेकआउट पर अपना ईमेल लिखा, लेकिन दान"
+" पूरा किए बिना चले गए। ईमेल का बटन उनका दान वापस ले आता है।"
+
+#: includes/class-csdwp-followups.php:132
+msgid "Send reminders for unfinished donations"
+msgstr "अधूरे दान के लिए रिमाइंडर भेजें"
+
+#: includes/class-csdwp-followups.php:138
+msgid "At checkout"
+msgstr "चेकआउट पर"
+
+#: includes/class-csdwp-followups.php:139
+msgid ""
+"Some countries require asking first. If you are not sure, use the checkbox."
+msgstr ""
+"कुछ देशों में पहले पूछना ज़रूरी है। अगर आपको पक्का नहीं पता, तो चेकबॉक्स "
+"चुनें।"
+
+#: includes/class-csdwp-followups.php:144
+msgid "Show a note with a \"No thanks\" link"
+msgstr "\"नहीं, धन्यवाद\" लिंक के साथ सूचना दिखाएँ"
+
+#: includes/class-csdwp-followups.php:145
+msgid "Ask with a checkbox, email only those who tick it"
+msgstr "चेकबॉक्स से पूछें, केवल टिक करने वालों को ईमेल करें"
+
+#: includes/class-csdwp-followups.php:149
+msgid "First email after (hours)"
+msgstr "पहला ईमेल इतने समय बाद (घंटे)"
+
+#: includes/class-csdwp-followups.php:150
+msgid "Counted from the donor's last visit to the checkout."
+msgstr "दानकर्ता के चेकआउट पर आख़िरी बार आने से गिना जाता है।"
+
+#: includes/class-csdwp-followups.php:157
+msgid "First email subject"
+msgstr "पहले ईमेल का विषय"
+
+#: includes/class-csdwp-followups.php:158
+msgid "You can use {amount} and {site_title} in subjects and messages."
+msgstr "आप विषय और संदेश में {amount} और {site_title} का उपयोग कर सकते हैं।"
+
+#: includes/class-csdwp-followups.php:164
+msgid "First email message"
+msgstr "पहले ईमेल का संदेश"
+
+#: includes/class-csdwp-followups.php:170
+msgid "Second email"
+msgstr "दूसरा ईमेल"
+
+#: includes/class-csdwp-followups.php:171
+msgid "Send one more reminder if they still haven't donated"
+msgstr "अगर तब भी दान न किया हो, तो एक और रिमाइंडर भेजें"
+
+#: includes/class-csdwp-followups.php:177
+msgid "Second email after (hours)"
+msgstr "दूसरा ईमेल इतने समय बाद (घंटे)"
+
+#: includes/class-csdwp-followups.php:178
+msgid "Counted from the first email."
+msgstr "पहले ईमेल से गिना जाता है।"
+
+#: includes/class-csdwp-followups.php:185
+msgid "Second email subject"
+msgstr "दूसरे ईमेल का विषय"
+
+#: includes/class-csdwp-followups.php:191
+msgid "Second email message"
+msgstr "दूसरे ईमेल का संदेश"
+
+#: includes/class-csdwp-followups.php:197
+msgid "Button text"
+msgstr "बटन का टेक्स्ट"
+
+#: includes/class-csdwp-followups.php:203
+msgid "Delete emails after (days)"
+msgstr "ईमेल इतने समय बाद हटाएँ (दिन)"
+
+#: includes/class-csdwp-followups.php:204
+msgid ""
+"Addresses of people who never finished are deleted after this time. The "
+"statistics stay."
+msgstr ""
+"जिन लोगों ने दान पूरा नहीं किया, उनके पते इस समय के बाद हटा दिए जाते हैं। "
+"आँकड़े बने रहते हैं।"
+
+#: includes/class-csdwp-followups.php:214
+msgid "Try it"
+msgstr "आज़माएँ"
+
+#: includes/class-csdwp-followups.php:236
+msgid "Send me the emails"
+msgstr "मुझे ईमेल भेजें"
+
+#. translators: %s: email address.
+#: includes/class-csdwp-followups.php:241
+#, php-format
+msgid "Sends the saved version to %s. Save your changes first."
+msgstr "सहेजा गया संस्करण %s पर भेजता है। पहले अपने बदलाव सहेजें।"
+
+#: includes/class-csdwp-followups.php:244
+msgid "See donation analytics"
+msgstr "दान के आँकड़े देखें"
+
+#: includes/class-csdwp-followups.php:266
+msgid "The email could not be sent. Check your site's email setup."
+msgstr "ईमेल नहीं भेजा जा सका। अपनी साइट की ईमेल सेटिंग जाँचें।"
+
+#: includes/class-csdwp-followups.php:294
+msgid "Sent. Check your inbox."
+msgstr "भेज दिया गया। अपना इनबॉक्स देखें।"
+
+#: includes/class-csdwp-followups.php:315
+msgid "If you don't finish, we may email you a reminder about this donation."
+msgstr ""
+"अगर आप पूरा नहीं करते, तो हम आपको इस दान के बारे में रिमाइंडर ईमेल भेज सकते "
+"हैं।"
+
+#: includes/class-csdwp-followups.php:316
+msgid "No thanks"
+msgstr "नहीं, धन्यवाद"
+
+#: includes/class-csdwp-followups.php:317
+msgid "OK, no reminders."
+msgstr "ठीक है, कोई रिमाइंडर नहीं।"
+
+#: includes/class-csdwp-followups.php:318
+msgid "Email me a reminder if I don't finish this donation"
+msgstr "अगर मैं यह दान पूरा न करूँ, तो मुझे ईमेल से याद दिलाएँ"
+
+#: includes/class-csdwp-followups.php:531
+#: includes/class-csdwp-followups.php:547
+msgid "This link no longer works"
+msgstr "यह लिंक अब काम नहीं करता"
+
+#: includes/class-csdwp-followups.php:531
+msgid "You can still donate from our website."
+msgstr "आप अब भी हमारी वेबसाइट से दान कर सकते हैं।"
+
+#: includes/class-csdwp-followups.php:534
+msgid "Thank you!"
+msgstr "धन्यवाद!"
+
+#: includes/class-csdwp-followups.php:534
+msgid "We already have this donation, so there is nothing left to do."
+msgstr "यह दान हमें पहले ही मिल चुका है, अब कुछ और करने की ज़रूरत नहीं है।"
+
+#: includes/class-csdwp-followups.php:571
+#: includes/class-csdwp-followups.php:582
+msgid "No more reminders"
+msgstr "अब कोई रिमाइंडर नहीं"
+
+#: includes/class-csdwp-followups.php:571
+msgid "We have no reminders planned for you."
+msgstr "आपके लिए कोई रिमाइंडर निर्धारित नहीं है।"
+
+#: includes/class-csdwp-followups.php:575
+msgid "Stop donation reminders?"
+msgstr "दान के रिमाइंडर बंद करें?"
+
+#: includes/class-csdwp-followups.php:576
+msgid "We will not email you about unfinished donations again."
+msgstr "हम आपको अधूरे दान के बारे में फिर ईमेल नहीं करेंगे।"
+
+#: includes/class-csdwp-followups.php:577
+#: templates/emails/donation-reminder.php:52
+#: templates/emails/plain/donation-reminder.php:26
+msgid "Stop reminders"
+msgstr "रिमाइंडर बंद करें"
+
+#: includes/class-csdwp-followups.php:582
+msgid "Done. We will not email you about unfinished donations again."
+msgstr "हो गया। हम आपको अधूरे दान के बारे में फिर ईमेल नहीं करेंगे।"
+
+#: includes/class-csdwp-followups.php:609
+#: includes/class-csdwp-followups.php:623
+#: includes/class-csdwp-followups.php:641
+msgid "Unfinished donations"
+msgstr "अधूरे दान"
+
+#: includes/class-csdwp-followups.php:657
+msgid "Message"
+msgstr "संदेश"
+
+#: includes/class-csdwp-followups.php:693
+msgid ""
+"When you start a donation, we record the amount and how far you got. If you "
+"type your email at checkout and don't finish, we may use it to send you up "
+"to two reminders. Every reminder has a link to stop them, and addresses from"
+" unfinished donations are deleted after a limited time."
+msgstr ""
+"जब आप दान शुरू करते हैं, तो हम राशि और आप कहाँ तक पहुँचे, यह दर्ज करते हैं। "
+"अगर आप चेकआउट पर अपना ईमेल लिखते हैं और दान पूरा नहीं करते, तो हम आपको "
+"अधिकतम दो रिमाइंडर भेज सकते हैं। हर रिमाइंडर में उन्हें बंद करने का लिंक "
+"होता है, और अधूरे दान के पते सीमित समय के बाद हटा दिए जाते हैं।"
 
 #: includes/class-csdwp-illustrations.php:26
 msgid "Steaming coffee"
@@ -74,8 +555,12 @@ msgid "License"
 msgstr "लाइसेंस"
 
 #: includes/class-csdwp-license.php:147
-msgid "Activate your license key to get Pro updates and support. Pro features keep working without an active license."
-msgstr "Pro के अपडेट और सहायता पाने के लिए अपनी लाइसेंस कुंजी सक्रिय करें। Pro की सुविधाएँ सक्रिय लाइसेंस के बिना भी चलती रहती हैं।"
+msgid ""
+"Activate your license key to get Pro updates and support. Pro features keep "
+"working without an active license."
+msgstr ""
+"Pro के अपडेट और सहायता पाने के लिए अपनी लाइसेंस कुंजी सक्रिय करें। Pro की "
+"सुविधाएँ सक्रिय लाइसेंस के बिना भी चलती रहती हैं।"
 
 #: includes/class-csdwp-license.php:151
 msgid "License key"
@@ -192,8 +677,16 @@ msgid "Illustrations"
 msgstr "चित्र"
 
 #: includes/class-csdwp-pro.php:221
-msgid "Set \"Icon\" in Form design to \"Changes with the amount\" to show a different animated illustration for each amount range. Donations above your highest range show the top illustration. Pick \"Your own image\" to upload a GIF, PNG or JPG instead."
-msgstr "हर राशि सीमा के लिए अलग एनिमेटेड चित्र दिखाने के लिए \"फ़ॉर्म का डिज़ाइन\" में \"आइकन\" को \"राशि के साथ बदलता है\" पर सेट करें। आपकी सबसे ऊँची सीमा से ऊपर के दान पर सबसे ऊपर वाला चित्र दिखता है। इसके बजाय GIF, PNG या JPG अपलोड करने के लिए \"आपकी अपनी इमेज\" चुनें।"
+msgid ""
+"Set \"Icon\" in Form design to \"Changes with the amount\" to show a "
+"different animated illustration for each amount range. Donations above your "
+"highest range show the top illustration. Pick \"Your own image\" to upload a"
+" GIF, PNG or JPG instead."
+msgstr ""
+"हर राशि सीमा के लिए अलग एनिमेटेड चित्र दिखाने के लिए \"फ़ॉर्म का डिज़ाइन\" "
+"में \"आइकन\" को \"राशि के साथ बदलता है\" पर सेट करें। आपकी सबसे ऊँची सीमा से"
+" ऊपर के दान पर सबसे ऊपर वाला चित्र दिखता है। इसके बजाय GIF, PNG या JPG अपलोड"
+" करने के लिए \"आपकी अपनी इमेज\" चुनें।"
 
 #: includes/class-csdwp-pro.php:225
 msgid "Amount ranges"
@@ -225,7 +718,9 @@ msgstr "हटाएँ"
 
 #: includes/class-csdwp-pro.php:305
 msgid "Used when \"Above the highest range\" is set to \"Your own image\"."
-msgstr "इसका इस्तेमाल तब होता है जब \"सबसे ऊँची सीमा से ऊपर\" को \"आपकी अपनी इमेज\" पर सेट किया गया हो।"
+msgstr ""
+"इसका इस्तेमाल तब होता है जब \"सबसे ऊँची सीमा से ऊपर\" को \"आपकी अपनी इमेज\" "
+"पर सेट किया गया हो।"
 
 #: includes/class-csdwp-pro.php:329
 msgid "Remove range"
@@ -250,8 +745,12 @@ msgid "Add range"
 msgstr "सीमा जोड़ें"
 
 #: includes/class-csdwp-pro.php:373
-msgid "Each range starts just above the previous one. Example: up to 10 = coffee, up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
-msgstr "हर सीमा पिछली सीमा के ठीक ऊपर से शुरू होती है। उदाहरण: 10 तक = कॉफ़ी, 15 तक = बेगल, 25 तक = बर्गर, 50 तक = पिज़्ज़ा।"
+msgid ""
+"Each range starts just above the previous one. Example: up to 10 = coffee, "
+"up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
+msgstr ""
+"हर सीमा पिछली सीमा के ठीक ऊपर से शुरू होती है। उदाहरण: 10 तक = कॉफ़ी, 15 तक "
+"= बेगल, 25 तक = बर्गर, 50 तक = पिज़्ज़ा।"
 
 #: includes/class-csdwp-tiers.php:26 includes/class-csdwp-tiers.php:59
 msgid "That's a coffee!"
@@ -287,4 +786,11 @@ msgstr "इस संस्करण के लिए बदलावों क�
 
 #: includes/lib/class-license-client.php:462
 msgid "Your license does not include this update. Renew it in your account."
-msgstr "आपके लाइसेंस में यह अपडेट शामिल नहीं है। अपने खाते में इसका नवीनीकरण करें।"
+msgstr ""
+"आपके लाइसेंस में यह अपडेट शामिल नहीं है। अपने खाते में इसका नवीनीकरण करें।"
+
+#: templates/emails/donation-reminder.php:51
+#: templates/emails/plain/donation-reminder.php:25
+msgid "You got this email because you entered your address at our checkout."
+msgstr ""
+"आपको यह ईमेल इसलिए मिला क्योंकि आपने हमारे चेकआउट पर अपना पता दर्ज किया था।"

@@ -7,5 +7,11 @@
 				<key name="caption" />
 			</key>
 		</key>
+		<!-- Reminder emails, set in the Follow-ups section. -->
+		<key name="csdwp_followup1_subject" />
+		<key name="csdwp_followup1_message" />
+		<key name="csdwp_followup2_subject" />
+		<key name="csdwp_followup2_message" />
+		<key name="csdwp_followup_button" />
 	</admin-texts>
 </wpml-config>

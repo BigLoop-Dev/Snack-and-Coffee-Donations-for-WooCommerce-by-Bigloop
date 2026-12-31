@@ -1,10 +1,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Coffee & Snack Donations Pro 0.2.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18T20:54:41+00:00\n"
-"PO-Revision-Date: 2026-12-18 12:00+0000\n"
+"Project-Id-Version: Coffee & Snack Donations Pro 0.3.0\n"
+"Report-Msgid-Bugs-To: https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop/issues\n"
+"POT-Creation-Date: 2026-12-31T04:37:26+00:00\n"
+"PO-Revision-Date: 2026-12-31 12:00+0000\n"
 "Last-Translator: Bigloop\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -15,32 +15,493 @@ msgstr ""
 "X-Domain: coffee-snack-donations-pro\n"
 
 #. Plugin Name of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:3
 msgid "Coffee & Snack Donations Pro"
 msgstr "Coffee & Snack Donations Pro"
 
+#. Plugin URI of the plugin
+#: coffee-snack-donations-pro.php:4
+msgid "https://bigloop.dev/donations-pro"
+msgstr "https://bigloop.dev/donations-pro"
+
 #. Description of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:5
 msgid ""
 "Animated illustrations for Coffee & Snack Donations: steaming coffee, a "
 "bagel being bitten, donut, burger, pizza and a red sports car, chosen by "
-"donation amount."
+"donation amount. Plus donation analytics and follow-up emails for unfinished"
+" donations."
 msgstr ""
 "Coffee & Snack Donations "
-"用のアニメーションイラスト。湯気の立つコーヒー、かじられるベーグル、ドーナツ、ハンバーガー、ピザ、赤いスポーツカーを寄付金額に応じて表示します。"
+"用のアニメーションイラスト。湯気の立つコーヒー、かじられるベーグル、ドーナツ、バーガー、ピザ、赤いスポーツカーが寄付金額に応じて変わります。寄付の分析と、未完了の寄付へのリマインダーメールも含まれます。"
 
 #. Author of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:10
 msgid "Bigloop"
 msgstr "Bigloop"
 
-#: coffee-snack-donations-pro.php:51
+#. Author URI of the plugin
+#: coffee-snack-donations-pro.php:11
+msgid "https://bigloop.dev/"
+msgstr "https://bigloop.dev/"
+
+#: coffee-snack-donations-pro.php:74
 msgid ""
 "Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for "
 "WooCommerce plugin to be active."
 msgstr ""
 "Coffee & Snack Donations Pro を使うには、無料の Coffee & Snack Donations for "
 "WooCommerce プラグインを有効化する必要があります。"
+
+#: includes/class-csdwp-analytics.php:42
+#: includes/class-csdwp-analytics.php:201
+msgid "Donation analytics"
+msgstr "寄付の分析"
+
+#: includes/class-csdwp-analytics.php:53
+msgid "Analytics"
+msgstr "分析"
+
+#: includes/class-csdwp-analytics.php:74
+msgid "Last 7 days"
+msgstr "過去7日間"
+
+#: includes/class-csdwp-analytics.php:75
+msgid "Last 30 days"
+msgstr "過去30日間"
+
+#: includes/class-csdwp-analytics.php:76
+msgid "Last 90 days"
+msgstr "過去90日間"
+
+#: includes/class-csdwp-analytics.php:77
+msgid "Last 12 months"
+msgstr "過去12か月"
+
+#: includes/class-csdwp-analytics.php:202
+msgid "Period"
+msgstr "期間"
+
+#: includes/class-csdwp-analytics.php:211
+msgid ""
+"Follow-up emails are off, so people who leave the checkout get no reminder."
+msgstr "リマインダーメールはオフです。決済画面を離れた人にはリマインダーが届きません。"
+
+#: includes/class-csdwp-analytics.php:212
+msgid "Turn them on in the Follow-ups settings"
+msgstr "「リマインダー」設定でオンにする"
+
+#: includes/class-csdwp-analytics.php:219
+msgid "People who added a donation"
+msgstr "寄付をカートに入れた人"
+
+#. translators: %s: number of donations.
+#: includes/class-csdwp-analytics.php:222
+#, php-format
+msgid "%s donation added to the cart"
+msgid_plural "%s donations added to the cart"
+msgstr[0] "カートに追加された寄付 %s 件"
+
+#: includes/class-csdwp-analytics.php:225
+msgid "People who donated"
+msgstr "寄付した人"
+
+#. translators: %s: percentage.
+#: includes/class-csdwp-analytics.php:228
+#, php-format
+msgid "%s of those who added one"
+msgstr "カートに入れた人の %s"
+
+#: includes/class-csdwp-analytics.php:231
+#: includes/class-csdwp-analytics.php:253
+#: includes/class-csdwp-analytics.php:355
+#: includes/class-csdwp-analytics.php:412
+msgid "Donated"
+msgstr "寄付済み"
+
+#: includes/class-csdwp-analytics.php:233
+msgid "First payments only, without renewals"
+msgstr "初回の支払いのみ(更新は含みません)"
+
+#: includes/class-csdwp-analytics.php:236
+msgid "Won back by follow-ups"
+msgstr "リマインダーで取り戻した寄付"
+
+#. translators: 1: number of donations won back, 2: number of people reminded.
+#: includes/class-csdwp-analytics.php:239
+#, php-format
+msgid "%1$s of %2$s reminded donations"
+msgstr "リマインダー対象 %2$s 件中 %1$s 件"
+
+#: includes/class-csdwp-analytics.php:246
+msgid "Where people stop"
+msgstr "離脱した段階"
+
+#: includes/class-csdwp-analytics.php:250
+#: includes/class-csdwp-analytics.php:387
+#: includes/class-csdwp-analytics.php:412
+#: includes/class-csdwp-analytics.php:473
+msgid "Added to cart"
+msgstr "カートに追加"
+
+#: includes/class-csdwp-analytics.php:251
+#: includes/class-csdwp-analytics.php:473
+msgid "Opened checkout"
+msgstr "決済画面を表示"
+
+#: includes/class-csdwp-analytics.php:252
+#: includes/class-csdwp-analytics.php:471
+msgid "Entered email"
+msgstr "メールアドレスを入力"
+
+#: includes/class-csdwp-analytics.php:259
+#: includes/class-csdwp-followups.php:131
+msgid "Follow-up emails"
+msgstr "リマインダーメール"
+
+#: includes/class-csdwp-analytics.php:263
+msgid "Donations reminded"
+msgstr "リマインダーを送った寄付"
+
+#: includes/class-csdwp-analytics.php:264
+msgid "Clicked the email"
+msgstr "メールをクリック"
+
+#: includes/class-csdwp-analytics.php:265
+msgid "Donated after it"
+msgstr "その後に寄付"
+
+#. translators: %s: number of emails.
+#: includes/class-csdwp-analytics.php:272
+#: includes/class-csdwp-analytics.php:495
+#, php-format
+msgid "%s email sent"
+msgid_plural "%s emails sent"
+msgstr[0] "メール %s 通を送信済み"
+
+#: includes/class-csdwp-analytics.php:279
+msgid "Donations added to the cart"
+msgstr "カートに追加された寄付"
+
+#: includes/class-csdwp-analytics.php:284
+msgid "By amount"
+msgstr "金額別"
+
+#: includes/class-csdwp-analytics.php:289
+msgid "Latest unfinished donations"
+msgstr "最近の未完了の寄付"
+
+#. translators: %s: date.
+#: includes/class-csdwp-analytics.php:296
+#, php-format
+msgid ""
+"Counting since %s. Everything on this page is about donations first added in"
+" the chosen period."
+msgstr "%s から集計しています。このページの数値はすべて、選択した期間に初めて追加された寄付のものです。"
+
+#: includes/class-csdwp-analytics.php:342
+msgid "No donations were added to a cart in this period yet."
+msgstr "この期間にカートに追加された寄付はまだありません。"
+
+#: includes/class-csdwp-analytics.php:356
+msgid "Not finished"
+msgstr "未完了"
+
+#: includes/class-csdwp-analytics.php:385
+msgid "Show as a table"
+msgstr "表で表示"
+
+#: includes/class-csdwp-analytics.php:387
+msgid "Date"
+msgstr "日付"
+
+#: includes/class-csdwp-analytics.php:407
+#: includes/class-csdwp-analytics.php:436
+msgid "Nothing here yet."
+msgstr "まだ何もありません。"
+
+#: includes/class-csdwp-analytics.php:412
+#: includes/class-csdwp-analytics.php:441
+#: includes/class-csdwp-followups.php:649
+msgid "Amount"
+msgstr "金額"
+
+#: includes/class-csdwp-analytics.php:412
+msgid "Finished"
+msgstr "完了率"
+
+#: includes/class-csdwp-analytics.php:441
+#: includes/class-csdwp-followups.php:653
+msgid "Added"
+msgstr "追加日時"
+
+#: includes/class-csdwp-analytics.php:441
+msgid "How far"
+msgstr "進んだ段階"
+
+#: includes/class-csdwp-analytics.php:441
+#: includes/class-csdwp-followups.php:645
+msgid "Email"
+msgstr "メールアドレス"
+
+#: includes/class-csdwp-analytics.php:441
+msgid "Follow-up"
+msgstr "リマインダー"
+
+#: includes/class-csdwp-analytics.php:465
+msgid "Ordered, waiting for payment"
+msgstr "注文済み、入金待ち"
+
+#: includes/class-csdwp-analytics.php:468
+msgid "Removed from cart"
+msgstr "カートから削除"
+
+#: includes/class-csdwp-analytics.php:484
+msgid "Said no at checkout"
+msgstr "決済画面で辞退"
+
+#: includes/class-csdwp-analytics.php:485
+msgid "Unsubscribed"
+msgstr "配信停止"
+
+#: includes/class-csdwp-analytics.php:486
+msgid "Donated another time"
+msgstr "別の機会に寄付済み"
+
+#: includes/class-csdwp-analytics.php:487
+msgid "Reminded about another donation"
+msgstr "別の寄付についてリマインダー送信済み"
+
+#: includes/class-csdwp-analytics.php:488
+msgid "Could not be sent"
+msgstr "送信できませんでした"
+
+#: includes/class-csdwp-analytics.php:499
+msgid "Planned"
+msgstr "送信予定"
+
+#: includes/class-csdwp-email-reminder.php:28
+msgid "Donation reminder"
+msgstr "寄付のリマインダー"
+
+#: includes/class-csdwp-followups.php:57
+msgid "Your {amount} donation is waiting"
+msgstr "{amount} の寄付がまだ完了していません"
+
+#: includes/class-csdwp-followups.php:58
+msgid ""
+"You were about to send a donation but didn't finish. If you'd still like to,"
+" it's ready for you and only takes a minute."
+msgstr "寄付のお手続きが途中のままになっています。よろしければ、1分ほどで続きから完了できます。"
+
+#: includes/class-csdwp-followups.php:61
+msgid "Still want to support {site_title}?"
+msgstr "{site_title} を応援していただけませんか？"
+
+#: includes/class-csdwp-followups.php:62
+msgid ""
+"Your donation is still ready if you'd like to finish it. This is the last "
+"reminder we'll send about it."
+msgstr "寄付のお手続きは今からでも完了できます。この寄付についてのお知らせはこれが最後です。"
+
+#: includes/class-csdwp-followups.php:63
+msgid "Finish my donation"
+msgstr "寄付を完了する"
+
+#: includes/class-csdwp-followups.php:125
+msgid "Follow-ups"
+msgstr "リマインダー"
+
+#: includes/class-csdwp-followups.php:127
+msgid ""
+"Email a reminder to people who typed their email at checkout but left "
+"without finishing the donation. The button in the email brings their "
+"donation back."
+msgstr "決済画面でメールアドレスを入力したものの、寄付を完了せずに離れた人にリマインダーを送ります。メールのボタンから寄付の続きに戻れます。"
+
+#: includes/class-csdwp-followups.php:132
+msgid "Send reminders for unfinished donations"
+msgstr "未完了の寄付についてリマインダーを送る"
+
+#: includes/class-csdwp-followups.php:138
+msgid "At checkout"
+msgstr "決済画面での表示"
+
+#: includes/class-csdwp-followups.php:139
+msgid ""
+"Some countries require asking first. If you are not sure, use the checkbox."
+msgstr "国によっては事前の同意が必要です。迷う場合はチェックボックスを使ってください。"
+
+#: includes/class-csdwp-followups.php:144
+msgid "Show a note with a \"No thanks\" link"
+msgstr "「不要です」リンク付きのお知らせを表示"
+
+#: includes/class-csdwp-followups.php:145
+msgid "Ask with a checkbox, email only those who tick it"
+msgstr "チェックボックスで確認し、チェックした人にだけ送る"
+
+#: includes/class-csdwp-followups.php:149
+msgid "First email after (hours)"
+msgstr "1通目を送るまでの時間"
+
+#: includes/class-csdwp-followups.php:150
+msgid "Counted from the donor's last visit to the checkout."
+msgstr "最後に決済画面を開いた時点から数えます。"
+
+#: includes/class-csdwp-followups.php:157
+msgid "First email subject"
+msgstr "1通目の件名"
+
+#: includes/class-csdwp-followups.php:158
+msgid "You can use {amount} and {site_title} in subjects and messages."
+msgstr "件名とメッセージで {amount} と {site_title} を使えます。"
+
+#: includes/class-csdwp-followups.php:164
+msgid "First email message"
+msgstr "1通目のメッセージ"
+
+#: includes/class-csdwp-followups.php:170
+msgid "Second email"
+msgstr "2通目のメール"
+
+#: includes/class-csdwp-followups.php:171
+msgid "Send one more reminder if they still haven't donated"
+msgstr "まだ寄付がなければ、もう一度リマインダーを送る"
+
+#: includes/class-csdwp-followups.php:177
+msgid "Second email after (hours)"
+msgstr "2通目を送るまでの時間"
+
+#: includes/class-csdwp-followups.php:178
+msgid "Counted from the first email."
+msgstr "1通目の送信から数えます。"
+
+#: includes/class-csdwp-followups.php:185
+msgid "Second email subject"
+msgstr "2通目の件名"
+
+#: includes/class-csdwp-followups.php:191
+msgid "Second email message"
+msgstr "2通目のメッセージ"
+
+#: includes/class-csdwp-followups.php:197
+msgid "Button text"
+msgstr "ボタンの文字"
+
+#: includes/class-csdwp-followups.php:203
+msgid "Delete emails after (days)"
+msgstr "メールアドレスを削除するまでの日数"
+
+#: includes/class-csdwp-followups.php:204
+msgid ""
+"Addresses of people who never finished are deleted after this time. The "
+"statistics stay."
+msgstr "完了しなかった人のアドレスはこの期間が過ぎると削除されます。統計は残ります。"
+
+#: includes/class-csdwp-followups.php:214
+msgid "Try it"
+msgstr "試してみる"
+
+#: includes/class-csdwp-followups.php:236
+msgid "Send me the emails"
+msgstr "自分にメールを送る"
+
+#. translators: %s: email address.
+#: includes/class-csdwp-followups.php:241
+#, php-format
+msgid "Sends the saved version to %s. Save your changes first."
+msgstr "保存済みの内容を %s に送信します。先に変更を保存してください。"
+
+#: includes/class-csdwp-followups.php:244
+msgid "See donation analytics"
+msgstr "寄付の分析を見る"
+
+#: includes/class-csdwp-followups.php:266
+msgid "The email could not be sent. Check your site's email setup."
+msgstr "メールを送信できませんでした。サイトのメール設定を確認してください。"
+
+#: includes/class-csdwp-followups.php:294
+msgid "Sent. Check your inbox."
+msgstr "送信しました。受信トレイを確認してください。"
+
+#: includes/class-csdwp-followups.php:315
+msgid "If you don't finish, we may email you a reminder about this donation."
+msgstr "お手続きが完了しなかった場合、この寄付についてリマインダーメールをお送りすることがあります。"
+
+#: includes/class-csdwp-followups.php:316
+msgid "No thanks"
+msgstr "不要です"
+
+#: includes/class-csdwp-followups.php:317
+msgid "OK, no reminders."
+msgstr "リマインダーは送りません。"
+
+#: includes/class-csdwp-followups.php:318
+msgid "Email me a reminder if I don't finish this donation"
+msgstr "この寄付を完了しなかった場合、リマインダーメールを受け取る"
+
+#: includes/class-csdwp-followups.php:531
+#: includes/class-csdwp-followups.php:547
+msgid "This link no longer works"
+msgstr "このリンクは使えなくなりました"
+
+#: includes/class-csdwp-followups.php:531
+msgid "You can still donate from our website."
+msgstr "サイトからは引き続き寄付していただけます。"
+
+#: includes/class-csdwp-followups.php:534
+msgid "Thank you!"
+msgstr "ありがとうございます！"
+
+#: includes/class-csdwp-followups.php:534
+msgid "We already have this donation, so there is nothing left to do."
+msgstr "この寄付はすでに受け付けています。これ以上のお手続きは不要です。"
+
+#: includes/class-csdwp-followups.php:571
+#: includes/class-csdwp-followups.php:582
+msgid "No more reminders"
+msgstr "リマインダーは停止済みです"
+
+#: includes/class-csdwp-followups.php:571
+msgid "We have no reminders planned for you."
+msgstr "お送りする予定のリマインダーはありません。"
+
+#: includes/class-csdwp-followups.php:575
+msgid "Stop donation reminders?"
+msgstr "寄付のリマインダーを停止しますか？"
+
+#: includes/class-csdwp-followups.php:576
+msgid "We will not email you about unfinished donations again."
+msgstr "未完了の寄付についてのメールは今後お送りしません。"
+
+#: includes/class-csdwp-followups.php:577
+#: templates/emails/donation-reminder.php:52
+#: templates/emails/plain/donation-reminder.php:26
+msgid "Stop reminders"
+msgstr "リマインダーを停止"
+
+#: includes/class-csdwp-followups.php:582
+msgid "Done. We will not email you about unfinished donations again."
+msgstr "完了しました。未完了の寄付についてのメールは今後お送りしません。"
+
+#: includes/class-csdwp-followups.php:609
+#: includes/class-csdwp-followups.php:623
+#: includes/class-csdwp-followups.php:641
+msgid "Unfinished donations"
+msgstr "未完了の寄付"
+
+#: includes/class-csdwp-followups.php:657
+msgid "Message"
+msgstr "メッセージ"
+
+#: includes/class-csdwp-followups.php:693
+msgid ""
+"When you start a donation, we record the amount and how far you got. If you "
+"type your email at checkout and don't finish, we may use it to send you up "
+"to two reminders. Every reminder has a link to stop them, and addresses from"
+" unfinished donations are deleted after a limited time."
+msgstr ""
+"寄付の手続きを始めると、金額と進んだ段階を記録します。決済画面でメールアドレスを入力し、完了しなかった場合、最大2通のリマインダーをお送りすることがあります。どのリマインダーにも停止用のリンクがあり、未完了の寄付のアドレスは一定期間後に削除されます。"
 
 #: includes/class-csdwp-illustrations.php:26
 msgid "Steaming coffee"
@@ -65,122 +526,6 @@ msgstr "ピザ"
 #: includes/class-csdwp-illustrations.php:46
 msgid "Red sports car"
 msgstr "赤いスポーツカー"
-
-#: includes/class-csdwp-pro.php:77
-msgid "Choose an image or GIF"
-msgstr "画像または GIF を選択"
-
-#: includes/class-csdwp-pro.php:78
-msgid "Use this image"
-msgstr "この画像を使う"
-
-#: includes/class-csdwp-pro.php:106
-msgid "Changes with the amount"
-msgstr "金額に応じて変わる"
-
-#: includes/class-csdwp-pro.php:219
-msgid "Illustrations"
-msgstr "イラスト"
-
-#: includes/class-csdwp-pro.php:221
-msgid ""
-"Set \"Icon\" in Form design to \"Changes with the amount\" to show a "
-"different animated illustration for each amount range. Donations above your "
-"highest range show the top illustration. Pick \"Your own image\" to upload a"
-" GIF, PNG or JPG instead."
-msgstr ""
-"「フォームのデザイン」のアイコンを「金額に応じて変わる」に設定すると、金額の範囲ごとに異なるアニメーションイラストが表示されます。最上位の範囲を超える寄付には最上位のイラストが表示されます。「自分の画像」を選ぶと"
-" GIF・PNG・JPG をアップロードできます。"
-
-#: includes/class-csdwp-pro.php:225
-msgid "Amount ranges"
-msgstr "金額の範囲"
-
-#: includes/class-csdwp-pro.php:230
-msgid "Above the highest range"
-msgstr "最上位の範囲を超える場合"
-
-#: includes/class-csdwp-pro.php:238
-msgid "Image above the highest range"
-msgstr "最上位の範囲を超える場合の画像"
-
-#: includes/class-csdwp-pro.php:243
-msgid "Caption above the highest range"
-msgstr "最上位の範囲を超える場合のキャプション"
-
-#: includes/class-csdwp-pro.php:273
-msgid "Your own image (GIF, PNG, JPG)"
-msgstr "自分の画像（GIF・PNG・JPG）"
-
-#: includes/class-csdwp-pro.php:289
-msgid "Choose image"
-msgstr "画像を選択"
-
-#: includes/class-csdwp-pro.php:290 includes/class-csdwp-pro.php:367
-msgid "Remove"
-msgstr "削除"
-
-#: includes/class-csdwp-pro.php:305
-msgid "Used when \"Above the highest range\" is set to \"Your own image\"."
-msgstr "「最上位の範囲を超える場合」が「自分の画像」のときに使われます。"
-
-#: includes/class-csdwp-pro.php:329
-msgid "Remove range"
-msgstr "範囲を削除"
-
-#. translators: %s: currency symbol.
-#: includes/class-csdwp-pro.php:362
-#, php-format
-msgid "Up to (%s)"
-msgstr "上限（%s）"
-
-#: includes/class-csdwp-pro.php:365
-msgid "Illustration"
-msgstr "イラスト"
-
-#: includes/class-csdwp-pro.php:366
-msgid "Caption"
-msgstr "キャプション"
-
-#: includes/class-csdwp-pro.php:372
-msgid "Add range"
-msgstr "範囲を追加"
-
-#: includes/class-csdwp-pro.php:373
-msgid ""
-"Each range starts just above the previous one. Example: up to 10 = coffee, "
-"up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
-msgstr "各範囲は前の範囲のすぐ上から始まります。例: 10 まで＝コーヒー、15 まで＝ベーグル、25 まで＝ハンバーガー、50 まで＝ピザ。"
-
-#: includes/class-csdwp-tiers.php:26 includes/class-csdwp-tiers.php:59
-msgid "That's a coffee!"
-msgstr "コーヒー1杯分！"
-
-#: includes/class-csdwp-tiers.php:31 includes/class-csdwp-tiers.php:60
-msgid "That's a bagel!"
-msgstr "ベーグル1個分！"
-
-#: includes/class-csdwp-tiers.php:36 includes/class-csdwp-tiers.php:61
-msgid "That's a burger!"
-msgstr "ハンバーガー1個分！"
-
-#: includes/class-csdwp-tiers.php:41 includes/class-csdwp-tiers.php:62
-msgid "That's a whole pizza!"
-msgstr "ピザ1枚分！"
-
-#: includes/class-csdwp-tiers.php:46 includes/class-csdwp-tiers.php:63
-msgid "Whoa, that's a sports car!"
-msgstr "わお、スポーツカー級！"
-
-#. Plugin URI of the plugin
-#: coffee-snack-donations-pro.php
-msgid "https://bigloop.dev/donations-pro"
-msgstr "https://bigloop.dev/donations-pro"
-
-#. Author URI of the plugin
-#: coffee-snack-donations-pro.php
-msgid "https://bigloop.dev/"
-msgstr "https://bigloop.dev/"
 
 #: includes/class-csdwp-license.php:133 includes/class-csdwp-license.php:145
 msgid "License"
@@ -291,6 +636,112 @@ msgstr "このサイトでライセンスを無効化しました。"
 msgid "License checked."
 msgstr "ライセンスを確認しました。"
 
+#: includes/class-csdwp-pro.php:77
+msgid "Choose an image or GIF"
+msgstr "画像または GIF を選択"
+
+#: includes/class-csdwp-pro.php:78
+msgid "Use this image"
+msgstr "この画像を使う"
+
+#: includes/class-csdwp-pro.php:106
+msgid "Changes with the amount"
+msgstr "金額に応じて変わる"
+
+#: includes/class-csdwp-pro.php:219
+msgid "Illustrations"
+msgstr "イラスト"
+
+#: includes/class-csdwp-pro.php:221
+msgid ""
+"Set \"Icon\" in Form design to \"Changes with the amount\" to show a "
+"different animated illustration for each amount range. Donations above your "
+"highest range show the top illustration. Pick \"Your own image\" to upload a"
+" GIF, PNG or JPG instead."
+msgstr ""
+"「フォームのデザイン」のアイコンを「金額に応じて変わる」に設定すると、金額の範囲ごとに異なるアニメーションイラストが表示されます。最上位の範囲を超える寄付には最上位のイラストが表示されます。「自分の画像」を選ぶと"
+" GIF・PNG・JPG をアップロードできます。"
+
+#: includes/class-csdwp-pro.php:225
+msgid "Amount ranges"
+msgstr "金額の範囲"
+
+#: includes/class-csdwp-pro.php:230
+msgid "Above the highest range"
+msgstr "最上位の範囲を超える場合"
+
+#: includes/class-csdwp-pro.php:238
+msgid "Image above the highest range"
+msgstr "最上位の範囲を超える場合の画像"
+
+#: includes/class-csdwp-pro.php:243
+msgid "Caption above the highest range"
+msgstr "最上位の範囲を超える場合のキャプション"
+
+#: includes/class-csdwp-pro.php:273
+msgid "Your own image (GIF, PNG, JPG)"
+msgstr "自分の画像（GIF・PNG・JPG）"
+
+#: includes/class-csdwp-pro.php:289
+msgid "Choose image"
+msgstr "画像を選択"
+
+#: includes/class-csdwp-pro.php:290 includes/class-csdwp-pro.php:367
+msgid "Remove"
+msgstr "削除"
+
+#: includes/class-csdwp-pro.php:305
+msgid "Used when \"Above the highest range\" is set to \"Your own image\"."
+msgstr "「最上位の範囲を超える場合」が「自分の画像」のときに使われます。"
+
+#: includes/class-csdwp-pro.php:329
+msgid "Remove range"
+msgstr "範囲を削除"
+
+#. translators: %s: currency symbol.
+#: includes/class-csdwp-pro.php:362
+#, php-format
+msgid "Up to (%s)"
+msgstr "上限（%s）"
+
+#: includes/class-csdwp-pro.php:365
+msgid "Illustration"
+msgstr "イラスト"
+
+#: includes/class-csdwp-pro.php:366
+msgid "Caption"
+msgstr "キャプション"
+
+#: includes/class-csdwp-pro.php:372
+msgid "Add range"
+msgstr "範囲を追加"
+
+#: includes/class-csdwp-pro.php:373
+msgid ""
+"Each range starts just above the previous one. Example: up to 10 = coffee, "
+"up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
+msgstr "各範囲は前の範囲のすぐ上から始まります。例: 10 まで＝コーヒー、15 まで＝ベーグル、25 まで＝ハンバーガー、50 まで＝ピザ。"
+
+#: includes/class-csdwp-tiers.php:26 includes/class-csdwp-tiers.php:59
+msgid "That's a coffee!"
+msgstr "コーヒー1杯分！"
+
+#: includes/class-csdwp-tiers.php:31 includes/class-csdwp-tiers.php:60
+msgid "That's a bagel!"
+msgstr "ベーグル1個分！"
+
+#: includes/class-csdwp-tiers.php:36 includes/class-csdwp-tiers.php:61
+msgid "That's a burger!"
+msgstr "ハンバーガー1個分！"
+
+#: includes/class-csdwp-tiers.php:41 includes/class-csdwp-tiers.php:62
+msgid "That's a whole pizza!"
+msgstr "ピザ1枚分！"
+
+#: includes/class-csdwp-tiers.php:46 includes/class-csdwp-tiers.php:63
+msgid "Whoa, that's a sports car!"
+msgstr "わお、スポーツカー級！"
+
 #: includes/lib/class-license-client.php:119
 msgid "Enter your license key."
 msgstr "ライセンスキーを入力してください。"
@@ -306,3 +757,8 @@ msgstr "このバージョンの変更履歴はありません。"
 #: includes/lib/class-license-client.php:462
 msgid "Your license does not include this update. Renew it in your account."
 msgstr "ご利用のライセンスにはこのアップデートが含まれていません。アカウントで更新してください。"
+
+#: templates/emails/donation-reminder.php:51
+#: templates/emails/plain/donation-reminder.php:25
+msgid "You got this email because you entered your address at our checkout."
+msgstr "このメールは、当サイトの決済画面でアドレスを入力された方にお送りしています。"

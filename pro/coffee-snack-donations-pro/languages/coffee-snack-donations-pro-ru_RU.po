@@ -1,10 +1,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Coffee & Snack Donations Pro 0.2.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18T20:54:41+00:00\n"
-"PO-Revision-Date: 2026-12-18 12:00+0000\n"
+"Project-Id-Version: Coffee & Snack Donations Pro 0.3.0\n"
+"Report-Msgid-Bugs-To: https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop/issues\n"
+"POT-Creation-Date: 2026-12-31T04:37:26+00:00\n"
+"PO-Revision-Date: 2026-12-31 12:00+0000\n"
 "Last-Translator: Bigloop\n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
@@ -15,33 +15,517 @@ msgstr ""
 "X-Domain: coffee-snack-donations-pro\n"
 
 #. Plugin Name of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:3
 msgid "Coffee & Snack Donations Pro"
 msgstr "Coffee & Snack Donations Pro"
 
+#. Plugin URI of the plugin
+#: coffee-snack-donations-pro.php:4
+msgid "https://bigloop.dev/donations-pro"
+msgstr "https://bigloop.dev/donations-pro"
+
 #. Description of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:5
 msgid ""
 "Animated illustrations for Coffee & Snack Donations: steaming coffee, a "
 "bagel being bitten, donut, burger, pizza and a red sports car, chosen by "
-"donation amount."
+"donation amount. Plus donation analytics and follow-up emails for unfinished"
+" donations."
 msgstr ""
-"Анимированные иллюстрации для Coffee & Snack Donations: горячий кофе, "
-"надкусываемый бублик, пончик, бургер, пицца и красный спорткар — в "
-"зависимости от суммы пожертвования."
+"Анимированные иллюстрации для Coffee & Snack Donations: дымящийся кофе, "
+"надкушенный бейгл, пончик, бургер, пицца и красный спорткар в зависимости от"
+" суммы пожертвования. А также статистика пожертвований и письма-напоминания "
+"о незавершённых пожертвованиях."
 
 #. Author of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:10
 msgid "Bigloop"
 msgstr "Bigloop"
 
-#: coffee-snack-donations-pro.php:51
+#. Author URI of the plugin
+#: coffee-snack-donations-pro.php:11
+msgid "https://bigloop.dev/"
+msgstr "https://bigloop.dev/"
+
+#: coffee-snack-donations-pro.php:74
 msgid ""
 "Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for "
 "WooCommerce plugin to be active."
 msgstr ""
 "Для Coffee & Snack Donations Pro нужен активный бесплатный плагин Coffee & "
 "Snack Donations for WooCommerce."
+
+#: includes/class-csdwp-analytics.php:42
+#: includes/class-csdwp-analytics.php:201
+msgid "Donation analytics"
+msgstr "Статистика пожертвований"
+
+#: includes/class-csdwp-analytics.php:53
+msgid "Analytics"
+msgstr "Статистика"
+
+#: includes/class-csdwp-analytics.php:74
+msgid "Last 7 days"
+msgstr "Последние 7 дней"
+
+#: includes/class-csdwp-analytics.php:75
+msgid "Last 30 days"
+msgstr "Последние 30 дней"
+
+#: includes/class-csdwp-analytics.php:76
+msgid "Last 90 days"
+msgstr "Последние 90 дней"
+
+#: includes/class-csdwp-analytics.php:77
+msgid "Last 12 months"
+msgstr "Последние 12 месяцев"
+
+#: includes/class-csdwp-analytics.php:202
+msgid "Period"
+msgstr "Период"
+
+#: includes/class-csdwp-analytics.php:211
+msgid ""
+"Follow-up emails are off, so people who leave the checkout get no reminder."
+msgstr ""
+"Письма-напоминания выключены, поэтому те, кто ушёл со страницы оформления, "
+"их не получают."
+
+#: includes/class-csdwp-analytics.php:212
+msgid "Turn them on in the Follow-ups settings"
+msgstr "Включить в настройках «Напоминания»"
+
+#: includes/class-csdwp-analytics.php:219
+msgid "People who added a donation"
+msgstr "Добавили пожертвование (человек)"
+
+#. translators: %s: number of donations.
+#: includes/class-csdwp-analytics.php:222
+#, php-format
+msgid "%s donation added to the cart"
+msgid_plural "%s donations added to the cart"
+msgstr[0] "%s пожертвование добавлено в корзину"
+msgstr[1] "%s пожертвования добавлено в корзину"
+msgstr[2] "%s пожертвований добавлено в корзину"
+
+#: includes/class-csdwp-analytics.php:225
+msgid "People who donated"
+msgstr "Пожертвовали (человек)"
+
+#. translators: %s: percentage.
+#: includes/class-csdwp-analytics.php:228
+#, php-format
+msgid "%s of those who added one"
+msgstr "%s от числа добавивших"
+
+#: includes/class-csdwp-analytics.php:231
+#: includes/class-csdwp-analytics.php:253
+#: includes/class-csdwp-analytics.php:355
+#: includes/class-csdwp-analytics.php:412
+msgid "Donated"
+msgstr "Пожертвовано"
+
+#: includes/class-csdwp-analytics.php:233
+msgid "First payments only, without renewals"
+msgstr "Только первые платежи, без продлений"
+
+#: includes/class-csdwp-analytics.php:236
+msgid "Won back by follow-ups"
+msgstr "Возвращено напоминаниями"
+
+#. translators: 1: number of donations won back, 2: number of people reminded.
+#: includes/class-csdwp-analytics.php:239
+#, php-format
+msgid "%1$s of %2$s reminded donations"
+msgstr "%1$s из %2$s пожертвований с напоминанием"
+
+#: includes/class-csdwp-analytics.php:246
+msgid "Where people stop"
+msgstr "Где люди останавливаются"
+
+#: includes/class-csdwp-analytics.php:250
+#: includes/class-csdwp-analytics.php:387
+#: includes/class-csdwp-analytics.php:412
+#: includes/class-csdwp-analytics.php:473
+msgid "Added to cart"
+msgstr "Добавлено в корзину"
+
+#: includes/class-csdwp-analytics.php:251
+#: includes/class-csdwp-analytics.php:473
+msgid "Opened checkout"
+msgstr "Открыто оформление"
+
+#: includes/class-csdwp-analytics.php:252
+#: includes/class-csdwp-analytics.php:471
+msgid "Entered email"
+msgstr "Указан email"
+
+#: includes/class-csdwp-analytics.php:259
+#: includes/class-csdwp-followups.php:131
+msgid "Follow-up emails"
+msgstr "Письма-напоминания"
+
+#: includes/class-csdwp-analytics.php:263
+msgid "Donations reminded"
+msgstr "Напомнили о пожертвованиях"
+
+#: includes/class-csdwp-analytics.php:264
+msgid "Clicked the email"
+msgstr "Перешли из письма"
+
+#: includes/class-csdwp-analytics.php:265
+msgid "Donated after it"
+msgstr "Пожертвовали после него"
+
+#. translators: %s: number of emails.
+#: includes/class-csdwp-analytics.php:272
+#: includes/class-csdwp-analytics.php:495
+#, php-format
+msgid "%s email sent"
+msgid_plural "%s emails sent"
+msgstr[0] "%s письмо отправлено"
+msgstr[1] "%s письма отправлено"
+msgstr[2] "%s писем отправлено"
+
+#: includes/class-csdwp-analytics.php:279
+msgid "Donations added to the cart"
+msgstr "Пожертвования, добавленные в корзину"
+
+#: includes/class-csdwp-analytics.php:284
+msgid "By amount"
+msgstr "По сумме"
+
+#: includes/class-csdwp-analytics.php:289
+msgid "Latest unfinished donations"
+msgstr "Последние незавершённые пожертвования"
+
+#. translators: %s: date.
+#: includes/class-csdwp-analytics.php:296
+#, php-format
+msgid ""
+"Counting since %s. Everything on this page is about donations first added in"
+" the chosen period."
+msgstr ""
+"Подсчёт ведётся с %s. Все данные на этой странице относятся к "
+"пожертвованиям, впервые добавленным в выбранный период."
+
+#: includes/class-csdwp-analytics.php:342
+msgid "No donations were added to a cart in this period yet."
+msgstr "За этот период пожертвования в корзину ещё не добавляли."
+
+#: includes/class-csdwp-analytics.php:356
+msgid "Not finished"
+msgstr "Не завершено"
+
+#: includes/class-csdwp-analytics.php:385
+msgid "Show as a table"
+msgstr "Показать таблицей"
+
+#: includes/class-csdwp-analytics.php:387
+msgid "Date"
+msgstr "Дата"
+
+#: includes/class-csdwp-analytics.php:407
+#: includes/class-csdwp-analytics.php:436
+msgid "Nothing here yet."
+msgstr "Здесь пока ничего нет."
+
+#: includes/class-csdwp-analytics.php:412
+#: includes/class-csdwp-analytics.php:441
+#: includes/class-csdwp-followups.php:649
+msgid "Amount"
+msgstr "Сумма"
+
+#: includes/class-csdwp-analytics.php:412
+msgid "Finished"
+msgstr "Завершено"
+
+#: includes/class-csdwp-analytics.php:441
+#: includes/class-csdwp-followups.php:653
+msgid "Added"
+msgstr "Добавлено"
+
+#: includes/class-csdwp-analytics.php:441
+msgid "How far"
+msgstr "Этап"
+
+#: includes/class-csdwp-analytics.php:441
+#: includes/class-csdwp-followups.php:645
+msgid "Email"
+msgstr "Email"
+
+#: includes/class-csdwp-analytics.php:441
+msgid "Follow-up"
+msgstr "Напоминание"
+
+#: includes/class-csdwp-analytics.php:465
+msgid "Ordered, waiting for payment"
+msgstr "Заказ оформлен, ожидается оплата"
+
+#: includes/class-csdwp-analytics.php:468
+msgid "Removed from cart"
+msgstr "Удалено из корзины"
+
+#: includes/class-csdwp-analytics.php:484
+msgid "Said no at checkout"
+msgstr "Отказ при оформлении"
+
+#: includes/class-csdwp-analytics.php:485
+msgid "Unsubscribed"
+msgstr "Отписка"
+
+#: includes/class-csdwp-analytics.php:486
+msgid "Donated another time"
+msgstr "Пожертвование сделано в другой раз"
+
+#: includes/class-csdwp-analytics.php:487
+msgid "Reminded about another donation"
+msgstr "Напомнили о другом пожертвовании"
+
+#: includes/class-csdwp-analytics.php:488
+msgid "Could not be sent"
+msgstr "Не удалось отправить"
+
+#: includes/class-csdwp-analytics.php:499
+msgid "Planned"
+msgstr "Запланировано"
+
+#: includes/class-csdwp-email-reminder.php:28
+msgid "Donation reminder"
+msgstr "Напоминание о пожертвовании"
+
+#: includes/class-csdwp-followups.php:57
+msgid "Your {amount} donation is waiting"
+msgstr "Ваше пожертвование на {amount} ждёт вас"
+
+#: includes/class-csdwp-followups.php:58
+msgid ""
+"You were about to send a donation but didn't finish. If you'd still like to,"
+" it's ready for you and only takes a minute."
+msgstr ""
+"Вы собирались сделать пожертвование, но не завершили его. Если желание "
+"осталось, всё готово и займёт всего минуту."
+
+#: includes/class-csdwp-followups.php:61
+msgid "Still want to support {site_title}?"
+msgstr "Всё ещё хотите поддержать {site_title}?"
+
+#: includes/class-csdwp-followups.php:62
+msgid ""
+"Your donation is still ready if you'd like to finish it. This is the last "
+"reminder we'll send about it."
+msgstr ""
+"Ваше пожертвование всё ещё можно завершить. Это последнее напоминание о нём."
+
+#: includes/class-csdwp-followups.php:63
+msgid "Finish my donation"
+msgstr "Завершить пожертвование"
+
+#: includes/class-csdwp-followups.php:125
+msgid "Follow-ups"
+msgstr "Напоминания"
+
+#: includes/class-csdwp-followups.php:127
+msgid ""
+"Email a reminder to people who typed their email at checkout but left "
+"without finishing the donation. The button in the email brings their "
+"donation back."
+msgstr ""
+"Отправляйте напоминание тем, кто указал email при оформлении, но ушёл, не "
+"завершив пожертвование. Кнопка в письме вернёт их пожертвование."
+
+#: includes/class-csdwp-followups.php:132
+msgid "Send reminders for unfinished donations"
+msgstr "Отправлять напоминания о незавершённых пожертвованиях"
+
+#: includes/class-csdwp-followups.php:138
+msgid "At checkout"
+msgstr "При оформлении"
+
+#: includes/class-csdwp-followups.php:139
+msgid ""
+"Some countries require asking first. If you are not sure, use the checkbox."
+msgstr ""
+"В некоторых странах нужно сначала спросить согласие. Если не уверены, "
+"выберите флажок."
+
+#: includes/class-csdwp-followups.php:144
+msgid "Show a note with a \"No thanks\" link"
+msgstr "Показывать примечание со ссылкой «Нет, спасибо»"
+
+#: includes/class-csdwp-followups.php:145
+msgid "Ask with a checkbox, email only those who tick it"
+msgstr "Спрашивать с помощью флажка и писать только тем, кто его отметил"
+
+#: includes/class-csdwp-followups.php:149
+msgid "First email after (hours)"
+msgstr "Первое письмо через (часов)"
+
+#: includes/class-csdwp-followups.php:150
+msgid "Counted from the donor's last visit to the checkout."
+msgstr "Считается от последнего посещения страницы оформления."
+
+#: includes/class-csdwp-followups.php:157
+msgid "First email subject"
+msgstr "Тема первого письма"
+
+#: includes/class-csdwp-followups.php:158
+msgid "You can use {amount} and {site_title} in subjects and messages."
+msgstr "В темах и сообщениях можно использовать {amount} и {site_title}."
+
+#: includes/class-csdwp-followups.php:164
+msgid "First email message"
+msgstr "Текст первого письма"
+
+#: includes/class-csdwp-followups.php:170
+msgid "Second email"
+msgstr "Второе письмо"
+
+#: includes/class-csdwp-followups.php:171
+msgid "Send one more reminder if they still haven't donated"
+msgstr "Отправить ещё одно напоминание, если пожертвования всё ещё нет"
+
+#: includes/class-csdwp-followups.php:177
+msgid "Second email after (hours)"
+msgstr "Второе письмо через (часов)"
+
+#: includes/class-csdwp-followups.php:178
+msgid "Counted from the first email."
+msgstr "Считается от первого письма."
+
+#: includes/class-csdwp-followups.php:185
+msgid "Second email subject"
+msgstr "Тема второго письма"
+
+#: includes/class-csdwp-followups.php:191
+msgid "Second email message"
+msgstr "Текст второго письма"
+
+#: includes/class-csdwp-followups.php:197
+msgid "Button text"
+msgstr "Текст кнопки"
+
+#: includes/class-csdwp-followups.php:203
+msgid "Delete emails after (days)"
+msgstr "Удалять адреса через (дней)"
+
+#: includes/class-csdwp-followups.php:204
+msgid ""
+"Addresses of people who never finished are deleted after this time. The "
+"statistics stay."
+msgstr ""
+"Адреса тех, кто не завершил пожертвование, удаляются по истечении этого "
+"срока. Статистика сохраняется."
+
+#: includes/class-csdwp-followups.php:214
+msgid "Try it"
+msgstr "Проверить"
+
+#: includes/class-csdwp-followups.php:236
+msgid "Send me the emails"
+msgstr "Отправить письма мне"
+
+#. translators: %s: email address.
+#: includes/class-csdwp-followups.php:241
+#, php-format
+msgid "Sends the saved version to %s. Save your changes first."
+msgstr "Отправляет сохранённую версию на %s. Сначала сохраните изменения."
+
+#: includes/class-csdwp-followups.php:244
+msgid "See donation analytics"
+msgstr "Посмотреть статистику пожертвований"
+
+#: includes/class-csdwp-followups.php:266
+msgid "The email could not be sent. Check your site's email setup."
+msgstr "Не удалось отправить письмо. Проверьте настройки почты на сайте."
+
+#: includes/class-csdwp-followups.php:294
+msgid "Sent. Check your inbox."
+msgstr "Отправлено. Проверьте почту."
+
+#: includes/class-csdwp-followups.php:315
+msgid "If you don't finish, we may email you a reminder about this donation."
+msgstr ""
+"Если вы не завершите оформление, мы можем прислать напоминание об этом "
+"пожертвовании на email."
+
+#: includes/class-csdwp-followups.php:316
+msgid "No thanks"
+msgstr "Нет, спасибо"
+
+#: includes/class-csdwp-followups.php:317
+msgid "OK, no reminders."
+msgstr "Хорошо, без напоминаний."
+
+#: includes/class-csdwp-followups.php:318
+msgid "Email me a reminder if I don't finish this donation"
+msgstr "Напомнить мне по email, если я не завершу это пожертвование"
+
+#: includes/class-csdwp-followups.php:531
+#: includes/class-csdwp-followups.php:547
+msgid "This link no longer works"
+msgstr "Эта ссылка больше не работает"
+
+#: includes/class-csdwp-followups.php:531
+msgid "You can still donate from our website."
+msgstr "Вы по-прежнему можете сделать пожертвование на нашем сайте."
+
+#: includes/class-csdwp-followups.php:534
+msgid "Thank you!"
+msgstr "Спасибо!"
+
+#: includes/class-csdwp-followups.php:534
+msgid "We already have this donation, so there is nothing left to do."
+msgstr "Мы уже получили это пожертвование, больше ничего делать не нужно."
+
+#: includes/class-csdwp-followups.php:571
+#: includes/class-csdwp-followups.php:582
+msgid "No more reminders"
+msgstr "Больше никаких напоминаний"
+
+#: includes/class-csdwp-followups.php:571
+msgid "We have no reminders planned for you."
+msgstr "Для вас не запланировано напоминаний."
+
+#: includes/class-csdwp-followups.php:575
+msgid "Stop donation reminders?"
+msgstr "Отключить напоминания о пожертвованиях?"
+
+#: includes/class-csdwp-followups.php:576
+msgid "We will not email you about unfinished donations again."
+msgstr "Мы больше не будем писать вам о незавершённых пожертвованиях."
+
+#: includes/class-csdwp-followups.php:577
+#: templates/emails/donation-reminder.php:52
+#: templates/emails/plain/donation-reminder.php:26
+msgid "Stop reminders"
+msgstr "Отключить напоминания"
+
+#: includes/class-csdwp-followups.php:582
+msgid "Done. We will not email you about unfinished donations again."
+msgstr "Готово. Мы больше не будем писать вам о незавершённых пожертвованиях."
+
+#: includes/class-csdwp-followups.php:609
+#: includes/class-csdwp-followups.php:623
+#: includes/class-csdwp-followups.php:641
+msgid "Unfinished donations"
+msgstr "Незавершённые пожертвования"
+
+#: includes/class-csdwp-followups.php:657
+msgid "Message"
+msgstr "Сообщение"
+
+#: includes/class-csdwp-followups.php:693
+msgid ""
+"When you start a donation, we record the amount and how far you got. If you "
+"type your email at checkout and don't finish, we may use it to send you up "
+"to two reminders. Every reminder has a link to stop them, and addresses from"
+" unfinished donations are deleted after a limited time."
+msgstr ""
+"Когда вы начинаете пожертвование, мы сохраняем сумму и этап, до которого вы "
+"дошли. Если вы укажете email при оформлении и не завершите его, мы можем "
+"отправить вам не более двух напоминаний. В каждом есть ссылка для отказа, а "
+"адреса из незавершённых пожертвований удаляются через ограниченное время."
 
 #: includes/class-csdwp-illustrations.php:26
 msgid "Steaming coffee"
@@ -66,6 +550,118 @@ msgstr "Пицца"
 #: includes/class-csdwp-illustrations.php:46
 msgid "Red sports car"
 msgstr "Красный спорткар"
+
+#: includes/class-csdwp-license.php:133 includes/class-csdwp-license.php:145
+msgid "License"
+msgstr "Лицензия"
+
+#: includes/class-csdwp-license.php:147
+msgid ""
+"Activate your license key to get Pro updates and support. Pro features keep "
+"working without an active license."
+msgstr ""
+"Активируйте лицензионный ключ, чтобы получать обновления и поддержку Pro. "
+"Функции Pro работают и без активной лицензии."
+
+#: includes/class-csdwp-license.php:151
+msgid "License key"
+msgstr "Лицензионный ключ"
+
+#: includes/class-csdwp-license.php:170
+msgid "Active"
+msgstr "Активна"
+
+#: includes/class-csdwp-license.php:171
+msgid "Payment problem: renew soon to keep updates"
+msgstr "Проблема с оплатой: продлите лицензию, чтобы не потерять обновления"
+
+#: includes/class-csdwp-license.php:172
+msgid "Expired: renew to get updates and support"
+msgstr "Истекла: продлите, чтобы получать обновления и поддержку"
+
+#: includes/class-csdwp-license.php:173
+msgid "Suspended"
+msgstr "Приостановлена"
+
+#: includes/class-csdwp-license.php:174
+msgid "Revoked"
+msgstr "Отозвана"
+
+#: includes/class-csdwp-license.php:175
+msgid "Disabled"
+msgstr "Отключена"
+
+#: includes/class-csdwp-license.php:176
+msgid "Not activated"
+msgstr "Не активирована"
+
+#: includes/class-csdwp-license.php:193
+msgid "This copy of Pro is not connected to a licensing server."
+msgstr "Эта копия Pro не подключена к серверу лицензий."
+
+#. translators: %s: last four characters of the license key.
+#: includes/class-csdwp-license.php:206
+#, php-format
+msgid "Key ending in %s"
+msgstr "Ключ, оканчивающийся на %s"
+
+#. translators: %s: plan name.
+#: includes/class-csdwp-license.php:214
+#, php-format
+msgid "Plan: %s"
+msgstr "Тариф: %s"
+
+#. translators: %s: date.
+#: includes/class-csdwp-license.php:220
+#, php-format
+msgid "Renews or expires on %s"
+msgstr "Продлевается или истекает %s"
+
+#. translators: 1: sites in use, 2: site limit.
+#: includes/class-csdwp-license.php:226
+#, php-format
+msgid "Sites: %1$s of %2$s"
+msgstr "Сайты: %1$s из %2$s"
+
+#: includes/class-csdwp-license.php:232
+msgid "Check now"
+msgstr "Проверить сейчас"
+
+#: includes/class-csdwp-license.php:233
+msgid "Deactivate on this site"
+msgstr "Деактивировать на этом сайте"
+
+#: includes/class-csdwp-license.php:237
+msgid "Activate"
+msgstr "Активировать"
+
+#: includes/class-csdwp-license.php:239
+msgid "Leave the field empty to activate the key you used before."
+msgstr ""
+"Оставьте поле пустым, чтобы активировать ключ, который вы использовали "
+"ранее."
+
+#. translators: %s: link to the customer account.
+#: includes/class-csdwp-license.php:249
+#, php-format
+msgid "Find your key and downloads in %s."
+msgstr "Ваш ключ и загрузки находятся в %s."
+
+#: includes/class-csdwp-license.php:250
+msgid "your Bigloop account"
+msgstr "вашем аккаунте Bigloop"
+
+#: includes/class-csdwp-license.php:278
+msgid "License activated. Pro updates are on."
+msgstr "Лицензия активирована. Обновления Pro включены."
+
+#: includes/class-csdwp-license.php:281
+msgid "License deactivated on this site."
+msgstr "Лицензия деактивирована на этом сайте."
+
+#: includes/class-csdwp-license.php:285
+msgid "License checked."
+msgstr "Лицензия проверена."
 
 #: includes/class-csdwp-pro.php:77
 msgid "Choose an image or GIF"
@@ -180,128 +776,6 @@ msgstr "Это целая пицца!"
 msgid "Whoa, that's a sports car!"
 msgstr "Ого, это же спорткар!"
 
-#. Plugin URI of the plugin
-#: coffee-snack-donations-pro.php
-msgid "https://bigloop.dev/donations-pro"
-msgstr "https://bigloop.dev/donations-pro"
-
-#. Author URI of the plugin
-#: coffee-snack-donations-pro.php
-msgid "https://bigloop.dev/"
-msgstr "https://bigloop.dev/"
-
-#: includes/class-csdwp-license.php:133 includes/class-csdwp-license.php:145
-msgid "License"
-msgstr "Лицензия"
-
-#: includes/class-csdwp-license.php:147
-msgid ""
-"Activate your license key to get Pro updates and support. Pro features keep "
-"working without an active license."
-msgstr ""
-"Активируйте лицензионный ключ, чтобы получать обновления и поддержку Pro. "
-"Функции Pro работают и без активной лицензии."
-
-#: includes/class-csdwp-license.php:151
-msgid "License key"
-msgstr "Лицензионный ключ"
-
-#: includes/class-csdwp-license.php:170
-msgid "Active"
-msgstr "Активна"
-
-#: includes/class-csdwp-license.php:171
-msgid "Payment problem: renew soon to keep updates"
-msgstr "Проблема с оплатой: продлите лицензию, чтобы не потерять обновления"
-
-#: includes/class-csdwp-license.php:172
-msgid "Expired: renew to get updates and support"
-msgstr "Истекла: продлите, чтобы получать обновления и поддержку"
-
-#: includes/class-csdwp-license.php:173
-msgid "Suspended"
-msgstr "Приостановлена"
-
-#: includes/class-csdwp-license.php:174
-msgid "Revoked"
-msgstr "Отозвана"
-
-#: includes/class-csdwp-license.php:175
-msgid "Disabled"
-msgstr "Отключена"
-
-#: includes/class-csdwp-license.php:176
-msgid "Not activated"
-msgstr "Не активирована"
-
-#: includes/class-csdwp-license.php:193
-msgid "This copy of Pro is not connected to a licensing server."
-msgstr "Эта копия Pro не подключена к серверу лицензий."
-
-#. translators: %s: last four characters of the license key.
-#: includes/class-csdwp-license.php:206
-#, php-format
-msgid "Key ending in %s"
-msgstr "Ключ, оканчивающийся на %s"
-
-#. translators: %s: plan name.
-#: includes/class-csdwp-license.php:214
-#, php-format
-msgid "Plan: %s"
-msgstr "Тариф: %s"
-
-#. translators: %s: date.
-#: includes/class-csdwp-license.php:220
-#, php-format
-msgid "Renews or expires on %s"
-msgstr "Продлевается или истекает %s"
-
-#. translators: 1: sites in use, 2: site limit.
-#: includes/class-csdwp-license.php:226
-#, php-format
-msgid "Sites: %1$s of %2$s"
-msgstr "Сайты: %1$s из %2$s"
-
-#: includes/class-csdwp-license.php:232
-msgid "Check now"
-msgstr "Проверить сейчас"
-
-#: includes/class-csdwp-license.php:233
-msgid "Deactivate on this site"
-msgstr "Деактивировать на этом сайте"
-
-#: includes/class-csdwp-license.php:237
-msgid "Activate"
-msgstr "Активировать"
-
-#: includes/class-csdwp-license.php:239
-msgid "Leave the field empty to activate the key you used before."
-msgstr ""
-"Оставьте поле пустым, чтобы активировать ключ, который вы использовали "
-"ранее."
-
-#. translators: %s: link to the customer account.
-#: includes/class-csdwp-license.php:249
-#, php-format
-msgid "Find your key and downloads in %s."
-msgstr "Ваш ключ и загрузки находятся в %s."
-
-#: includes/class-csdwp-license.php:250
-msgid "your Bigloop account"
-msgstr "вашем аккаунте Bigloop"
-
-#: includes/class-csdwp-license.php:278
-msgid "License activated. Pro updates are on."
-msgstr "Лицензия активирована. Обновления Pro включены."
-
-#: includes/class-csdwp-license.php:281
-msgid "License deactivated on this site."
-msgstr "Лицензия деактивирована на этом сайте."
-
-#: includes/class-csdwp-license.php:285
-msgid "License checked."
-msgstr "Лицензия проверена."
-
 #: includes/lib/class-license-client.php:119
 msgid "Enter your license key."
 msgstr "Введите лицензионный ключ."
@@ -318,3 +792,10 @@ msgstr "Для этой версии нет списка изменений."
 msgid "Your license does not include this update. Renew it in your account."
 msgstr ""
 "Ваша лицензия не включает это обновление. Продлите её в своём аккаунте."
+
+#: templates/emails/donation-reminder.php:51
+#: templates/emails/plain/donation-reminder.php:25
+msgid "You got this email because you entered your address at our checkout."
+msgstr ""
+"Вы получили это письмо, потому что указали свой адрес при оформлении на "
+"нашем сайте."

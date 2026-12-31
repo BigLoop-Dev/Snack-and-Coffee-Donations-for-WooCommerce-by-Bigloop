@@ -1,10 +1,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Coffee & Snack Donations Pro 0.2.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18T20:54:41+00:00\n"
-"PO-Revision-Date: 2026-12-18 12:00+0000\n"
+"Project-Id-Version: Coffee & Snack Donations Pro 0.3.0\n"
+"Report-Msgid-Bugs-To: https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop/issues\n"
+"POT-Creation-Date: 2026-12-31T04:37:26+00:00\n"
+"PO-Revision-Date: 2026-12-31 12:00+0000\n"
 "Last-Translator: Bigloop\n"
 "Language-Team: Armenian\n"
 "Language: hy\n"
@@ -15,33 +15,520 @@ msgstr ""
 "X-Domain: coffee-snack-donations-pro\n"
 
 #. Plugin Name of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:3
 msgid "Coffee & Snack Donations Pro"
 msgstr "Coffee & Snack Donations Pro"
 
+#. Plugin URI of the plugin
+#: coffee-snack-donations-pro.php:4
+msgid "https://bigloop.dev/donations-pro"
+msgstr "https://bigloop.dev/donations-pro"
+
 #. Description of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:5
 msgid ""
 "Animated illustrations for Coffee & Snack Donations: steaming coffee, a "
 "bagel being bitten, donut, burger, pizza and a red sports car, chosen by "
-"donation amount."
+"donation amount. Plus donation analytics and follow-up emails for unfinished"
+" donations."
 msgstr ""
-"Անիմացիոն նկարազարդումներ Coffee & Snack Donations-ի համար՝ գոլորշիացող "
-"սուրճ, կծվող բագել, պոնչիկ, բուրգեր, պիցցա և կարմիր սպորտային մեքենա՝ "
-"ընտրված ըստ նվիրատվության գումարի։"
+"Շարժվող նկարազարդումներ Coffee & Snack Donations-ի համար՝ գոլորշի արձակող "
+"սուրճ, կծված բեյգլ, դոնաթ, բուրգեր, պիցցա և կարմիր սպորտային մեքենա՝ ըստ "
+"նվիրատվության գումարի։ Ինչպես նաև նվիրատվությունների վիճակագրություն և "
+"հիշեցման նամակներ անավարտ նվիրատվությունների համար։"
 
 #. Author of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:10
 msgid "Bigloop"
 msgstr "Bigloop"
 
-#: coffee-snack-donations-pro.php:51
+#. Author URI of the plugin
+#: coffee-snack-donations-pro.php:11
+msgid "https://bigloop.dev/"
+msgstr "https://bigloop.dev/"
+
+#: coffee-snack-donations-pro.php:74
 msgid ""
 "Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for "
 "WooCommerce plugin to be active."
 msgstr ""
 "Coffee & Snack Donations Pro-ի համար անհրաժեշտ է, որ անվճար Coffee & Snack "
 "Donations for WooCommerce պլագինն ակտիվ լինի։"
+
+#: includes/class-csdwp-analytics.php:42
+#: includes/class-csdwp-analytics.php:201
+msgid "Donation analytics"
+msgstr "Նվիրատվությունների վիճակագրություն"
+
+#: includes/class-csdwp-analytics.php:53
+msgid "Analytics"
+msgstr "Վիճակագրություն"
+
+#: includes/class-csdwp-analytics.php:74
+msgid "Last 7 days"
+msgstr "Վերջին 7 օրը"
+
+#: includes/class-csdwp-analytics.php:75
+msgid "Last 30 days"
+msgstr "Վերջին 30 օրը"
+
+#: includes/class-csdwp-analytics.php:76
+msgid "Last 90 days"
+msgstr "Վերջին 90 օրը"
+
+#: includes/class-csdwp-analytics.php:77
+msgid "Last 12 months"
+msgstr "Վերջին 12 ամիսը"
+
+#: includes/class-csdwp-analytics.php:202
+msgid "Period"
+msgstr "Ժամանակահատված"
+
+#: includes/class-csdwp-analytics.php:211
+msgid ""
+"Follow-up emails are off, so people who leave the checkout get no reminder."
+msgstr ""
+"Հիշեցման նամակներն անջատված են, ուստի վճարման էջից հեռացողները հիշեցում չեն "
+"ստանում։"
+
+#: includes/class-csdwp-analytics.php:212
+msgid "Turn them on in the Follow-ups settings"
+msgstr "Միացնել «Հիշեցումներ» բաժնի կարգավորումներում"
+
+#: includes/class-csdwp-analytics.php:219
+msgid "People who added a donation"
+msgstr "Նվիրատվություն ավելացրած մարդիկ"
+
+#. translators: %s: number of donations.
+#: includes/class-csdwp-analytics.php:222
+#, php-format
+msgid "%s donation added to the cart"
+msgid_plural "%s donations added to the cart"
+msgstr[0] "%s նվիրատվություն ավելացվել է զամբյուղ"
+msgstr[1] "%s նվիրատվություն ավելացվել է զամբյուղ"
+
+#: includes/class-csdwp-analytics.php:225
+msgid "People who donated"
+msgstr "Նվիրաբերած մարդիկ"
+
+#. translators: %s: percentage.
+#: includes/class-csdwp-analytics.php:228
+#, php-format
+msgid "%s of those who added one"
+msgstr "ավելացրածների %s-ը"
+
+#: includes/class-csdwp-analytics.php:231
+#: includes/class-csdwp-analytics.php:253
+#: includes/class-csdwp-analytics.php:355
+#: includes/class-csdwp-analytics.php:412
+msgid "Donated"
+msgstr "Նվիրաբերվել է"
+
+#: includes/class-csdwp-analytics.php:233
+msgid "First payments only, without renewals"
+msgstr "Միայն առաջին վճարումները՝ առանց երկարաձգումների"
+
+#: includes/class-csdwp-analytics.php:236
+msgid "Won back by follow-ups"
+msgstr "Վերադարձվել է հիշեցումներով"
+
+#. translators: 1: number of donations won back, 2: number of people reminded.
+#: includes/class-csdwp-analytics.php:239
+#, php-format
+msgid "%1$s of %2$s reminded donations"
+msgstr "Հիշեցված %2$s նվիրատվությունից %1$s-ը"
+
+#: includes/class-csdwp-analytics.php:246
+msgid "Where people stop"
+msgstr "Որտեղ են մարդիկ կանգ առնում"
+
+#: includes/class-csdwp-analytics.php:250
+#: includes/class-csdwp-analytics.php:387
+#: includes/class-csdwp-analytics.php:412
+#: includes/class-csdwp-analytics.php:473
+msgid "Added to cart"
+msgstr "Ավելացվել է զամբյուղ"
+
+#: includes/class-csdwp-analytics.php:251
+#: includes/class-csdwp-analytics.php:473
+msgid "Opened checkout"
+msgstr "Բացվել է վճարման էջը"
+
+#: includes/class-csdwp-analytics.php:252
+#: includes/class-csdwp-analytics.php:471
+msgid "Entered email"
+msgstr "Մուտքագրվել է էլ. հասցեն"
+
+#: includes/class-csdwp-analytics.php:259
+#: includes/class-csdwp-followups.php:131
+msgid "Follow-up emails"
+msgstr "Հիշեցման նամակներ"
+
+#: includes/class-csdwp-analytics.php:263
+msgid "Donations reminded"
+msgstr "Հիշեցված նվիրատվություններ"
+
+#: includes/class-csdwp-analytics.php:264
+msgid "Clicked the email"
+msgstr "Սեղմել են նամակի հղումը"
+
+#: includes/class-csdwp-analytics.php:265
+msgid "Donated after it"
+msgstr "Նվիրաբերել են դրանից հետո"
+
+#. translators: %s: number of emails.
+#: includes/class-csdwp-analytics.php:272
+#: includes/class-csdwp-analytics.php:495
+#, php-format
+msgid "%s email sent"
+msgid_plural "%s emails sent"
+msgstr[0] "%s նամակ ուղարկված է"
+msgstr[1] "%s նամակ ուղարկված է"
+
+#: includes/class-csdwp-analytics.php:279
+msgid "Donations added to the cart"
+msgstr "Զամբյուղ ավելացված նվիրատվություններ"
+
+#: includes/class-csdwp-analytics.php:284
+msgid "By amount"
+msgstr "Ըստ գումարի"
+
+#: includes/class-csdwp-analytics.php:289
+msgid "Latest unfinished donations"
+msgstr "Վերջին անավարտ նվիրատվությունները"
+
+#. translators: %s: date.
+#: includes/class-csdwp-analytics.php:296
+#, php-format
+msgid ""
+"Counting since %s. Everything on this page is about donations first added in"
+" the chosen period."
+msgstr ""
+"Հաշվարկը սկսվել է %s-ից։ Այս էջի բոլոր տվյալները վերաբերում են ընտրված "
+"ժամանակահատվածում առաջին անգամ ավելացված նվիրատվություններին։"
+
+#: includes/class-csdwp-analytics.php:342
+msgid "No donations were added to a cart in this period yet."
+msgstr "Այս ժամանակահատվածում դեռ ոչ մի նվիրատվություն չի ավելացվել զամբյուղ։"
+
+#: includes/class-csdwp-analytics.php:356
+msgid "Not finished"
+msgstr "Անավարտ"
+
+#: includes/class-csdwp-analytics.php:385
+msgid "Show as a table"
+msgstr "Ցույց տալ աղյուսակով"
+
+#: includes/class-csdwp-analytics.php:387
+msgid "Date"
+msgstr "Ամսաթիվ"
+
+#: includes/class-csdwp-analytics.php:407
+#: includes/class-csdwp-analytics.php:436
+msgid "Nothing here yet."
+msgstr "Այստեղ դեռ ոչինչ չկա։"
+
+#: includes/class-csdwp-analytics.php:412
+#: includes/class-csdwp-analytics.php:441
+#: includes/class-csdwp-followups.php:649
+msgid "Amount"
+msgstr "Գումար"
+
+#: includes/class-csdwp-analytics.php:412
+msgid "Finished"
+msgstr "Ավարտված"
+
+#: includes/class-csdwp-analytics.php:441
+#: includes/class-csdwp-followups.php:653
+msgid "Added"
+msgstr "Ավելացվել է"
+
+#: includes/class-csdwp-analytics.php:441
+msgid "How far"
+msgstr "Որտեղ է հասել"
+
+#: includes/class-csdwp-analytics.php:441
+#: includes/class-csdwp-followups.php:645
+msgid "Email"
+msgstr "Էլ. հասցե"
+
+#: includes/class-csdwp-analytics.php:441
+msgid "Follow-up"
+msgstr "Հիշեցում"
+
+#: includes/class-csdwp-analytics.php:465
+msgid "Ordered, waiting for payment"
+msgstr "Պատվիրված է, սպասում է վճարման"
+
+#: includes/class-csdwp-analytics.php:468
+msgid "Removed from cart"
+msgstr "Հեռացվել է զամբյուղից"
+
+#: includes/class-csdwp-analytics.php:484
+msgid "Said no at checkout"
+msgstr "Հրաժարվել է վճարման էջում"
+
+#: includes/class-csdwp-analytics.php:485
+msgid "Unsubscribed"
+msgstr "Հրաժարվել է հիշեցումներից"
+
+#: includes/class-csdwp-analytics.php:486
+msgid "Donated another time"
+msgstr "Նվիրաբերել է մեկ այլ անգամ"
+
+#: includes/class-csdwp-analytics.php:487
+msgid "Reminded about another donation"
+msgstr "Հիշեցվել է մեկ այլ նվիրատվության մասին"
+
+#: includes/class-csdwp-analytics.php:488
+msgid "Could not be sent"
+msgstr "Չհաջողվեց ուղարկել"
+
+#: includes/class-csdwp-analytics.php:499
+msgid "Planned"
+msgstr "Պլանավորված է"
+
+#: includes/class-csdwp-email-reminder.php:28
+msgid "Donation reminder"
+msgstr "Նվիրատվության հիշեցում"
+
+#: includes/class-csdwp-followups.php:57
+msgid "Your {amount} donation is waiting"
+msgstr "Ձեր {amount} նվիրատվությունը սպասում է"
+
+#: includes/class-csdwp-followups.php:58
+msgid ""
+"You were about to send a donation but didn't finish. If you'd still like to,"
+" it's ready for you and only takes a minute."
+msgstr ""
+"Դուք պատրաստվում էիք նվիրատվություն անել, բայց չավարտեցիք։ Եթե դեռ ցանկանում"
+" եք, այն պատրաստ է և կտևի ընդամենը մեկ րոպե։"
+
+#: includes/class-csdwp-followups.php:61
+msgid "Still want to support {site_title}?"
+msgstr "Դեռ ցանկանո՞ւմ եք աջակցել {site_title}-ին"
+
+#: includes/class-csdwp-followups.php:62
+msgid ""
+"Your donation is still ready if you'd like to finish it. This is the last "
+"reminder we'll send about it."
+msgstr ""
+"Ձեր նվիրատվությունը դեռ պատրաստ է, եթե ցանկանաք ավարտել այն։ Սա դրա մասին "
+"մեր վերջին հիշեցումն է։"
+
+#: includes/class-csdwp-followups.php:63
+msgid "Finish my donation"
+msgstr "Ավարտել նվիրատվությունը"
+
+#: includes/class-csdwp-followups.php:125
+msgid "Follow-ups"
+msgstr "Հիշեցումներ"
+
+#: includes/class-csdwp-followups.php:127
+msgid ""
+"Email a reminder to people who typed their email at checkout but left "
+"without finishing the donation. The button in the email brings their "
+"donation back."
+msgstr ""
+"Ուղարկեք հիշեցում նրանց, ովքեր վճարման էջում մուտքագրել են իրենց էլ. հասցեն,"
+" բայց հեռացել են՝ չավարտելով նվիրատվությունը։ Նամակի կոճակը վերադարձնում է "
+"նրանց նվիրատվությունը։"
+
+#: includes/class-csdwp-followups.php:132
+msgid "Send reminders for unfinished donations"
+msgstr "Ուղարկել հիշեցումներ անավարտ նվիրատվությունների մասին"
+
+#: includes/class-csdwp-followups.php:138
+msgid "At checkout"
+msgstr "Վճարման էջում"
+
+#: includes/class-csdwp-followups.php:139
+msgid ""
+"Some countries require asking first. If you are not sure, use the checkbox."
+msgstr ""
+"Որոշ երկրներում պետք է նախ հարցնել։ Եթե վստահ չեք, օգտագործեք նշման վանդակը։"
+
+#: includes/class-csdwp-followups.php:144
+msgid "Show a note with a \"No thanks\" link"
+msgstr "Ցույց տալ նշում «Ոչ, շնորհակալություն» հղումով"
+
+#: includes/class-csdwp-followups.php:145
+msgid "Ask with a checkbox, email only those who tick it"
+msgstr "Հարցնել նշման վանդակով և գրել միայն այն նշողներին"
+
+#: includes/class-csdwp-followups.php:149
+msgid "First email after (hours)"
+msgstr "Առաջին նամակը (քանի ժամ անց)"
+
+#: includes/class-csdwp-followups.php:150
+msgid "Counted from the donor's last visit to the checkout."
+msgstr "Հաշվվում է վճարման էջ նվիրատուի վերջին այցից։"
+
+#: includes/class-csdwp-followups.php:157
+msgid "First email subject"
+msgstr "Առաջին նամակի թեման"
+
+#: includes/class-csdwp-followups.php:158
+msgid "You can use {amount} and {site_title} in subjects and messages."
+msgstr ""
+"Թեմաներում և հաղորդագրություններում կարող եք օգտագործել {amount} և "
+"{site_title}։"
+
+#: includes/class-csdwp-followups.php:164
+msgid "First email message"
+msgstr "Առաջին նամակի տեքստը"
+
+#: includes/class-csdwp-followups.php:170
+msgid "Second email"
+msgstr "Երկրորդ նամակ"
+
+#: includes/class-csdwp-followups.php:171
+msgid "Send one more reminder if they still haven't donated"
+msgstr "Ուղարկել ևս մեկ հիշեցում, եթե դեռ չեն նվիրաբերել"
+
+#: includes/class-csdwp-followups.php:177
+msgid "Second email after (hours)"
+msgstr "Երկրորդ նամակը (քանի ժամ անց)"
+
+#: includes/class-csdwp-followups.php:178
+msgid "Counted from the first email."
+msgstr "Հաշվվում է առաջին նամակից։"
+
+#: includes/class-csdwp-followups.php:185
+msgid "Second email subject"
+msgstr "Երկրորդ նամակի թեման"
+
+#: includes/class-csdwp-followups.php:191
+msgid "Second email message"
+msgstr "Երկրորդ նամակի տեքստը"
+
+#: includes/class-csdwp-followups.php:197
+msgid "Button text"
+msgstr "Կոճակի տեքստը"
+
+#: includes/class-csdwp-followups.php:203
+msgid "Delete emails after (days)"
+msgstr "Ջնջել էլ. հասցեները (քանի օր անց)"
+
+#: includes/class-csdwp-followups.php:204
+msgid ""
+"Addresses of people who never finished are deleted after this time. The "
+"statistics stay."
+msgstr ""
+"Նվիրատվությունը չավարտածների հասցեները ջնջվում են այս ժամկետից հետո։ "
+"Վիճակագրությունը մնում է։"
+
+#: includes/class-csdwp-followups.php:214
+msgid "Try it"
+msgstr "Փորձարկել"
+
+#: includes/class-csdwp-followups.php:236
+msgid "Send me the emails"
+msgstr "Ուղարկել նամակներն ինձ"
+
+#. translators: %s: email address.
+#: includes/class-csdwp-followups.php:241
+#, php-format
+msgid "Sends the saved version to %s. Save your changes first."
+msgstr ""
+"Ուղարկում է պահպանված տարբերակը %s հասցեին։ Նախ պահպանեք փոփոխությունները։"
+
+#: includes/class-csdwp-followups.php:244
+msgid "See donation analytics"
+msgstr "Տեսնել նվիրատվությունների վիճակագրությունը"
+
+#: includes/class-csdwp-followups.php:266
+msgid "The email could not be sent. Check your site's email setup."
+msgstr "Չհաջողվեց ուղարկել նամակը։ Ստուգեք կայքի էլ. փոստի կարգավորումները։"
+
+#: includes/class-csdwp-followups.php:294
+msgid "Sent. Check your inbox."
+msgstr "Ուղարկված է։ Ստուգեք ձեր փոստարկղը։"
+
+#: includes/class-csdwp-followups.php:315
+msgid "If you don't finish, we may email you a reminder about this donation."
+msgstr ""
+"Եթե չավարտեք, կարող ենք այս նվիրատվության մասին հիշեցում ուղարկել ձեր էլ. "
+"հասցեին։"
+
+#: includes/class-csdwp-followups.php:316
+msgid "No thanks"
+msgstr "Ոչ, շնորհակալություն"
+
+#: includes/class-csdwp-followups.php:317
+msgid "OK, no reminders."
+msgstr "Լավ, հիշեցումներ չեն լինի։"
+
+#: includes/class-csdwp-followups.php:318
+msgid "Email me a reminder if I don't finish this donation"
+msgstr "Հիշեցնել ինձ էլ. փոստով, եթե չավարտեմ այս նվիրատվությունը"
+
+#: includes/class-csdwp-followups.php:531
+#: includes/class-csdwp-followups.php:547
+msgid "This link no longer works"
+msgstr "Այս հղումն այլևս չի գործում"
+
+#: includes/class-csdwp-followups.php:531
+msgid "You can still donate from our website."
+msgstr "Դուք դեռ կարող եք նվիրատվություն անել մեր կայքից։"
+
+#: includes/class-csdwp-followups.php:534
+msgid "Thank you!"
+msgstr "Շնորհակալությո՛ւն"
+
+#: includes/class-csdwp-followups.php:534
+msgid "We already have this donation, so there is nothing left to do."
+msgstr "Մենք արդեն ստացել ենք այս նվիրատվությունը, այլևս ոչինչ անել պետք չէ։"
+
+#: includes/class-csdwp-followups.php:571
+#: includes/class-csdwp-followups.php:582
+msgid "No more reminders"
+msgstr "Այլևս հիշեցումներ չեն լինի"
+
+#: includes/class-csdwp-followups.php:571
+msgid "We have no reminders planned for you."
+msgstr "Ձեզ համար պլանավորված հիշեցումներ չկան։"
+
+#: includes/class-csdwp-followups.php:575
+msgid "Stop donation reminders?"
+msgstr "Դադարեցնե՞լ նվիրատվության հիշեցումները"
+
+#: includes/class-csdwp-followups.php:576
+msgid "We will not email you about unfinished donations again."
+msgstr "Մենք այլևս չենք գրի ձեզ անավարտ նվիրատվությունների մասին։"
+
+#: includes/class-csdwp-followups.php:577
+#: templates/emails/donation-reminder.php:52
+#: templates/emails/plain/donation-reminder.php:26
+msgid "Stop reminders"
+msgstr "Դադարեցնել հիշեցումները"
+
+#: includes/class-csdwp-followups.php:582
+msgid "Done. We will not email you about unfinished donations again."
+msgstr "Պատրաստ է։ Մենք այլևս չենք գրի ձեզ անավարտ նվիրատվությունների մասին։"
+
+#: includes/class-csdwp-followups.php:609
+#: includes/class-csdwp-followups.php:623
+#: includes/class-csdwp-followups.php:641
+msgid "Unfinished donations"
+msgstr "Անավարտ նվիրատվություններ"
+
+#: includes/class-csdwp-followups.php:657
+msgid "Message"
+msgstr "Հաղորդագրություն"
+
+#: includes/class-csdwp-followups.php:693
+msgid ""
+"When you start a donation, we record the amount and how far you got. If you "
+"type your email at checkout and don't finish, we may use it to send you up "
+"to two reminders. Every reminder has a link to stop them, and addresses from"
+" unfinished donations are deleted after a limited time."
+msgstr ""
+"Երբ սկսում եք նվիրատվություն, մենք պահպանում ենք գումարը և այն, թե որտեղ եք "
+"հասել։ Եթե վճարման էջում մուտքագրեք ձեր էլ. հասցեն և չավարտեք, կարող ենք ձեզ"
+" ուղարկել առավելագույնը երկու հիշեցում։ Յուրաքանչյուր հիշեցում ունի դրանք "
+"դադարեցնելու հղում, իսկ անավարտ նվիրատվությունների հասցեները ջնջվում են "
+"սահմանափակ ժամանակ անց։"
 
 #: includes/class-csdwp-illustrations.php:26
 msgid "Steaming coffee"
@@ -66,6 +553,117 @@ msgstr "Պիցցա"
 #: includes/class-csdwp-illustrations.php:46
 msgid "Red sports car"
 msgstr "Կարմիր սպորտային մեքենա"
+
+#: includes/class-csdwp-license.php:133 includes/class-csdwp-license.php:145
+msgid "License"
+msgstr "Լիցենզիա"
+
+#: includes/class-csdwp-license.php:147
+msgid ""
+"Activate your license key to get Pro updates and support. Pro features keep "
+"working without an active license."
+msgstr ""
+"Ակտիվացրեք ձեր լիցենզիայի բանալին՝ Pro-ի թարմացումներ և աջակցություն "
+"ստանալու համար։ Pro հնարավորությունները աշխատում են նաև առանց ակտիվ "
+"լիցենզիայի։"
+
+#: includes/class-csdwp-license.php:151
+msgid "License key"
+msgstr "Լիցենզիայի բանալի"
+
+#: includes/class-csdwp-license.php:170
+msgid "Active"
+msgstr "Ակտիվ"
+
+#: includes/class-csdwp-license.php:171
+msgid "Payment problem: renew soon to keep updates"
+msgstr "Վճարման խնդիր․ շուտով երկարացրեք՝ թարմացումները պահպանելու համար"
+
+#: includes/class-csdwp-license.php:172
+msgid "Expired: renew to get updates and support"
+msgstr "Ժամկետանց է․ երկարացրեք՝ թարմացումներ և աջակցություն ստանալու համար"
+
+#: includes/class-csdwp-license.php:173
+msgid "Suspended"
+msgstr "Կասեցված է"
+
+#: includes/class-csdwp-license.php:174
+msgid "Revoked"
+msgstr "Չեղարկված է"
+
+#: includes/class-csdwp-license.php:175
+msgid "Disabled"
+msgstr "Անջատված է"
+
+#: includes/class-csdwp-license.php:176
+msgid "Not activated"
+msgstr "Ակտիվացված չէ"
+
+#: includes/class-csdwp-license.php:193
+msgid "This copy of Pro is not connected to a licensing server."
+msgstr "Pro-ի այս օրինակը միացված չէ լիցենզիաների սերվերին։"
+
+#. translators: %s: last four characters of the license key.
+#: includes/class-csdwp-license.php:206
+#, php-format
+msgid "Key ending in %s"
+msgstr "%s-ով ավարտվող բանալի"
+
+#. translators: %s: plan name.
+#: includes/class-csdwp-license.php:214
+#, php-format
+msgid "Plan: %s"
+msgstr "Պլան՝ %s"
+
+#. translators: %s: date.
+#: includes/class-csdwp-license.php:220
+#, php-format
+msgid "Renews or expires on %s"
+msgstr "Երկարաձգվում կամ ավարտվում է %s"
+
+#. translators: 1: sites in use, 2: site limit.
+#: includes/class-csdwp-license.php:226
+#, php-format
+msgid "Sites: %1$s of %2$s"
+msgstr "Կայքեր՝ %1$s / %2$s"
+
+#: includes/class-csdwp-license.php:232
+msgid "Check now"
+msgstr "Ստուգել հիմա"
+
+#: includes/class-csdwp-license.php:233
+msgid "Deactivate on this site"
+msgstr "Ապաակտիվացնել այս կայքում"
+
+#: includes/class-csdwp-license.php:237
+msgid "Activate"
+msgstr "Ակտիվացնել"
+
+#: includes/class-csdwp-license.php:239
+msgid "Leave the field empty to activate the key you used before."
+msgstr "Թողեք դաշտը դատարկ՝ նախկինում օգտագործված բանալին ակտիվացնելու համար։"
+
+#. translators: %s: link to the customer account.
+#: includes/class-csdwp-license.php:249
+#, php-format
+msgid "Find your key and downloads in %s."
+msgstr "Ձեր բանալին և ներբեռնումները կգտնեք այստեղ՝ %s։"
+
+#: includes/class-csdwp-license.php:250
+msgid "your Bigloop account"
+msgstr "ձեր Bigloop հաշիվը"
+
+#: includes/class-csdwp-license.php:278
+msgid "License activated. Pro updates are on."
+msgstr "Լիցենզիան ակտիվացված է։ Pro-ի թարմացումները միացված են։"
+
+#: includes/class-csdwp-license.php:281
+msgid "License deactivated on this site."
+msgstr "Լիցենզիան ապաակտիվացված է այս կայքում։"
+
+#: includes/class-csdwp-license.php:285
+msgid "License checked."
+msgstr "Լիցենզիան ստուգված է։"
 
 #: includes/class-csdwp-pro.php:77
 msgid "Choose an image or GIF"
@@ -180,127 +778,6 @@ msgstr "Սա մի ամբողջ պիցցա է։"
 msgid "Whoa, that's a sports car!"
 msgstr "Վա՜յ, սա սպորտային մեքենա է։"
 
-#. Plugin URI of the plugin
-#: coffee-snack-donations-pro.php
-msgid "https://bigloop.dev/donations-pro"
-msgstr "https://bigloop.dev/donations-pro"
-
-#. Author URI of the plugin
-#: coffee-snack-donations-pro.php
-msgid "https://bigloop.dev/"
-msgstr "https://bigloop.dev/"
-
-#: includes/class-csdwp-license.php:133 includes/class-csdwp-license.php:145
-msgid "License"
-msgstr "Լիցենզիա"
-
-#: includes/class-csdwp-license.php:147
-msgid ""
-"Activate your license key to get Pro updates and support. Pro features keep "
-"working without an active license."
-msgstr ""
-"Ակտիվացրեք ձեր լիցենզիայի բանալին՝ Pro-ի թարմացումներ և աջակցություն "
-"ստանալու համար։ Pro հնարավորությունները աշխատում են նաև առանց ակտիվ "
-"լիցենզիայի։"
-
-#: includes/class-csdwp-license.php:151
-msgid "License key"
-msgstr "Լիցենզիայի բանալի"
-
-#: includes/class-csdwp-license.php:170
-msgid "Active"
-msgstr "Ակտիվ"
-
-#: includes/class-csdwp-license.php:171
-msgid "Payment problem: renew soon to keep updates"
-msgstr "Վճարման խնդիր․ շուտով երկարացրեք՝ թարմացումները պահպանելու համար"
-
-#: includes/class-csdwp-license.php:172
-msgid "Expired: renew to get updates and support"
-msgstr "Ժամկետանց է․ երկարացրեք՝ թարմացումներ և աջակցություն ստանալու համար"
-
-#: includes/class-csdwp-license.php:173
-msgid "Suspended"
-msgstr "Կասեցված է"
-
-#: includes/class-csdwp-license.php:174
-msgid "Revoked"
-msgstr "Չեղարկված է"
-
-#: includes/class-csdwp-license.php:175
-msgid "Disabled"
-msgstr "Անջատված է"
-
-#: includes/class-csdwp-license.php:176
-msgid "Not activated"
-msgstr "Ակտիվացված չէ"
-
-#: includes/class-csdwp-license.php:193
-msgid "This copy of Pro is not connected to a licensing server."
-msgstr "Pro-ի այս օրինակը միացված չէ լիցենզիաների սերվերին։"
-
-#. translators: %s: last four characters of the license key.
-#: includes/class-csdwp-license.php:206
-#, php-format
-msgid "Key ending in %s"
-msgstr "%s-ով ավարտվող բանալի"
-
-#. translators: %s: plan name.
-#: includes/class-csdwp-license.php:214
-#, php-format
-msgid "Plan: %s"
-msgstr "Պլան՝ %s"
-
-#. translators: %s: date.
-#: includes/class-csdwp-license.php:220
-#, php-format
-msgid "Renews or expires on %s"
-msgstr "Երկարաձգվում կամ ավարտվում է %s"
-
-#. translators: 1: sites in use, 2: site limit.
-#: includes/class-csdwp-license.php:226
-#, php-format
-msgid "Sites: %1$s of %2$s"
-msgstr "Կայքեր՝ %1$s / %2$s"
-
-#: includes/class-csdwp-license.php:232
-msgid "Check now"
-msgstr "Ստուգել հիմա"
-
-#: includes/class-csdwp-license.php:233
-msgid "Deactivate on this site"
-msgstr "Ապաակտիվացնել այս կայքում"
-
-#: includes/class-csdwp-license.php:237
-msgid "Activate"
-msgstr "Ակտիվացնել"
-
-#: includes/class-csdwp-license.php:239
-msgid "Leave the field empty to activate the key you used before."
-msgstr "Թողեք դաշտը դատարկ՝ նախկինում օգտագործված բանալին ակտիվացնելու համար։"
-
-#. translators: %s: link to the customer account.
-#: includes/class-csdwp-license.php:249
-#, php-format
-msgid "Find your key and downloads in %s."
-msgstr "Ձեր բանալին և ներբեռնումները կգտնեք այստեղ՝ %s։"
-
-#: includes/class-csdwp-license.php:250
-msgid "your Bigloop account"
-msgstr "ձեր Bigloop հաշիվը"
-
-#: includes/class-csdwp-license.php:278
-msgid "License activated. Pro updates are on."
-msgstr "Լիցենզիան ակտիվացված է։ Pro-ի թարմացումները միացված են։"
-
-#: includes/class-csdwp-license.php:281
-msgid "License deactivated on this site."
-msgstr "Լիցենզիան ապաակտիվացված է այս կայքում։"
-
-#: includes/class-csdwp-license.php:285
-msgid "License checked."
-msgstr "Լիցենզիան ստուգված է։"
-
 #: includes/lib/class-license-client.php:119
 msgid "Enter your license key."
 msgstr "Մուտքագրեք ձեր լիցենզիայի բանալին։"
@@ -316,3 +793,10 @@ msgstr "Այս տարբերակի փոփոխությունների ցանկ չկ
 #: includes/lib/class-license-client.php:462
 msgid "Your license does not include this update. Renew it in your account."
 msgstr "Ձեր լիցենզիան չի ներառում այս թարմացումը։ Երկարացրեք այն ձեր հաշվում։"
+
+#: templates/emails/donation-reminder.php:51
+#: templates/emails/plain/donation-reminder.php:25
+msgid "You got this email because you entered your address at our checkout."
+msgstr ""
+"Դուք ստացել եք այս նամակը, քանի որ մեր վճարման էջում մուտքագրել եք ձեր "
+"հասցեն։"

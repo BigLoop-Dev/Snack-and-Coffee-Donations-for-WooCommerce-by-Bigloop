@@ -2,10 +2,10 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Coffee & Snack Donations Pro 0.2.0\n"
+"Project-Id-Version: Coffee & Snack Donations Pro 0.3.0\n"
 "Report-Msgid-Bugs-To: https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop/issues\n"
-"POT-Creation-Date: 2026-12-19T01:45:08+00:00\n"
-"PO-Revision-Date: 2026-12-29 12:00+0000\n"
+"POT-Creation-Date: 2026-12-31T04:37:26+00:00\n"
+"PO-Revision-Date: 2026-12-31 12:00+0000\n"
 "Last-Translator: Bigloop\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
@@ -17,33 +17,524 @@ msgstr ""
 "X-Generator: WP-CLI 2.12.0\n"
 
 #. Plugin Name of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:3
 msgid "Coffee & Snack Donations Pro"
 msgstr "Coffee & Snack Donations Pro"
 
 #. Plugin URI of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:4
 msgid "https://bigloop.dev/donations-pro"
 msgstr "https://bigloop.dev/donations-pro"
 
 #. Description of the plugin
-#: coffee-snack-donations-pro.php
-msgid "Animated illustrations for Coffee & Snack Donations: steaming coffee, a bagel being bitten, donut, burger, pizza and a red sports car, chosen by donation amount."
-msgstr "Animierte Illustrationen für Coffee & Snack Donations: dampfender Kaffee, ein angebissener Bagel, Donut, Burger, Pizza und ein roter Sportwagen, passend zum Spendenbetrag."
+#: coffee-snack-donations-pro.php:5
+msgid ""
+"Animated illustrations for Coffee & Snack Donations: steaming coffee, a "
+"bagel being bitten, donut, burger, pizza and a red sports car, chosen by "
+"donation amount. Plus donation analytics and follow-up emails for unfinished"
+" donations."
+msgstr ""
+"Animierte Illustrationen für Coffee & Snack Donations: dampfender Kaffee, "
+"angebissener Bagel, Donut, Burger, Pizza und ein roter Sportwagen, passend "
+"zum Spendenbetrag. Dazu Spendenstatistik und Erinnerungs-E-Mails für nicht "
+"abgeschlossene Spenden."
 
 #. Author of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:10
 msgid "Bigloop"
 msgstr "Bigloop"
 
 #. Author URI of the plugin
-#: coffee-snack-donations-pro.php
+#: coffee-snack-donations-pro.php:11
 msgid "https://bigloop.dev/"
 msgstr "https://bigloop.dev/"
 
-#: coffee-snack-donations-pro.php:51
-msgid "Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for WooCommerce plugin to be active."
-msgstr "Coffee & Snack Donations Pro benötigt das aktivierte kostenlose Plugin Coffee & Snack Donations for WooCommerce."
+#: coffee-snack-donations-pro.php:74
+msgid ""
+"Coffee & Snack Donations Pro needs the free Coffee & Snack Donations for "
+"WooCommerce plugin to be active."
+msgstr ""
+"Coffee & Snack Donations Pro benötigt das aktivierte kostenlose Plugin "
+"Coffee & Snack Donations for WooCommerce."
+
+#: includes/class-csdwp-analytics.php:42
+#: includes/class-csdwp-analytics.php:201
+msgid "Donation analytics"
+msgstr "Spendenstatistik"
+
+#: includes/class-csdwp-analytics.php:53
+msgid "Analytics"
+msgstr "Statistik"
+
+#: includes/class-csdwp-analytics.php:74
+msgid "Last 7 days"
+msgstr "Letzte 7 Tage"
+
+#: includes/class-csdwp-analytics.php:75
+msgid "Last 30 days"
+msgstr "Letzte 30 Tage"
+
+#: includes/class-csdwp-analytics.php:76
+msgid "Last 90 days"
+msgstr "Letzte 90 Tage"
+
+#: includes/class-csdwp-analytics.php:77
+msgid "Last 12 months"
+msgstr "Letzte 12 Monate"
+
+#: includes/class-csdwp-analytics.php:202
+msgid "Period"
+msgstr "Zeitraum"
+
+#: includes/class-csdwp-analytics.php:211
+msgid ""
+"Follow-up emails are off, so people who leave the checkout get no reminder."
+msgstr ""
+"Die Erinnerungs-E-Mails sind aus. Wer die Kasse verlässt, bekommt keine "
+"Erinnerung."
+
+#: includes/class-csdwp-analytics.php:212
+msgid "Turn them on in the Follow-ups settings"
+msgstr "In den Einstellungen unter „Erinnerungen“ einschalten"
+
+#: includes/class-csdwp-analytics.php:219
+msgid "People who added a donation"
+msgstr "Personen mit Spende im Warenkorb"
+
+#. translators: %s: number of donations.
+#: includes/class-csdwp-analytics.php:222
+#, php-format
+msgid "%s donation added to the cart"
+msgid_plural "%s donations added to the cart"
+msgstr[0] "%s Spende in den Warenkorb gelegt"
+msgstr[1] "%s Spenden in den Warenkorb gelegt"
+
+#: includes/class-csdwp-analytics.php:225
+msgid "People who donated"
+msgstr "Personen, die gespendet haben"
+
+#. translators: %s: percentage.
+#: includes/class-csdwp-analytics.php:228
+#, php-format
+msgid "%s of those who added one"
+msgstr "%s der Personen mit Spende im Warenkorb"
+
+#: includes/class-csdwp-analytics.php:231
+#: includes/class-csdwp-analytics.php:253
+#: includes/class-csdwp-analytics.php:355
+#: includes/class-csdwp-analytics.php:412
+msgid "Donated"
+msgstr "Gespendet"
+
+#: includes/class-csdwp-analytics.php:233
+msgid "First payments only, without renewals"
+msgstr "Nur erste Zahlungen, ohne Verlängerungen"
+
+#: includes/class-csdwp-analytics.php:236
+msgid "Won back by follow-ups"
+msgstr "Durch Erinnerungen zurückgewonnen"
+
+#. translators: 1: number of donations won back, 2: number of people reminded.
+#: includes/class-csdwp-analytics.php:239
+#, php-format
+msgid "%1$s of %2$s reminded donations"
+msgstr "%1$s von %2$s erinnerten Spenden"
+
+#: includes/class-csdwp-analytics.php:246
+msgid "Where people stop"
+msgstr "Wo Personen aufhören"
+
+#: includes/class-csdwp-analytics.php:250
+#: includes/class-csdwp-analytics.php:387
+#: includes/class-csdwp-analytics.php:412
+#: includes/class-csdwp-analytics.php:473
+msgid "Added to cart"
+msgstr "In den Warenkorb gelegt"
+
+#: includes/class-csdwp-analytics.php:251
+#: includes/class-csdwp-analytics.php:473
+msgid "Opened checkout"
+msgstr "Kasse geöffnet"
+
+#: includes/class-csdwp-analytics.php:252
+#: includes/class-csdwp-analytics.php:471
+msgid "Entered email"
+msgstr "E-Mail eingegeben"
+
+#: includes/class-csdwp-analytics.php:259
+#: includes/class-csdwp-followups.php:131
+msgid "Follow-up emails"
+msgstr "Erinnerungs-E-Mails"
+
+#: includes/class-csdwp-analytics.php:263
+msgid "Donations reminded"
+msgstr "Erinnerte Spenden"
+
+#: includes/class-csdwp-analytics.php:264
+msgid "Clicked the email"
+msgstr "E-Mail angeklickt"
+
+#: includes/class-csdwp-analytics.php:265
+msgid "Donated after it"
+msgstr "Danach gespendet"
+
+#. translators: %s: number of emails.
+#: includes/class-csdwp-analytics.php:272
+#: includes/class-csdwp-analytics.php:495
+#, php-format
+msgid "%s email sent"
+msgid_plural "%s emails sent"
+msgstr[0] "%s E-Mail gesendet"
+msgstr[1] "%s E-Mails gesendet"
+
+#: includes/class-csdwp-analytics.php:279
+msgid "Donations added to the cart"
+msgstr "In den Warenkorb gelegte Spenden"
+
+#: includes/class-csdwp-analytics.php:284
+msgid "By amount"
+msgstr "Nach Betrag"
+
+#: includes/class-csdwp-analytics.php:289
+msgid "Latest unfinished donations"
+msgstr "Neueste nicht abgeschlossene Spenden"
+
+#. translators: %s: date.
+#: includes/class-csdwp-analytics.php:296
+#, php-format
+msgid ""
+"Counting since %s. Everything on this page is about donations first added in"
+" the chosen period."
+msgstr ""
+"Gezählt wird seit %s. Alles auf dieser Seite bezieht sich auf Spenden, die "
+"im gewählten Zeitraum erstmals in den Warenkorb gelegt wurden."
+
+#: includes/class-csdwp-analytics.php:342
+msgid "No donations were added to a cart in this period yet."
+msgstr "In diesem Zeitraum wurde noch keine Spende in den Warenkorb gelegt."
+
+#: includes/class-csdwp-analytics.php:356
+msgid "Not finished"
+msgstr "Nicht abgeschlossen"
+
+#: includes/class-csdwp-analytics.php:385
+msgid "Show as a table"
+msgstr "Als Tabelle anzeigen"
+
+#: includes/class-csdwp-analytics.php:387
+msgid "Date"
+msgstr "Datum"
+
+#: includes/class-csdwp-analytics.php:407
+#: includes/class-csdwp-analytics.php:436
+msgid "Nothing here yet."
+msgstr "Hier gibt es noch nichts."
+
+#: includes/class-csdwp-analytics.php:412
+#: includes/class-csdwp-analytics.php:441
+#: includes/class-csdwp-followups.php:649
+msgid "Amount"
+msgstr "Betrag"
+
+#: includes/class-csdwp-analytics.php:412
+msgid "Finished"
+msgstr "Abgeschlossen"
+
+#: includes/class-csdwp-analytics.php:441
+#: includes/class-csdwp-followups.php:653
+msgid "Added"
+msgstr "Hinzugefügt"
+
+#: includes/class-csdwp-analytics.php:441
+msgid "How far"
+msgstr "Wie weit"
+
+#: includes/class-csdwp-analytics.php:441
+#: includes/class-csdwp-followups.php:645
+msgid "Email"
+msgstr "E-Mail"
+
+#: includes/class-csdwp-analytics.php:441
+msgid "Follow-up"
+msgstr "Erinnerung"
+
+#: includes/class-csdwp-analytics.php:465
+msgid "Ordered, waiting for payment"
+msgstr "Bestellt, wartet auf Zahlung"
+
+#: includes/class-csdwp-analytics.php:468
+msgid "Removed from cart"
+msgstr "Aus dem Warenkorb entfernt"
+
+#: includes/class-csdwp-analytics.php:484
+msgid "Said no at checkout"
+msgstr "An der Kasse abgelehnt"
+
+#: includes/class-csdwp-analytics.php:485
+msgid "Unsubscribed"
+msgstr "Abgemeldet"
+
+#: includes/class-csdwp-analytics.php:486
+msgid "Donated another time"
+msgstr "Ein anderes Mal gespendet"
+
+#: includes/class-csdwp-analytics.php:487
+msgid "Reminded about another donation"
+msgstr "An eine andere Spende erinnert"
+
+#: includes/class-csdwp-analytics.php:488
+msgid "Could not be sent"
+msgstr "Konnte nicht gesendet werden"
+
+#: includes/class-csdwp-analytics.php:499
+msgid "Planned"
+msgstr "Geplant"
+
+#: includes/class-csdwp-email-reminder.php:28
+msgid "Donation reminder"
+msgstr "Spendenerinnerung"
+
+#: includes/class-csdwp-followups.php:57
+msgid "Your {amount} donation is waiting"
+msgstr "Deine Spende über {amount} wartet"
+
+#: includes/class-csdwp-followups.php:58
+msgid ""
+"You were about to send a donation but didn't finish. If you'd still like to,"
+" it's ready for you and only takes a minute."
+msgstr ""
+"Du wolltest gerade spenden, hast es aber nicht abgeschlossen. Wenn du noch "
+"möchtest: Deine Spende steht bereit und es dauert nur eine Minute."
+
+#: includes/class-csdwp-followups.php:61
+msgid "Still want to support {site_title}?"
+msgstr "Möchtest du {site_title} noch unterstützen?"
+
+#: includes/class-csdwp-followups.php:62
+msgid ""
+"Your donation is still ready if you'd like to finish it. This is the last "
+"reminder we'll send about it."
+msgstr ""
+"Deine Spende steht noch bereit, falls du sie abschließen möchtest. Das ist "
+"unsere letzte Erinnerung dazu."
+
+#: includes/class-csdwp-followups.php:63
+msgid "Finish my donation"
+msgstr "Spende abschließen"
+
+#: includes/class-csdwp-followups.php:125
+msgid "Follow-ups"
+msgstr "Erinnerungen"
+
+#: includes/class-csdwp-followups.php:127
+msgid ""
+"Email a reminder to people who typed their email at checkout but left "
+"without finishing the donation. The button in the email brings their "
+"donation back."
+msgstr ""
+"Sende eine Erinnerung an Personen, die an der Kasse ihre E-Mail-Adresse "
+"eingegeben, die Spende aber nicht abgeschlossen haben. Der Button in der "
+"E-Mail holt ihre Spende zurück."
+
+#: includes/class-csdwp-followups.php:132
+msgid "Send reminders for unfinished donations"
+msgstr "Erinnerungen für nicht abgeschlossene Spenden senden"
+
+#: includes/class-csdwp-followups.php:138
+msgid "At checkout"
+msgstr "An der Kasse"
+
+#: includes/class-csdwp-followups.php:139
+msgid ""
+"Some countries require asking first. If you are not sure, use the checkbox."
+msgstr ""
+"In manchen Ländern muss man vorher fragen. Wenn du unsicher bist, nimm das "
+"Kontrollkästchen."
+
+#: includes/class-csdwp-followups.php:144
+msgid "Show a note with a \"No thanks\" link"
+msgstr "Hinweis mit Link „Nein danke“ anzeigen"
+
+#: includes/class-csdwp-followups.php:145
+msgid "Ask with a checkbox, email only those who tick it"
+msgstr "Mit Kontrollkästchen fragen, nur bei Zustimmung senden"
+
+#: includes/class-csdwp-followups.php:149
+msgid "First email after (hours)"
+msgstr "Erste E-Mail nach (Stunden)"
+
+#: includes/class-csdwp-followups.php:150
+msgid "Counted from the donor's last visit to the checkout."
+msgstr "Gezählt ab dem letzten Besuch an der Kasse."
+
+#: includes/class-csdwp-followups.php:157
+msgid "First email subject"
+msgstr "Betreff der ersten E-Mail"
+
+#: includes/class-csdwp-followups.php:158
+msgid "You can use {amount} and {site_title} in subjects and messages."
+msgstr ""
+"In Betreff und Nachricht kannst du {amount} und {site_title} verwenden."
+
+#: includes/class-csdwp-followups.php:164
+msgid "First email message"
+msgstr "Nachricht der ersten E-Mail"
+
+#: includes/class-csdwp-followups.php:170
+msgid "Second email"
+msgstr "Zweite E-Mail"
+
+#: includes/class-csdwp-followups.php:171
+msgid "Send one more reminder if they still haven't donated"
+msgstr "Noch eine Erinnerung senden, wenn weiterhin nicht gespendet wurde"
+
+#: includes/class-csdwp-followups.php:177
+msgid "Second email after (hours)"
+msgstr "Zweite E-Mail nach (Stunden)"
+
+#: includes/class-csdwp-followups.php:178
+msgid "Counted from the first email."
+msgstr "Gezählt ab der ersten E-Mail."
+
+#: includes/class-csdwp-followups.php:185
+msgid "Second email subject"
+msgstr "Betreff der zweiten E-Mail"
+
+#: includes/class-csdwp-followups.php:191
+msgid "Second email message"
+msgstr "Nachricht der zweiten E-Mail"
+
+#: includes/class-csdwp-followups.php:197
+msgid "Button text"
+msgstr "Button-Text"
+
+#: includes/class-csdwp-followups.php:203
+msgid "Delete emails after (days)"
+msgstr "E-Mail-Adressen löschen nach (Tagen)"
+
+#: includes/class-csdwp-followups.php:204
+msgid ""
+"Addresses of people who never finished are deleted after this time. The "
+"statistics stay."
+msgstr ""
+"Adressen von Personen, die nie abgeschlossen haben, werden nach dieser Zeit "
+"gelöscht. Die Statistik bleibt."
+
+#: includes/class-csdwp-followups.php:214
+msgid "Try it"
+msgstr "Ausprobieren"
+
+#: includes/class-csdwp-followups.php:236
+msgid "Send me the emails"
+msgstr "E-Mails an mich senden"
+
+#. translators: %s: email address.
+#: includes/class-csdwp-followups.php:241
+#, php-format
+msgid "Sends the saved version to %s. Save your changes first."
+msgstr ""
+"Sendet die gespeicherte Version an %s. Speichere zuerst deine Änderungen."
+
+#: includes/class-csdwp-followups.php:244
+msgid "See donation analytics"
+msgstr "Spendenstatistik ansehen"
+
+#: includes/class-csdwp-followups.php:266
+msgid "The email could not be sent. Check your site's email setup."
+msgstr ""
+"Die E-Mail konnte nicht gesendet werden. Prüfe die E-Mail-Einrichtung deiner"
+" Website."
+
+#: includes/class-csdwp-followups.php:294
+msgid "Sent. Check your inbox."
+msgstr "Gesendet. Schau in dein Postfach."
+
+#: includes/class-csdwp-followups.php:315
+msgid "If you don't finish, we may email you a reminder about this donation."
+msgstr ""
+"Wenn du nicht abschließt, senden wir dir eventuell eine Erinnerung an diese "
+"Spende per E-Mail."
+
+#: includes/class-csdwp-followups.php:316
+msgid "No thanks"
+msgstr "Nein danke"
+
+#: includes/class-csdwp-followups.php:317
+msgid "OK, no reminders."
+msgstr "Okay, keine Erinnerungen."
+
+#: includes/class-csdwp-followups.php:318
+msgid "Email me a reminder if I don't finish this donation"
+msgstr "Erinnere mich per E-Mail, wenn ich diese Spende nicht abschließe"
+
+#: includes/class-csdwp-followups.php:531
+#: includes/class-csdwp-followups.php:547
+msgid "This link no longer works"
+msgstr "Dieser Link funktioniert nicht mehr"
+
+#: includes/class-csdwp-followups.php:531
+msgid "You can still donate from our website."
+msgstr "Du kannst weiterhin auf unserer Website spenden."
+
+#: includes/class-csdwp-followups.php:534
+msgid "Thank you!"
+msgstr "Vielen Dank!"
+
+#: includes/class-csdwp-followups.php:534
+msgid "We already have this donation, so there is nothing left to do."
+msgstr ""
+"Diese Spende ist schon bei uns angekommen, du musst nichts weiter tun."
+
+#: includes/class-csdwp-followups.php:571
+#: includes/class-csdwp-followups.php:582
+msgid "No more reminders"
+msgstr "Keine Erinnerungen mehr"
+
+#: includes/class-csdwp-followups.php:571
+msgid "We have no reminders planned for you."
+msgstr "Für dich sind keine Erinnerungen geplant."
+
+#: includes/class-csdwp-followups.php:575
+msgid "Stop donation reminders?"
+msgstr "Spendenerinnerungen beenden?"
+
+#: includes/class-csdwp-followups.php:576
+msgid "We will not email you about unfinished donations again."
+msgstr "Wir schreiben dir nicht mehr wegen nicht abgeschlossener Spenden."
+
+#: includes/class-csdwp-followups.php:577
+#: templates/emails/donation-reminder.php:52
+#: templates/emails/plain/donation-reminder.php:26
+msgid "Stop reminders"
+msgstr "Erinnerungen beenden"
+
+#: includes/class-csdwp-followups.php:582
+msgid "Done. We will not email you about unfinished donations again."
+msgstr ""
+"Erledigt. Wir schreiben dir nicht mehr wegen nicht abgeschlossener Spenden."
+
+#: includes/class-csdwp-followups.php:609
+#: includes/class-csdwp-followups.php:623
+#: includes/class-csdwp-followups.php:641
+msgid "Unfinished donations"
+msgstr "Nicht abgeschlossene Spenden"
+
+#: includes/class-csdwp-followups.php:657
+msgid "Message"
+msgstr "Nachricht"
+
+#: includes/class-csdwp-followups.php:693
+msgid ""
+"When you start a donation, we record the amount and how far you got. If you "
+"type your email at checkout and don't finish, we may use it to send you up "
+"to two reminders. Every reminder has a link to stop them, and addresses from"
+" unfinished donations are deleted after a limited time."
+msgstr ""
+"Wenn du eine Spende beginnst, speichern wir den Betrag und wie weit du "
+"gekommen bist. Wenn du an der Kasse deine E-Mail-Adresse eingibst und nicht "
+"abschließt, können wir dir bis zu zwei Erinnerungen senden. Jede Erinnerung "
+"enthält einen Link zum Abbestellen, und Adressen aus nicht abgeschlossenen "
+"Spenden werden nach begrenzter Zeit gelöscht."
 
 #: includes/class-csdwp-illustrations.php:26
 msgid "Steaming coffee"
@@ -74,8 +565,12 @@ msgid "License"
 msgstr "Lizenz"
 
 #: includes/class-csdwp-license.php:147
-msgid "Activate your license key to get Pro updates and support. Pro features keep working without an active license."
-msgstr "Aktiviere deinen Lizenzschlüssel, um Pro-Updates und Support zu erhalten. Die Pro-Funktionen laufen auch ohne aktive Lizenz weiter."
+msgid ""
+"Activate your license key to get Pro updates and support. Pro features keep "
+"working without an active license."
+msgstr ""
+"Aktiviere deinen Lizenzschlüssel, um Pro-Updates und Support zu erhalten. "
+"Die Pro-Funktionen laufen auch ohne aktive Lizenz weiter."
 
 #: includes/class-csdwp-license.php:151
 msgid "License key"
@@ -192,8 +687,16 @@ msgid "Illustrations"
 msgstr "Illustrationen"
 
 #: includes/class-csdwp-pro.php:221
-msgid "Set \"Icon\" in Form design to \"Changes with the amount\" to show a different animated illustration for each amount range. Donations above your highest range show the top illustration. Pick \"Your own image\" to upload a GIF, PNG or JPG instead."
-msgstr "Stelle „Icon“ im Formulardesign auf „Ändert sich mit dem Betrag“, um für jeden Betragsbereich eine andere animierte Illustration zu zeigen. Spenden über deinem höchsten Bereich zeigen die oberste Illustration. Wähle „Eigenes Bild“, um stattdessen ein GIF, PNG oder JPG hochzuladen."
+msgid ""
+"Set \"Icon\" in Form design to \"Changes with the amount\" to show a "
+"different animated illustration for each amount range. Donations above your "
+"highest range show the top illustration. Pick \"Your own image\" to upload a"
+" GIF, PNG or JPG instead."
+msgstr ""
+"Stelle „Icon“ im Formulardesign auf „Ändert sich mit dem Betrag“, um für "
+"jeden Betragsbereich eine andere animierte Illustration zu zeigen. Spenden "
+"über deinem höchsten Bereich zeigen die oberste Illustration. Wähle „Eigenes"
+" Bild“, um stattdessen ein GIF, PNG oder JPG hochzuladen."
 
 #: includes/class-csdwp-pro.php:225
 msgid "Amount ranges"
@@ -225,7 +728,9 @@ msgstr "Entfernen"
 
 #: includes/class-csdwp-pro.php:305
 msgid "Used when \"Above the highest range\" is set to \"Your own image\"."
-msgstr "Wird verwendet, wenn „Über dem höchsten Bereich“ auf „Eigenes Bild“ gesetzt ist."
+msgstr ""
+"Wird verwendet, wenn „Über dem höchsten Bereich“ auf „Eigenes Bild“ gesetzt "
+"ist."
 
 #: includes/class-csdwp-pro.php:329
 msgid "Remove range"
@@ -250,8 +755,12 @@ msgid "Add range"
 msgstr "Bereich hinzufügen"
 
 #: includes/class-csdwp-pro.php:373
-msgid "Each range starts just above the previous one. Example: up to 10 = coffee, up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
-msgstr "Jeder Bereich beginnt direkt über dem vorherigen. Beispiel: bis 10 = Kaffee, bis 15 = Bagel, bis 25 = Burger, bis 50 = Pizza."
+msgid ""
+"Each range starts just above the previous one. Example: up to 10 = coffee, "
+"up to 15 = bagel, up to 25 = burger, up to 50 = pizza."
+msgstr ""
+"Jeder Bereich beginnt direkt über dem vorherigen. Beispiel: bis 10 = Kaffee,"
+" bis 15 = Bagel, bis 25 = Burger, bis 50 = Pizza."
 
 #: includes/class-csdwp-tiers.php:26 includes/class-csdwp-tiers.php:59
 msgid "That's a coffee!"
@@ -287,4 +796,12 @@ msgstr "Für diese Version wurde kein Änderungsprotokoll bereitgestellt."
 
 #: includes/lib/class-license-client.php:462
 msgid "Your license does not include this update. Renew it in your account."
-msgstr "Deine Lizenz enthält dieses Update nicht. Verlängere sie in deinem Konto."
+msgstr ""
+"Deine Lizenz enthält dieses Update nicht. Verlängere sie in deinem Konto."
+
+#: templates/emails/donation-reminder.php:51
+#: templates/emails/plain/donation-reminder.php:25
+msgid "You got this email because you entered your address at our checkout."
+msgstr ""
+"Du bekommst diese E-Mail, weil du an unserer Kasse deine Adresse eingegeben "
+"hast."
