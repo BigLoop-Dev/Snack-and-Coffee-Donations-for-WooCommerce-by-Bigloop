@@ -74,6 +74,10 @@ final class CSDW_Plugin {
 		if ( is_admin() ) {
 			require_once CSDW_PATH . 'includes/admin/class-csdw-settings.php';
 			CSDW_Settings::init();
+			if ( ! csdw_is_pro() ) {
+				require_once CSDW_PATH . 'includes/admin/class-csdw-pro-preview.php';
+				CSDW_Pro_Preview::init();
+			}
 			add_filter( 'plugin_action_links_' . plugin_basename( CSDW_FILE ), array( $this, 'action_links' ) );
 			add_filter( 'plugin_row_meta', array( $this, 'row_meta' ), 10, 2 );
 		}

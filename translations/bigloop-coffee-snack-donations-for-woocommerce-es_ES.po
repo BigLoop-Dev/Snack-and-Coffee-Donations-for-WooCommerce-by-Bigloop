@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Bigloop Coffee & Snack Donations for WooCommerce 0.1.0\n"
+"Project-Id-Version: Bigloop Coffee & Snack Donations for WooCommerce 0.1.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-18T20:54:45+00:00\n"
 "PO-Revision-Date: 2026-12-29 12:00+0000\n"
@@ -16,326 +16,383 @@ msgstr ""
 "X-Domain: bigloop-coffee-snack-donations-for-woocommerce\n"
 
 #. Plugin Name of the plugin
-#: bigloop-coffee-snack-donations-for-woocommerce.php
+#: bigloop-coffee-snack-donations-for-woocommerce.php:3
 msgid "Bigloop Coffee & Snack Donations for WooCommerce"
 msgstr "Bigloop Coffee & Snack Donations for WooCommerce"
 
 #. Plugin URI of the plugin
-#: bigloop-coffee-snack-donations-for-woocommerce.php
-msgid "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
-msgstr "https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop"
+#: bigloop-coffee-snack-donations-for-woocommerce.php:4
+msgid ""
+"https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-"
+"by-Bigloop"
+msgstr ""
+"https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-"
+"by-Bigloop"
 
 #. Description of the plugin
-#: bigloop-coffee-snack-donations-for-woocommerce.php
-msgid "Let supporters buy you a coffee or a snack through WooCommerce: preset and custom amounts, one-time or recurring, with a dedicated Donations area in My Account."
-msgstr "Permite que tus seguidores te inviten a un café o un snack con WooCommerce: importes predefinidos o personalizados, únicos o recurrentes, con una sección de Donaciones en Mi cuenta."
+#: bigloop-coffee-snack-donations-for-woocommerce.php:5
+msgid ""
+"Let supporters buy you a coffee or a snack through WooCommerce: preset and "
+"custom amounts, one-time or recurring, with a dedicated Donations area in My"
+" Account."
+msgstr ""
+"Permite que tus seguidores te inviten a un café o un snack con WooCommerce: "
+"importes predefinidos o personalizados, únicos o recurrentes, con una "
+"sección de Donaciones en Mi cuenta."
 
 #. Author of the plugin
-#: bigloop-coffee-snack-donations-for-woocommerce.php
+#: bigloop-coffee-snack-donations-for-woocommerce.php:10
 msgid "Bigloop"
 msgstr "Bigloop"
 
-#: includes/admin/class-csdw-settings.php:126 includes/class-csdw-order.php:134 includes/functions.php:46
+#: includes/admin/class-csdw-settings.php:130
+#: includes/class-csdw-order.php:134 includes/functions.php:46
 msgid "Donations"
 msgstr "Donaciones"
 
-#: includes/admin/class-csdw-settings.php:141
+#: includes/admin/class-csdw-settings.php:145
 msgid "Donation amounts"
 msgstr "Importes de donación"
 
-#: includes/admin/class-csdw-settings.php:143
-msgid "The amounts donors can pick from, and the limits for amounts they type in."
-msgstr "Los importes que pueden elegir los donantes y los límites para los importes que escriban."
+#: includes/admin/class-csdw-settings.php:147
+msgid ""
+"The amounts donors can pick from, and the limits for amounts they type in."
+msgstr ""
+"Los importes que pueden elegir los donantes y los límites para los importes "
+"que escriban."
 
-#: includes/admin/class-csdw-settings.php:147 includes/integrations/class-csdw-elementor-widget.php:114 blocks/donation-form/index.js:102
+#: includes/admin/class-csdw-settings.php:151
+#: includes/integrations/class-csdw-elementor-widget.php:114
+#: blocks/donation-form/index.js:102
 msgid "Preset amounts"
 msgstr "Importes predefinidos"
 
-#: includes/admin/class-csdw-settings.php:148
+#: includes/admin/class-csdw-settings.php:152
 msgid "Comma separated, e.g. 3, 5, 10, 25."
 msgstr "Separados por comas, p. ej. 3, 5, 10, 25."
 
-#: includes/admin/class-csdw-settings.php:155 includes/integrations/class-csdw-elementor-widget.php:115 blocks/donation-form/index.js:103
+#: includes/admin/class-csdw-settings.php:159
+#: includes/integrations/class-csdw-elementor-widget.php:115
+#: blocks/donation-form/index.js:103
 msgid "Selected by default"
 msgstr "Seleccionado por defecto"
 
-#: includes/admin/class-csdw-settings.php:156
-msgid "Must be one of the preset amounts. Leave empty to select the first one."
-msgstr "Debe ser uno de los importes predefinidos. Déjalo vacío para seleccionar el primero."
+#: includes/admin/class-csdw-settings.php:160
+msgid ""
+"Must be one of the preset amounts. Leave empty to select the first one."
+msgstr ""
+"Debe ser uno de los importes predefinidos. Déjalo vacío para seleccionar el "
+"primero."
 
-#: includes/admin/class-csdw-settings.php:162 includes/functions.php:20
+#: includes/admin/class-csdw-settings.php:166 includes/functions.php:20
 msgid "Custom amount"
 msgstr "Otro importe"
 
-#: includes/admin/class-csdw-settings.php:163
+#: includes/admin/class-csdw-settings.php:167
 msgid "Let donors enter their own amount"
 msgstr "Permitir que los donantes escriban su propio importe"
 
-#: includes/admin/class-csdw-settings.php:169 includes/integrations/class-csdw-elementor-widget.php:116 blocks/donation-form/index.js:104
+#: includes/admin/class-csdw-settings.php:173
+#: includes/integrations/class-csdw-elementor-widget.php:116
+#: blocks/donation-form/index.js:104
 msgid "Custom amount button text"
 msgstr "Texto del botón de otro importe"
 
-#: includes/admin/class-csdw-settings.php:175
+#: includes/admin/class-csdw-settings.php:179
 msgid "Minimum amount"
 msgstr "Importe mínimo"
 
-#: includes/admin/class-csdw-settings.php:185
+#: includes/admin/class-csdw-settings.php:189
 msgid "Maximum amount"
 msgstr "Importe máximo"
 
-#: includes/admin/class-csdw-settings.php:186
+#: includes/admin/class-csdw-settings.php:190
 msgid "Leave empty for no limit."
 msgstr "Déjalo vacío para no poner límite."
 
-#: includes/admin/class-csdw-settings.php:201
+#: includes/admin/class-csdw-settings.php:205
 msgid "Form and checkout"
 msgstr "Formulario y pago"
 
-#: includes/admin/class-csdw-settings.php:203
+#: includes/admin/class-csdw-settings.php:207
 msgid "What donors see on the form, and where they go after clicking Donate."
-msgstr "Lo que ven los donantes en el formulario y adónde van al pulsar Donar."
+msgstr ""
+"Lo que ven los donantes en el formulario y adónde van al pulsar Donar."
 
-#: includes/admin/class-csdw-settings.php:207 includes/integrations/class-csdw-elementor-widget.php:117 blocks/donation-form/index.js:105
+#: includes/admin/class-csdw-settings.php:211
+#: includes/integrations/class-csdw-elementor-widget.php:117
+#: blocks/donation-form/index.js:105
 msgid "Donate button text"
 msgstr "Texto del botón Donar"
 
-#: includes/admin/class-csdw-settings.php:213 includes/class-csdw-order.php:215
+#: includes/admin/class-csdw-settings.php:217
+#: includes/class-csdw-order.php:215
 msgid "Donor message"
 msgstr "Mensaje del donante"
 
-#: includes/admin/class-csdw-settings.php:214
+#: includes/admin/class-csdw-settings.php:218
 msgid "Let donors leave a message with their donation"
 msgstr "Permitir que los donantes dejen un mensaje con su donación"
 
-#: includes/admin/class-csdw-settings.php:220
+#: includes/admin/class-csdw-settings.php:224
 msgid "Message length limit"
 msgstr "Longitud máxima del mensaje"
 
-#: includes/admin/class-csdw-settings.php:221
+#: includes/admin/class-csdw-settings.php:225
 msgid "Characters. 0 for no limit."
 msgstr "Caracteres. 0 para no poner límite."
 
-#: includes/admin/class-csdw-settings.php:228
+#: includes/admin/class-csdw-settings.php:232
 msgid "After clicking Donate"
 msgstr "Después de pulsar Donar"
 
-#: includes/admin/class-csdw-settings.php:233
+#: includes/admin/class-csdw-settings.php:237
 msgid "Go straight to checkout"
 msgstr "Ir directamente al pago"
 
-#: includes/admin/class-csdw-settings.php:234
+#: includes/admin/class-csdw-settings.php:238
 msgid "Go to the cart"
 msgstr "Ir al carrito"
 
-#: includes/admin/class-csdw-settings.php:238
+#: includes/admin/class-csdw-settings.php:242
 msgid "Donation name"
 msgstr "Nombre de la donación"
 
-#: includes/admin/class-csdw-settings.php:239
+#: includes/admin/class-csdw-settings.php:243
 msgid "How the donation appears in the cart, orders and emails."
 msgstr "Cómo aparece la donación en el carrito, los pedidos y los correos."
 
-#: includes/admin/class-csdw-settings.php:256
+#: includes/admin/class-csdw-settings.php:260
 msgid "Form design"
 msgstr "Diseño del formulario"
 
-#: includes/admin/class-csdw-settings.php:258
-msgid "Defaults for every donation form. Each block, Elementor widget or shortcode can override them."
-msgstr "Valores por defecto de todos los formularios. Cada bloque, widget de Elementor o shortcode puede cambiarlos."
+#: includes/admin/class-csdw-settings.php:262
+msgid ""
+"Defaults for every donation form. Each block, Elementor widget or shortcode "
+"can override them."
+msgstr ""
+"Valores por defecto de todos los formularios. Cada bloque, widget de "
+"Elementor o shortcode puede cambiarlos."
 
-#: includes/admin/class-csdw-settings.php:262 includes/integrations/class-csdw-elementor-widget.php:112 blocks/donation-form/index.js:99
+#: includes/admin/class-csdw-settings.php:266
+#: includes/integrations/class-csdw-elementor-widget.php:112
+#: blocks/donation-form/index.js:99
 msgid "Title"
 msgstr "Título"
 
-#: includes/admin/class-csdw-settings.php:268 includes/integrations/class-csdw-elementor-widget.php:113 blocks/donation-form/index.js:100
+#: includes/admin/class-csdw-settings.php:272
+#: includes/integrations/class-csdw-elementor-widget.php:113
+#: blocks/donation-form/index.js:100
 msgid "Description"
 msgstr "Descripción"
 
-#: includes/admin/class-csdw-settings.php:274 includes/integrations/class-csdw-elementor-widget.php:138 blocks/donation-form/index.js:101
+#: includes/admin/class-csdw-settings.php:278
+#: includes/integrations/class-csdw-elementor-widget.php:138
+#: blocks/donation-form/index.js:101
 msgid "Icon"
 msgstr "Icono"
 
-#: includes/admin/class-csdw-settings.php:281 includes/integrations/class-csdw-elementor-widget.php:118 blocks/donation-form/index.js:107
+#: includes/admin/class-csdw-settings.php:285
+#: includes/integrations/class-csdw-elementor-widget.php:118
+#: blocks/donation-form/index.js:107
 msgid "Message field label"
 msgstr "Etiqueta del campo de mensaje"
 
-#: includes/admin/class-csdw-settings.php:287 includes/integrations/class-csdw-elementor-widget.php:193
+#: includes/admin/class-csdw-settings.php:291
+#: includes/integrations/class-csdw-elementor-widget.php:193
 msgid "Accent color"
 msgstr "Color de acento"
 
-#: includes/admin/class-csdw-settings.php:288
+#: includes/admin/class-csdw-settings.php:292
 msgid "Buttons, borders and the selected amount."
 msgstr "Botones, bordes y el importe seleccionado."
 
-#: includes/admin/class-csdw-settings.php:295 includes/integrations/class-csdw-elementor-widget.php:194
+#: includes/admin/class-csdw-settings.php:299
+#: includes/integrations/class-csdw-elementor-widget.php:194
 msgid "Button text color"
 msgstr "Color del texto del botón"
 
-#: includes/admin/class-csdw-settings.php:302 includes/integrations/class-csdw-elementor-widget.php:195
+#: includes/admin/class-csdw-settings.php:306
+#: includes/integrations/class-csdw-elementor-widget.php:195
 msgid "Text color"
 msgstr "Color del texto"
 
-#: includes/admin/class-csdw-settings.php:303
+#: includes/admin/class-csdw-settings.php:307
 msgid "Leave empty to use your theme's text color."
 msgstr "Déjalo vacío para usar el color de texto del tema."
 
-#: includes/admin/class-csdw-settings.php:310 includes/integrations/class-csdw-elementor-widget.php:196
+#: includes/admin/class-csdw-settings.php:314
+#: includes/integrations/class-csdw-elementor-widget.php:196
 msgid "Background color"
 msgstr "Color de fondo"
 
-#: includes/admin/class-csdw-settings.php:311
+#: includes/admin/class-csdw-settings.php:315
 msgid "Leave empty for no background."
 msgstr "Déjalo vacío para no usar fondo."
 
-#: includes/admin/class-csdw-settings.php:318 includes/integrations/class-csdw-elementor-widget.php:176
+#: includes/admin/class-csdw-settings.php:322
+#: includes/integrations/class-csdw-elementor-widget.php:176
 msgid "Button style"
 msgstr "Estilo del botón"
 
-#: includes/admin/class-csdw-settings.php:325 includes/integrations/class-csdw-elementor-widget.php:177
+#: includes/admin/class-csdw-settings.php:329
+#: includes/integrations/class-csdw-elementor-widget.php:177
 msgid "Button shape"
 msgstr "Forma del botón"
 
-#: includes/admin/class-csdw-settings.php:332 includes/integrations/class-csdw-elementor-widget.php:178
+#: includes/admin/class-csdw-settings.php:336
+#: includes/integrations/class-csdw-elementor-widget.php:178
 msgid "Button size"
 msgstr "Tamaño del botón"
 
-#: includes/admin/class-csdw-settings.php:344 includes/admin/class-csdw-settings.php:352 templates/myaccount/donations.php:51
+#: includes/admin/class-csdw-settings.php:348
+#: includes/admin/class-csdw-settings.php:356
+#: templates/myaccount/donations.php:51
 msgid "Recurring donations"
 msgstr "Donaciones recurrentes"
 
-#: includes/admin/class-csdw-settings.php:347
+#: includes/admin/class-csdw-settings.php:351
 msgid "Recurring donations are processed by WooCommerce Subscriptions."
 msgstr "Las donaciones recurrentes se procesan con WooCommerce Subscriptions."
 
-#: includes/admin/class-csdw-settings.php:348
-msgid "Install and activate WooCommerce Subscriptions to accept recurring donations. Until then the frequency options stay hidden."
-msgstr "Instala y activa WooCommerce Subscriptions para aceptar donaciones recurrentes. Mientras tanto, las opciones de frecuencia permanecen ocultas."
+#: includes/admin/class-csdw-settings.php:352
+msgid ""
+"Install and activate WooCommerce Subscriptions to accept recurring "
+"donations. Until then the frequency options stay hidden."
+msgstr ""
+"Instala y activa WooCommerce Subscriptions para aceptar donaciones "
+"recurrentes. Mientras tanto, las opciones de frecuencia permanecen ocultas."
 
-#: includes/admin/class-csdw-settings.php:353
+#: includes/admin/class-csdw-settings.php:357
 msgid "Let donors give monthly or yearly"
 msgstr "Permitir donar cada mes o cada año"
 
-#: includes/admin/class-csdw-settings.php:359
+#: includes/admin/class-csdw-settings.php:363
 msgid "Frequencies offered"
 msgstr "Frecuencias disponibles"
 
-#: includes/admin/class-csdw-settings.php:365 includes/functions.php:42
+#: includes/admin/class-csdw-settings.php:369 includes/functions.php:42
 msgid "Monthly"
 msgstr "Mensual"
 
-#: includes/admin/class-csdw-settings.php:366 includes/functions.php:43
+#: includes/admin/class-csdw-settings.php:370 includes/functions.php:43
 msgid "Yearly"
 msgstr "Anual"
 
-#: includes/admin/class-csdw-settings.php:370
+#: includes/admin/class-csdw-settings.php:374
 msgid "\"One-time\" label"
 msgstr "Etiqueta «Única»"
 
-#: includes/admin/class-csdw-settings.php:376
+#: includes/admin/class-csdw-settings.php:380
 msgid "\"Monthly\" label"
 msgstr "Etiqueta «Mensual»"
 
-#: includes/admin/class-csdw-settings.php:382
+#: includes/admin/class-csdw-settings.php:386
 msgid "\"Yearly\" label"
 msgstr "Etiqueta «Anual»"
 
-#: includes/admin/class-csdw-settings.php:393
+#: includes/admin/class-csdw-settings.php:397
 msgid "After the donation"
 msgstr "Después de la donación"
 
-#: includes/admin/class-csdw-settings.php:395
-msgid "The thank-you page, the celebration and where donors find their donations later."
-msgstr "La página de agradecimiento, la celebración y dónde encuentran después los donantes sus donaciones."
-
 #: includes/admin/class-csdw-settings.php:399
+msgid ""
+"The thank-you page, the celebration and where donors find their donations "
+"later."
+msgstr ""
+"La página de agradecimiento, la celebración y dónde encuentran después los "
+"donantes sus donaciones."
+
+#: includes/admin/class-csdw-settings.php:403
 msgid "Thank-you message"
 msgstr "Mensaje de agradecimiento"
 
-#: includes/admin/class-csdw-settings.php:400
+#: includes/admin/class-csdw-settings.php:404
 msgid "Shown on the order received page and in the donation email."
-msgstr "Se muestra en la página de pedido recibido y en el correo de la donación."
+msgstr ""
+"Se muestra en la página de pedido recibido y en el correo de la donación."
 
-#: includes/admin/class-csdw-settings.php:407
+#: includes/admin/class-csdw-settings.php:411
 msgid "Confetti"
 msgstr "Confeti"
 
-#: includes/admin/class-csdw-settings.php:408
+#: includes/admin/class-csdw-settings.php:412
 msgid "Celebrate with a confetti burst on the thank-you page"
 msgstr "Celebrarlo con una lluvia de confeti en la página de agradecimiento"
 
-#: includes/admin/class-csdw-settings.php:414
+#: includes/admin/class-csdw-settings.php:418
 msgid "My Account tab"
 msgstr "Pestaña de Mi cuenta"
 
-#: includes/admin/class-csdw-settings.php:415
+#: includes/admin/class-csdw-settings.php:419
 msgid "Show a Donations tab in My Account"
 msgstr "Mostrar una pestaña Donaciones en Mi cuenta"
 
-#: includes/admin/class-csdw-settings.php:421
+#: includes/admin/class-csdw-settings.php:425
 msgid "Tab name"
 msgstr "Nombre de la pestaña"
 
-#: includes/admin/class-csdw-settings.php:427
+#: includes/admin/class-csdw-settings.php:431
 msgid "Orders tab"
 msgstr "Pestaña Pedidos"
 
-#: includes/admin/class-csdw-settings.php:428
+#: includes/admin/class-csdw-settings.php:432
 msgid "Hide donations from the regular Orders tab"
 msgstr "Ocultar las donaciones en la pestaña Pedidos"
 
-#: includes/admin/class-csdw-settings.php:442
+#: includes/admin/class-csdw-settings.php:446
 msgid "Donation product"
 msgstr "Producto de donación"
 
 #. translators: %s: edit link.
-#: includes/admin/class-csdw-settings.php:446
+#: includes/admin/class-csdw-settings.php:450
 #, php-format
-msgid "Donations are processed through a hidden product (%s). You can set its tax class there if your donations are taxable."
-msgstr "Las donaciones se procesan mediante un producto oculto (%s). Puedes configurar allí su clase de impuesto si tus donaciones tributan."
+msgid ""
+"Donations are processed through a hidden product (%s). You can set its tax "
+"class there if your donations are taxable."
+msgstr ""
+"Las donaciones se procesan mediante un producto oculto (%s). Puedes "
+"configurar allí su clase de impuesto si tus donaciones tributan."
 
-#: includes/admin/class-csdw-settings.php:460
-msgid "Illustrations"
-msgstr "Ilustraciones"
-
-#. translators: %s: link to the Pro add-on page.
-#: includes/admin/class-csdw-settings.php:464
-#, php-format
-msgid "Want animated illustrations that change with the amount, or your own GIFs and images? They come with the separate %s."
-msgstr "¿Quieres ilustraciones animadas que cambien con el importe, o tus propios GIF e imágenes? Vienen con el %s, que se ofrece por separado."
-
-#: includes/admin/class-csdw-settings.php:465
-msgid "Pro add-on"
-msgstr "complemento Pro"
-
-#: includes/admin/class-csdw-settings.php:503
+#: includes/admin/class-csdw-settings.php:515
 msgid "Coffee & Snack Donations"
 msgstr "Coffee & Snack Donations"
 
 #. translators: %s: shortcode.
-#: includes/admin/class-csdw-settings.php:509
+#: includes/admin/class-csdw-settings.php:521
 #, php-format
-msgid "Add the form with the \"Donation form\" block, the Elementor widget or the %s shortcode."
-msgstr "Añade el formulario con el bloque «Formulario de donación», el widget de Elementor o el shortcode %s."
+msgid ""
+"Add the form with the \"Donation form\" block, the Elementor widget or the "
+"%s shortcode."
+msgstr ""
+"Añade el formulario con el bloque «Formulario de donación», el widget de "
+"Elementor o el shortcode %s."
 
-#: includes/admin/class-csdw-settings.php:517 includes/class-csdw-plugin.php:118
+#: includes/admin/class-csdw-pro-preview.php:73
+#: includes/admin/class-csdw-settings.php:478
+#: includes/admin/class-csdw-settings.php:529
+#: includes/class-csdw-plugin.php:122
 msgid "Get Pro"
 msgstr "Conseguir Pro"
 
-#: includes/admin/class-csdw-settings.php:519 includes/class-csdw-plugin.php:120
+#: includes/admin/class-csdw-settings.php:531
+#: includes/class-csdw-plugin.php:124
 msgid "Support us"
 msgstr "Apóyanos"
 
-#: includes/admin/class-csdw-settings.php:523
+#: includes/admin/class-csdw-settings.php:535
 msgid "Donation settings sections"
 msgstr "Secciones de ajustes de donación"
 
-#: includes/admin/class-csdw-settings.php:528 includes/admin/class-csdw-settings.php:532
+#: includes/admin/class-csdw-settings.php:540
+#: includes/admin/class-csdw-settings.php:544
 msgid "Live preview"
 msgstr "Vista previa en vivo"
 
-#: includes/admin/class-csdw-settings.php:538
+#: includes/admin/class-csdw-settings.php:550
 msgid "Updates as you edit. Changes apply to your site after you save."
-msgstr "Se actualiza mientras editas. Los cambios se aplican al sitio al guardar."
+msgstr ""
+"Se actualiza mientras editas. Los cambios se aplican al sitio al guardar."
 
 #: includes/class-csdw-cart.php:43
 msgid "Your session expired. Please try again."
@@ -353,7 +410,8 @@ msgstr "El carrito no está disponible en este momento."
 msgid "Sorry, we could not add your donation. Please try again."
 msgstr "Lo sentimos, no hemos podido añadir tu donación. Inténtalo de nuevo."
 
-#: includes/class-csdw-cart.php:209 includes/class-csdw-thankyou.php:294 templates/emails/donation-receipt.php:83
+#: includes/class-csdw-cart.php:209 includes/class-csdw-thankyou.php:294
+#: templates/emails/donation-receipt.php:83
 msgid "Your message"
 msgstr "Tu mensaje"
 
@@ -370,8 +428,12 @@ msgid "Please use the donation form to choose an amount."
 msgstr "Usa el formulario de donación para elegir un importe."
 
 #: includes/class-csdw-donation-product.php:213
-msgid "This hidden product is used by Coffee & Snack Donations to process every donation. Its price is set by the donor, so please don't delete it."
-msgstr "Coffee & Snack Donations usa este producto oculto para procesar cada donación. El donante fija su precio, así que no lo elimines."
+msgid ""
+"This hidden product is used by Coffee & Snack Donations to process every "
+"donation. Its price is set by the donor, so please don't delete it."
+msgstr ""
+"Coffee & Snack Donations usa este producto oculto para procesar cada "
+"donación. El donante fija su precio, así que no lo elimines."
 
 #: includes/class-csdw-donation-product.php:215
 msgid "Donation settings"
@@ -435,7 +497,9 @@ msgstr "Mediano"
 msgid "Large"
 msgstr "Grande"
 
-#: includes/class-csdw-order.php:242 includes/class-csdw-order.php:246 includes/class-csdw-order.php:262 includes/functions.php:27 templates/myaccount/donations.php:39
+#: includes/class-csdw-order.php:242 includes/class-csdw-order.php:246
+#: includes/class-csdw-order.php:262 includes/functions.php:27
+#: templates/myaccount/donations.php:39
 msgid "Donation"
 msgid_plural "Donations"
 msgstr[0] "Donación"
@@ -449,13 +513,17 @@ msgstr "Pedido de donación"
 msgid "Donor message:"
 msgstr "Mensaje del donante:"
 
-#: includes/class-csdw-plugin.php:102
+#: includes/class-csdw-plugin.php:106
 msgid "Settings"
 msgstr "Ajustes"
 
-#: includes/class-csdw-plugin.php:128
-msgid "Coffee & Snack Donations for WooCommerce needs WooCommerce to be installed and active."
-msgstr "Coffee & Snack Donations for WooCommerce necesita que WooCommerce esté instalado y activo."
+#: includes/class-csdw-plugin.php:132
+msgid ""
+"Coffee & Snack Donations for WooCommerce needs WooCommerce to be installed "
+"and active."
+msgstr ""
+"Coffee & Snack Donations for WooCommerce necesita que WooCommerce esté "
+"instalado y activo."
 
 #: includes/class-csdw-thankyou.php:54
 msgid "Here is a summary of your donation."
@@ -474,8 +542,14 @@ msgid "Donation receipt"
 msgstr "Recibo de donación"
 
 #: includes/emails/class-csdw-email-donation-receipt.php:22
-msgid "Sent to donors when their donation is paid, including each recurring payment. Replaces the regular processing and completed order emails for donation orders."
-msgstr "Se envía a los donantes cuando se paga su donación, incluido cada pago recurrente. Sustituye a los correos habituales de pedido en proceso y completado en los pedidos de donación."
+msgid ""
+"Sent to donors when their donation is paid, including each recurring "
+"payment. Replaces the regular processing and completed order emails for "
+"donation orders."
+msgstr ""
+"Se envía a los donantes cuando se paga su donación, incluido cada pago "
+"recurrente. Sustituye a los correos habituales de pedido en proceso y "
+"completado en los pedidos de donación."
 
 #: includes/emails/class-csdw-email-donation-receipt.php:48
 msgid "Thank you for your donation, {first_name}!"
@@ -495,7 +569,8 @@ msgstr "Apoya mi trabajo"
 
 #: includes/functions.php:29
 msgid "If you enjoy my work, a small donation keeps it going. Thank you!"
-msgstr "Si te gusta mi trabajo, una pequeña donación me ayuda a seguir. ¡Gracias!"
+msgstr ""
+"Si te gusta mi trabajo, una pequeña donación me ayuda a seguir. ¡Gracias!"
 
 #: includes/functions.php:30
 msgid "Leave a message (optional)"
@@ -506,7 +581,8 @@ msgid "One-time"
 msgstr "Única"
 
 #: includes/functions.php:44
-msgid "Thank you so much for your support! Your donation really makes a difference."
+msgid ""
+"Thank you so much for your support! Your donation really makes a difference."
 msgstr "¡Muchas gracias por tu apoyo! Tu donación marca la diferencia."
 
 #: includes/functions.php:147
@@ -541,31 +617,40 @@ msgstr "al año"
 msgid "Donation form"
 msgstr "Formulario de donación"
 
-#: includes/integrations/class-csdw-elementor-widget.php:88 includes/integrations/class-csdw-elementor-widget.php:98 blocks/donation-form/index.js:18 blocks/donation-form/index.js:26
+#: includes/integrations/class-csdw-elementor-widget.php:88
+#: includes/integrations/class-csdw-elementor-widget.php:98
+#: blocks/donation-form/index.js:18 blocks/donation-form/index.js:26
 msgid "Use global setting"
 msgstr "Usar ajuste global"
 
 #: includes/integrations/class-csdw-elementor-widget.php:96
-msgid "Leave empty to use the default from WooCommerce › Settings › Donations."
-msgstr "Déjalo vacío para usar el valor de WooCommerce › Ajustes › Donaciones."
+msgid ""
+"Leave empty to use the default from WooCommerce › Settings › Donations."
+msgstr ""
+"Déjalo vacío para usar el valor de WooCommerce › Ajustes › Donaciones."
 
-#: includes/integrations/class-csdw-elementor-widget.php:99 blocks/donation-form/index.js:27
+#: includes/integrations/class-csdw-elementor-widget.php:99
+#: blocks/donation-form/index.js:27
 msgid "Show"
 msgstr "Mostrar"
 
-#: includes/integrations/class-csdw-elementor-widget.php:100 blocks/donation-form/index.js:28
+#: includes/integrations/class-csdw-elementor-widget.php:100
+#: blocks/donation-form/index.js:28
 msgid "Hide"
 msgstr "Ocultar"
 
-#: includes/integrations/class-csdw-elementor-widget.php:106 blocks/donation-form/index.js:97
+#: includes/integrations/class-csdw-elementor-widget.php:106
+#: blocks/donation-form/index.js:97
 msgid "Content"
 msgstr "Contenido"
 
-#: includes/integrations/class-csdw-elementor-widget.php:148 blocks/donation-form/index.js:106
+#: includes/integrations/class-csdw-elementor-widget.php:148
+#: blocks/donation-form/index.js:106
 msgid "Message field"
 msgstr "Campo de mensaje"
 
-#: includes/integrations/class-csdw-elementor-widget.php:158 blocks/donation-form/index.js:108
+#: includes/integrations/class-csdw-elementor-widget.php:158
+#: blocks/donation-form/index.js:108
 msgid "Monthly / yearly options"
 msgstr "Opciones mensual / anual"
 
@@ -594,7 +679,8 @@ msgid "One-time donation"
 msgstr "Donación única"
 
 #. translators: %s: donor first name.
-#: templates/emails/donation-receipt.php:53 templates/emails/plain/donation-receipt.php:31
+#: templates/emails/donation-receipt.php:53
+#: templates/emails/plain/donation-receipt.php:31
 #, php-format
 msgid "Hi %s,"
 msgstr "Hola, %s:"
@@ -611,11 +697,13 @@ msgstr "Hemos recibido tu donación de"
 msgid "Receipt number"
 msgstr "Número de recibo"
 
-#: templates/emails/donation-receipt.php:100 templates/myaccount/donations.php:88 templates/myaccount/donations.php:105
+#: templates/emails/donation-receipt.php:100
+#: templates/myaccount/donations.php:88 templates/myaccount/donations.php:105
 msgid "Date"
 msgstr "Fecha"
 
-#: templates/emails/donation-receipt.php:104 templates/myaccount/donations.php:90 templates/myaccount/donations.php:112
+#: templates/emails/donation-receipt.php:104
+#: templates/myaccount/donations.php:90 templates/myaccount/donations.php:112
 msgid "Type"
 msgstr "Tipo"
 
@@ -683,11 +771,13 @@ msgstr "Total donado"
 msgid "Active recurring donations"
 msgstr "Donaciones recurrentes activas"
 
-#: templates/myaccount/donations.php:55 templates/myaccount/donations.php:64 templates/myaccount/donations.php:89 templates/myaccount/donations.php:111
+#: templates/myaccount/donations.php:55 templates/myaccount/donations.php:64
+#: templates/myaccount/donations.php:89 templates/myaccount/donations.php:111
 msgid "Amount"
 msgstr "Importe"
 
-#: templates/myaccount/donations.php:56 templates/myaccount/donations.php:65 templates/myaccount/donations.php:91 templates/myaccount/donations.php:113
+#: templates/myaccount/donations.php:56 templates/myaccount/donations.php:65
+#: templates/myaccount/donations.php:91 templates/myaccount/donations.php:113
 msgid "Status"
 msgstr "Estado"
 
@@ -741,6 +831,7 @@ msgstr "¡Gracias!"
 msgid "Accent"
 msgstr "Acento"
 
+#: includes/admin/class-csdw-pro-preview.php:134
 #: blocks/donation-form/index.js:62
 msgid "Button text"
 msgstr "Texto del botón"
@@ -758,8 +849,12 @@ msgid "Colors"
 msgstr "Colores"
 
 #: blocks/donation-form/index.js:98
-msgid "Leave a field empty to use the default from WooCommerce › Settings › Donations."
-msgstr "Deja un campo vacío para usar el valor de WooCommerce › Ajustes › Donaciones."
+msgid ""
+"Leave a field empty to use the default from WooCommerce › Settings › "
+"Donations."
+msgstr ""
+"Deja un campo vacío para usar el valor de WooCommerce › Ajustes › "
+"Donaciones."
 
 #: blocks/donation-form/index.js:102
 msgid "Comma separated, e.g. 3, 5, 10"
@@ -780,3 +875,130 @@ msgstr "Forma"
 #: blocks/donation-form/index.js:115
 msgid "Size"
 msgstr "Tamaño"
+
+#: includes/admin/class-csdw-settings.php:464
+msgid "Animated illustrations"
+msgstr "Ilustraciones animadas"
+
+#: includes/admin/class-csdw-settings.php:464
+msgid "They change with the amount, and you can use your own GIFs and images."
+msgstr "Cambian con el importe, y puedes usar tus propios GIF e imágenes."
+
+#: includes/admin/class-csdw-pro-preview.php:32
+#: includes/admin/class-csdw-settings.php:465
+msgid "Donation analytics"
+msgstr "Estadísticas de donaciones"
+
+#: includes/admin/class-csdw-pro-preview.php:33
+#: includes/admin/class-csdw-settings.php:465
+msgid ""
+"See how many people add a donation to the cart, how far they get and how "
+"much they give."
+msgstr ""
+"Descubre cuántas personas añaden una donación al carrito, hasta dónde llegan"
+" y cuánto donan."
+
+#: includes/admin/class-csdw-pro-preview.php:36
+#: includes/admin/class-csdw-settings.php:466
+msgid "Follow-up emails"
+msgstr "Correos de recordatorio"
+
+#: includes/admin/class-csdw-pro-preview.php:37
+#: includes/admin/class-csdw-settings.php:466
+msgid ""
+"Remind people who typed their email at checkout but didn't finish their "
+"donation."
+msgstr ""
+"Envía un recordatorio a quienes escribieron su correo en el pago pero no "
+"terminaron su donación."
+
+#: includes/admin/class-csdw-settings.php:474
+msgid "Pro features"
+msgstr "Funciones Pro"
+
+#: includes/admin/class-csdw-settings.php:476
+msgid "These come with the separate Pro add-on:"
+msgstr "Vienen con el complemento Pro, que es independiente:"
+
+#: includes/admin/class-csdw-pro-preview.php:72
+msgid ""
+"Preview of the separate Pro add-on, with sample data. It is not part of the "
+"free plugin."
+msgstr ""
+"Vista previa del complemento Pro, independiente, con datos de ejemplo. No "
+"forma parte del plugin gratuito."
+
+#: includes/admin/class-csdw-pro-preview.php:94
+msgid "People who added a donation"
+msgstr "Personas que añadieron una donación"
+
+#: includes/admin/class-csdw-pro-preview.php:95
+msgid "People who donated"
+msgstr "Personas que donaron"
+
+#: includes/admin/class-csdw-pro-preview.php:96
+#: includes/admin/class-csdw-pro-preview.php:109
+#: includes/admin/class-csdw-pro-preview.php:120
+msgid "Donated"
+msgstr "Donado"
+
+#: includes/admin/class-csdw-pro-preview.php:97
+msgid "Won back by follow-ups"
+msgstr "Recuperado con recordatorios"
+
+#: includes/admin/class-csdw-pro-preview.php:106
+msgid "Added to cart"
+msgstr "Añadida al carrito"
+
+#: includes/admin/class-csdw-pro-preview.php:107
+msgid "Opened checkout"
+msgstr "Abrió el pago"
+
+#: includes/admin/class-csdw-pro-preview.php:108
+msgid "Entered email"
+msgstr "Escribió su correo"
+
+#: includes/admin/class-csdw-pro-preview.php:111
+msgid "Where people stop"
+msgstr "Dónde se detiene la gente"
+
+#: includes/admin/class-csdw-pro-preview.php:119
+msgid "Donations added to the cart"
+msgstr "Donaciones añadidas al carrito"
+
+#: includes/admin/class-csdw-pro-preview.php:120
+msgid "Not finished"
+msgstr "Sin terminar"
+
+#: includes/admin/class-csdw-pro-preview.php:132
+msgid "First email after (hours)"
+msgstr "Primer correo después de (horas)"
+
+#: includes/admin/class-csdw-pro-preview.php:133
+msgid "Second email after (hours)"
+msgstr "Segundo correo después de (horas)"
+
+#: includes/admin/class-csdw-pro-preview.php:134
+#: includes/admin/class-csdw-pro-preview.php:145
+msgid "Finish my donation"
+msgstr "Terminar mi donación"
+
+#: includes/admin/class-csdw-pro-preview.php:136
+msgid "Send reminders for unfinished donations"
+msgstr "Enviar recordatorios de donaciones sin terminar"
+
+#: includes/admin/class-csdw-pro-preview.php:143
+msgid "Your {amount} donation is waiting"
+msgstr "Tu donación de {amount} te espera"
+
+#: includes/admin/class-csdw-pro-preview.php:144
+msgid ""
+"You were about to send a donation but didn't finish. If you'd still like to,"
+" it's ready for you and only takes a minute."
+msgstr ""
+"Estabas a punto de hacer una donación, pero no la terminaste. Si todavía "
+"quieres, está lista y solo lleva un minuto."
+
+#: includes/admin/class-csdw-settings.php:57
+msgid "Pro"
+msgstr "Pro"

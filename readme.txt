@@ -5,7 +5,7 @@ Tags: donations, woocommerce, tip jar, recurring donations, fundraising
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -47,7 +47,7 @@ Works with the block and classic checkout, block and classic themes, and High-Pe
 
 = Pro add-on =
 
-[Coffee & Snack Donations Pro](https://bigloop.dev/donations-pro) is an optional, separate add-on. It adds animated illustrations that change with the amount (steaming coffee, a bitten bagel, donut, burger, pizza and a red sports car for the big ones), your own amount ranges, and your own GIFs or images. Everything described above is free and stays free.
+[Coffee & Snack Donations Pro](https://bigloop.dev/donations-pro) is an optional, separate add-on. It adds animated illustrations that change with the amount (steaming coffee, a bitten bagel, donut, burger, pizza and a red sports car for the big ones), your own amount ranges, and your own GIFs or images. It also adds donation analytics, which show how many people add a donation to the cart and how far they get, and follow-up emails for people who typed their email at checkout but didn't finish. Everything described above is free and stays free.
 
 == Installation ==
 
@@ -107,6 +107,10 @@ Its settings and hidden donation products are removed. Your donation orders stay
 6. The donation receipt email.
 
 == Changelog ==
+
+= 0.1.1 =
+* The settings now show what the separate Pro add-on offers, with previews of donation analytics and follow-up emails.
+* Fixed a PHP warning on the thank-you page.
 
 = 0.1.0 =
 * First release: preset and custom amounts, donor message, Donation form block, Elementor widget and shortcode, recurring donations with WooCommerce Subscriptions, My Account Donations tab, thank-you card with confetti, donation receipt email, HPOS and block checkout support, ready for translation.

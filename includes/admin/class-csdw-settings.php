@@ -54,16 +54,19 @@ class CSDW_Settings {
 				'nonce'   => wp_create_nonce( 'csdw_preview' ),
 				'isPro'   => csdw_is_pro(),
 				'proUrl'  => CSDW_PRO_URL,
+				'proTag'  => __( 'Pro', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 				'icons'   => array(
-					'csdw_amounts_section'   => csdw_admin_icon( 'coins' ),
-					'csdw_form_section'      => csdw_admin_icon( 'receipt' ),
-					'csdw_design_section'    => csdw_admin_icon( 'palette' ),
-					'csdwp_section'          => csdw_admin_icon( csdw_is_pro() ? 'sparkles' : 'crown' ),
-					'csdw_recurring_section' => csdw_admin_icon( 'repeat' ),
-					'csdw_after_section'     => csdw_admin_icon( 'heart' ),
-					'csdw_product_section'   => csdw_admin_icon( 'package' ),
-					'csdwp_license_section'  => csdw_admin_icon( 'key' ),
-					'crown'                  => csdw_admin_icon( 'crown' ),
+					'csdw_amounts_section'       => csdw_admin_icon( 'coins' ),
+					'csdw_form_section'          => csdw_admin_icon( 'receipt' ),
+					'csdw_design_section'        => csdw_admin_icon( 'palette' ),
+					'csdwp_section'              => csdw_admin_icon( csdw_is_pro() ? 'sparkles' : 'crown' ),
+					'csdw_recurring_section'     => csdw_admin_icon( 'repeat' ),
+					'csdw_after_section'         => csdw_admin_icon( 'heart' ),
+					'csdw_product_section'       => csdw_admin_icon( 'package' ),
+					'csdwp_license_section'      => csdw_admin_icon( 'key' ),
+					'csdw_pro_analytics_section' => csdw_admin_icon( 'chart' ),
+					'csdw_pro_followups_section' => csdw_admin_icon( 'mail' ),
+					'crown'                      => csdw_admin_icon( 'crown' ),
 				),
 			)
 		);
@@ -456,15 +459,23 @@ class CSDW_Settings {
 		}
 
 		if ( ! csdw_is_pro() ) {
+			// Plain information about the separate add-on: no disabled controls (WordPress.org guideline 5).
+			$features = array(
+				__( 'Animated illustrations', 'bigloop-coffee-snack-donations-for-woocommerce' ) => __( 'They change with the amount, and you can use your own GIFs and images.', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+				__( 'Donation analytics', 'bigloop-coffee-snack-donations-for-woocommerce' ) => __( 'See how many people add a donation to the cart, how far they get and how much they give.', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+				__( 'Follow-up emails', 'bigloop-coffee-snack-donations-for-woocommerce' ) => __( 'Remind people who typed their email at checkout but didn\'t finish their donation.', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+			);
+			$list     = '';
+			foreach ( $features as $name => $text ) {
+				$list .= '<li><strong>' . esc_html( $name ) . '</strong><br>' . esc_html( $text ) . '</li>';
+			}
 			$teaser = array(
 				array(
-					'title' => __( 'Illustrations', 'bigloop-coffee-snack-donations-for-woocommerce' ),
+					'title' => __( 'Pro features', 'bigloop-coffee-snack-donations-for-woocommerce' ),
 					'type'  => 'title',
-					'desc'  => sprintf(
-						/* translators: %s: link to the Pro add-on page. */
-						__( 'Want animated illustrations that change with the amount, or your own GIFs and images? They come with the separate %s.', 'bigloop-coffee-snack-donations-for-woocommerce' ),
-						'<a href="' . esc_url( CSDW_PRO_URL ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Pro add-on', 'bigloop-coffee-snack-donations-for-woocommerce' ) . '</a>'
-					),
+					'desc'  => esc_html__( 'These come with the separate Pro add-on:', 'bigloop-coffee-snack-donations-for-woocommerce' )
+						. '<ul class="csdw-pro-list">' . $list . '</ul>'
+						. '<a class="button" href="' . esc_url( CSDW_PRO_URL ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Get Pro', 'bigloop-coffee-snack-donations-for-woocommerce' ) . '</a>',
 					'id'    => 'csdwp_section',
 				),
 				array(
@@ -476,7 +487,7 @@ class CSDW_Settings {
 			foreach ( $settings as $field ) {
 				$out[] = $field;
 				if ( isset( $field['type'], $field['id'] ) && 'sectionend' === $field['type'] && 'csdw_design_section' === $field['id'] ) {
-					$out = array_merge( $out, $teaser );
+					$out = array_merge( $out, $teaser, CSDW_Pro_Preview::sections() );
 				}
 			}
 			$settings = $out;

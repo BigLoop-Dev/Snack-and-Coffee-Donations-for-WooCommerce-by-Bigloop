@@ -66,6 +66,15 @@
 			button.setAttribute( 'data-target', c.id );
 			button.innerHTML = '<span aria-hidden="true">' + icon + '</span> ';
 			button.appendChild( document.createTextNode( title ) );
+			// Previews of the separate Pro add-on are marked in the menu and in the heading.
+			if ( 0 === id.indexOf( 'csdw_pro_' ) ) {
+				[ button, c.querySelector( 'h2' ) ].forEach( function ( parent ) {
+					var tag = document.createElement( 'span' );
+					tag.className = 'csdw-pro-tag';
+					tag.textContent = config.proTag || 'Pro';
+					parent.appendChild( tag );
+				} );
+			}
 			nav.appendChild( button );
 		} );
 

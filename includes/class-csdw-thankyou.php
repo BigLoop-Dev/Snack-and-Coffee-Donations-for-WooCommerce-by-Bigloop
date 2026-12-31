@@ -241,7 +241,7 @@ class CSDW_Thankyou {
 				'message'   => (string) $order->get_meta( '_csdw_donor_message' ),
 				'thankyou'  => (string) csdw_get_option( 'csdw_thankyou_message' ),
 				'period'    => (string) $order->get_meta( '_csdw_period' ),
-				'icon'      => $icon,
+				'icon'      => self::icon(),
 				'icon_html' => $icon_html,
 			)
 		);

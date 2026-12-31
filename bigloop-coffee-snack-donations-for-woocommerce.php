@@ -3,7 +3,7 @@
  * Plugin Name:       Bigloop Coffee & Snack Donations for WooCommerce
  * Plugin URI:        https://github.com/BigLoop-Dev/Snack-and-Coffee-Donations-for-WooCommerce-by-Bigloop
  * Description:       Let supporters buy you a coffee or a snack through WooCommerce: preset and custom amounts, one-time or recurring, with a dedicated Donations area in My Account.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -19,7 +19,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'CSDW_VERSION', '0.1.0' );
+define( 'CSDW_VERSION', '0.1.1' );
 define( 'CSDW_FILE', __FILE__ );
 define( 'CSDW_PATH', plugin_dir_path( __FILE__ ) );
 define( 'CSDW_URL', plugin_dir_url( __FILE__ ) );
